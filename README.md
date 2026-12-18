@@ -26,10 +26,9 @@ Dyffusion 是一个从音乐生成 Dynamix / Dynamite 三面谱的研究项目�
 
 ## 在本地检查样谱
 
-使用 Python 3.11 或更高版本，在仓库根目录运行以下命令即可检查一张样谱，无需模型权重。
+使用 Python 3.11 或更高版本，在仓库根目录运行以下命令即可检查一张样谱，只需 Python 标准库。
 
 ~~~sh
-python -m pip install openpyxl
 python scripts/validate_generated_xml.py outputs/training/phase15_v20_geometry_interactions/emptiness.xml
 ~~~
 
