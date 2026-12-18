@@ -1,0 +1,62 @@
+{
+  "dataset": "D:\\Dyffusion\\processed\\v1",
+  "charts": 4040,
+  "time_and_duration_values": 5645810,
+  "resolutions": {
+    "48": {
+      "ticks_per_beat": 48,
+      "ticks_per_bar": 192,
+      "exact_values": 4867551,
+      "exact_value_ratio": 0.8621528177533427,
+      "exact_charts": 1141,
+      "exact_chart_ratio": 0.2824257425742574,
+      "mean_tick_error": 0.020832851463449417,
+      "p99_tick_error": 0.4239999999990687,
+      "max_tick_error": 0.5
+    },
+    "96": {
+      "ticks_per_beat": 96,
+      "ticks_per_bar": 384,
+      "exact_values": 4867611,
+      "exact_value_ratio": 0.8621634451035369,
+      "exact_charts": 1142,
+      "exact_chart_ratio": 0.28267326732673265,
+      "mean_tick_error": 0.02338627279556444,
+      "p99_tick_error": 0.44473600000492297,
+      "max_tick_error": 0.5
+    },
+    "192": {
+      "ticks_per_beat": 192,
+      "ticks_per_bar": 768,
+      "exact_values": 4867617,
+      "exact_value_ratio": 0.8621645078385564,
+      "exact_charts": 1142,
+      "exact_chart_ratio": 0.28267326732673265,
+      "mean_tick_error": 0.023094092538677464,
+      "p99_tick_error": 0.43206399999326095,
+      "max_tick_error": 0.49996800000371877
+    },
+    "384": {
+      "ticks_per_beat": 384,
+      "ticks_per_bar": 1536,
+      "exact_values": 4867617,
+      "exact_value_ratio": 0.8621645078385564,
+      "exact_charts": 1142,
+      "exact_chart_ratio": 0.28267326732673265,
+      "mean_tick_error": 0.024494252530888466,
+      "p99_tick_error": 0.44543999999950756,
+      "max_tick_error": 0.4999558576964773
+    },
+    "768": {
+      "ticks_per_beat": 768,
+      "ticks_per_bar": 3072,
+      "exact_values": 4867616,
+      "exact_value_ratio": 0.8621643307160531,
+      "exact_charts": 1141,
+      "exact_chart_ratio": 0.2824257425742574,
+      "mean_tick_error": 0.02469276521690034,
+      "p99_tick_error": 0.4501120000059018,
+      "max_tick_error": 0.499995136007783
+    }
+  }
+}

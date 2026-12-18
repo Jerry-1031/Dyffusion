@@ -1,0 +1,20 @@
+{
+  "files": 2,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase9_v13_emptiness_deterministic.xml",
+      "semantic_events": 1344,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase9_v13_emptiness_sampled.xml",
+      "semantic_events": 1344,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

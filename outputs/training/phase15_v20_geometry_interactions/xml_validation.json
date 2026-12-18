@@ -1,0 +1,38 @@
+{
+  "files": 5,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase15_v20_geometry_interactions\\emptiness.xml",
+      "semantic_events": 1952,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase15_v20_geometry_interactions\\babel.xml",
+      "semantic_events": 1776,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase15_v20_geometry_interactions\\alb.xml",
+      "semantic_events": 1968,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase15_v20_geometry_interactions\\angels_salad.xml",
+      "semantic_events": 2732,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase15_v20_geometry_interactions\\9th5in.xml",
+      "semantic_events": 2146,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

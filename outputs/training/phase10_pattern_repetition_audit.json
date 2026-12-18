@@ -1,0 +1,170 @@
+{
+  "selected_51_median": {
+    "exact_position_repeat_rate": 0.07983761840324763,
+    "near_position_repeat_rate": 0.12218649517684887,
+    "longest_tap_hold_type_run": 141.0,
+    "tap_hold_events_in_4_plus_runs_ratio": 0.884732052578362,
+    "chord_same_position_pair_ratio": 0.02356020942408377,
+    "cross_side_chord_same_position_pair_ratio": 0.050387596899224806,
+    "chord_all_same_position_group_ratio": 0.0149812734082397
+  },
+  "selected_chart_count": 51,
+  "comparisons": {
+    "source": {
+      "events": 1562,
+      "exact_position_repeat_rate": 0.14881334188582424,
+      "near_position_repeat_rate": 0.19692110327132778,
+      "longest_tap_hold_type_run": 158,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.8556581986143187,
+      "chord_same_position_pair_ratio": 0.028662420382165606,
+      "cross_side_chord_same_position_pair_ratio": 0.04044943820224719,
+      "chord_all_same_position_group_ratio": 0.0028735632183908046,
+      "sides": {
+        "front": {
+          "events": 912,
+          "exact_position_repeat_rate": 0.07683863885839737,
+          "near_position_repeat_rate": 0.09110867178924259,
+          "longest_exact_position_run": 13,
+          "tap_hold_events": 711,
+          "longest_tap_hold_type_run": 158,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.8635724331926864
+        },
+        "left": {
+          "events": 495,
+          "exact_position_repeat_rate": 0.20850202429149797,
+          "near_position_repeat_rate": 0.32186234817813764,
+          "longest_exact_position_run": 16,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 155,
+          "exact_position_repeat_rate": 0.38311688311688313,
+          "near_position_repeat_rate": 0.42207792207792205,
+          "longest_exact_position_run": 12,
+          "tap_hold_events": 155,
+          "longest_tap_hold_type_run": 51,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.8193548387096774
+        }
+      }
+    },
+    "v13": {
+      "events": 1344,
+      "exact_position_repeat_rate": 0.07233407904548844,
+      "near_position_repeat_rate": 0.14466815809097688,
+      "longest_tap_hold_type_run": 669,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.9713302752293578,
+      "chord_same_position_pair_ratio": 0.0,
+      "cross_side_chord_same_position_pair_ratio": 0.0,
+      "chord_all_same_position_group_ratio": 0.0,
+      "sides": {
+        "front": {
+          "events": 774,
+          "exact_position_repeat_rate": 0.040103492884864166,
+          "near_position_repeat_rate": 0.11254851228978008,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 669,
+          "longest_tap_hold_type_run": 669,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        },
+        "left": {
+          "events": 367,
+          "exact_position_repeat_rate": 0.1092896174863388,
+          "near_position_repeat_rate": 0.1885245901639344,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 203,
+          "exact_position_repeat_rate": 0.12871287128712872,
+          "near_position_repeat_rate": 0.18811881188118812,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 203,
+          "longest_tap_hold_type_run": 16,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.8768472906403941
+        }
+      }
+    },
+    "v15": {
+      "events": 1395,
+      "exact_position_repeat_rate": 0.20545977011494254,
+      "near_position_repeat_rate": 0.2672413793103448,
+      "longest_tap_hold_type_run": 37,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.937178166838311,
+      "chord_same_position_pair_ratio": 0.23220973782771537,
+      "cross_side_chord_same_position_pair_ratio": 0.22666666666666666,
+      "chord_all_same_position_group_ratio": 0.2339622641509434,
+      "sides": {
+        "front": {
+          "events": 783,
+          "exact_position_repeat_rate": 0.17902813299232737,
+          "near_position_repeat_rate": 0.2289002557544757,
+          "longest_exact_position_run": 8,
+          "tap_hold_events": 724,
+          "longest_tap_hold_type_run": 37,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        },
+        "left": {
+          "events": 365,
+          "exact_position_repeat_rate": 0.20604395604395603,
+          "near_position_repeat_rate": 0.3076923076923077,
+          "longest_exact_position_run": 7,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 247,
+          "exact_position_repeat_rate": 0.2886178861788618,
+          "near_position_repeat_rate": 0.32926829268292684,
+          "longest_exact_position_run": 8,
+          "tap_hold_events": 247,
+          "longest_tap_hold_type_run": 12,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.7530364372469636
+        }
+      }
+    },
+    "v16": {
+      "events": 1412,
+      "exact_position_repeat_rate": 0.3371185237757275,
+      "near_position_repeat_rate": 0.37757274662881474,
+      "longest_tap_hold_type_run": 36,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.943762781186094,
+      "chord_same_position_pair_ratio": 0.3426294820717131,
+      "cross_side_chord_same_position_pair_ratio": 0.33755274261603374,
+      "chord_all_same_position_group_ratio": 0.3413654618473896,
+      "sides": {
+        "front": {
+          "events": 794,
+          "exact_position_repeat_rate": 0.31273644388398486,
+          "near_position_repeat_rate": 0.3493064312736444,
+          "longest_exact_position_run": 18,
+          "tap_hold_events": 731,
+          "longest_tap_hold_type_run": 36,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9986320109439124
+        },
+        "left": {
+          "events": 371,
+          "exact_position_repeat_rate": 0.3621621621621622,
+          "near_position_repeat_rate": 0.4027027027027027,
+          "longest_exact_position_run": 14,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 247,
+          "exact_position_repeat_rate": 0.3780487804878049,
+          "near_position_repeat_rate": 0.43089430894308944,
+          "longest_exact_position_run": 9,
+          "tap_hold_events": 247,
+          "longest_tap_hold_type_run": 12,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.7813765182186235
+        }
+      }
+    }
+  }
+}

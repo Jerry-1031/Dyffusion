@@ -1,0 +1,65 @@
+{
+  "dataset": "D:\\Dyffusion\\processed\\v1",
+  "charts": 4037,
+  "ambiguous_best_formula_charts": 4007,
+  "best_formula_weighted_counts": {
+    "bars_minus": 633.350000000019,
+    "bars_plus": 523.0000000000363,
+    "ignore_offset": 583.8500000000255,
+    "milliseconds_minus": 583.8500000000255,
+    "milliseconds_plus": 583.8500000000255,
+    "seconds_minus": 601.9333333333567,
+    "seconds_plus": 527.1666666667018
+  },
+  "formulas": {
+    "seconds_plus": {
+      "mean_event_coverage": 0.9961373301661799,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 0.9968847352024922,
+      "charts_at_least_99_percent": 3962,
+      "charts_at_100_percent": 3680
+    },
+    "seconds_minus": {
+      "mean_event_coverage": 0.99795068674286,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 1.0,
+      "charts_at_least_99_percent": 4012,
+      "charts_at_100_percent": 3996
+    },
+    "milliseconds_plus": {
+      "mean_event_coverage": 0.9971835708358228,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 1.0,
+      "charts_at_least_99_percent": 4008,
+      "charts_at_100_percent": 3963
+    },
+    "milliseconds_minus": {
+      "mean_event_coverage": 0.9971861233819799,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 1.0,
+      "charts_at_least_99_percent": 4008,
+      "charts_at_100_percent": 3963
+    },
+    "bars_plus": {
+      "mean_event_coverage": 0.9958780237892405,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 0.9954682779456193,
+      "charts_at_least_99_percent": 3938,
+      "charts_at_100_percent": 3655
+    },
+    "bars_minus": {
+      "mean_event_coverage": 0.9996779358557938,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 1.0,
+      "charts_at_least_99_percent": 4032,
+      "charts_at_100_percent": 4032
+    },
+    "ignore_offset": {
+      "mean_event_coverage": 0.997184490907167,
+      "median_chart_coverage": 1.0,
+      "p05_chart_coverage": 1.0,
+      "charts_at_least_99_percent": 4008,
+      "charts_at_100_percent": 3963
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "files": 2,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase14_v17_sampled_geometry_probe\\emptiness.xml",
+      "semantic_events": 1928,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase14_v18_sampled_geometry_probe\\emptiness.xml",
+      "semantic_events": 1943,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

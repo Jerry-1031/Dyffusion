@@ -1,0 +1,46 @@
+dataset:
+  root: D:/Dyffusion/processed/v2_ms
+  manifest: D:/Dyffusion/processed/v2_ms/rhythm_manifest.csv
+  feature_root: D:/Dyffusion/features/logmel_16k_80_25mswin_5ms
+  time_axis: absolute_ms
+  sample_rate: 16000
+  n_mels: 80
+  window_ms: 8000
+  coarse_bin_ms: 20
+  fine_bin_ms: 5
+  max_events_per_bin: 15
+  phase_harmonics: 4
+  use_base_phase: true
+  variable_song_ids: work/tempo_map_inference/output/offgrid_audit/likely_variable_songs.csv
+  variable_candidate_sampling_fraction: 0.10
+  train_windows_per_chart: 4
+  validation_windows_per_chart: 2
+
+model:
+  d_model: 256
+  num_heads: 8
+  ffn_dim: 1024
+  num_layers: 8
+  conv_kernel_size: 31
+  dropout: 0.1
+  count_classes: 16
+  fine_offset_classes: 4
+  rhythm_feature_dim: 17
+
+training:
+  seed: 20260717
+  batch_size: 8
+  num_workers: 2
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  max_steps: 2000
+  warmup_steps: 200
+  gradient_accumulation: 3
+  gradient_clip_norm: 1.0
+  validate_every: 250
+  save_every: 500
+  presence_pos_weight: 6.0
+  side_pos_weight: [1.0, 2.1457, 2.3903]
+  type_pos_weight: [1.0, 2.8544, 1.4814]
+  fine_offset_pos_weight: [1.0, 1.0521, 1.0356, 1.0721]
+  output_dir: D:/Dyffusion/runs/rhythm_absolute_ms_b

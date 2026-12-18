@@ -1,0 +1,258 @@
+{
+  "data_root": "F:\\dym",
+  "set_raw": "F:\\dym\\set_raw",
+  "note_count_formula": "tap + chain + 2 * hold",
+  "statistics": {
+    "scanned_xml": 4304,
+    "clean_for_stats": 4278,
+    "matched_metadata": 4098,
+    "missing_metadata": 180,
+    "invalid_xml_or_structure": 26,
+    "statistical_rows_with_warnings": 19,
+    "difficulty_counts": {
+      "NORMAL": 250,
+      "HARD": 649,
+      "MEGA": 1373,
+      "GIGA": 1469,
+      "CASUAL": 202,
+      "TERA": 155
+    },
+    "pure_front": 74,
+    "pure_side": 11,
+    "no_tap": 28,
+    "no_hold": 76,
+    "no_chain": 116,
+    "missing_metadata_songs": 152
+  },
+  "anomalies": {
+    "missing_non_test": [
+      "5db942b96160d82dc0c4a41b"
+    ],
+    "resource_exceptions": [
+      {
+        "song_id": "5ce93ccdb9ced61d13367add",
+        "music_title": "iLLness LiLin",
+        "folder": "F:\\dym\\set_raw\\5ce93ccdb9ced61d13367add",
+        "files": [
+          "5ce93ccdb9ced61d13367ad5.xml",
+          "5ce93ccdb9ced61d13367addc.jpg",
+          "5ce93ccdb9ced61d13367addm.mp3"
+        ]
+      },
+      {
+        "song_id": "5fb6f1bd2496ed90dd82446e",
+        "music_title": "Revival of Kalpa",
+        "folder": "F:\\dym\\set_raw\\5fb6f1bd2496ed90dd82446e",
+        "files": [
+          "5fb6f1bd2496ed90dd824465.xml"
+        ]
+      },
+      {
+        "song_id": "668f4cb9cf41b443ea4688c6",
+        "music_title": "嬢王",
+        "folder": "F:\\dym\\set_raw\\668f4cb9cf41b443ea4688c6",
+        "files": [
+          "668f4cb9cf41b443ea4688c5.xml",
+          "668f4cb9cf41b443ea4688c6c.jpg",
+          "668f4cb9cf41b443ea4688c6m.mp3",
+          "668f4cb9cf41b443ea4688c6p.mp3old"
+        ]
+      }
+    ],
+    "unranked_positive_r": [
+      {
+        "song_id": "60981ae0d83a486d824937d7",
+        "cid": "60981ae0d83a486d824937d5",
+        "music_title": "Alea jacta est!",
+        "difficulty_name": "GIGA",
+        "difficulty_value": 15,
+        "r_value": 11.3
+      }
+    ],
+    "invalid_xml_or_structure": [
+      {
+        "xml_path": "F:\\dym\\set_raw\\5ca2bf44663e3c537563c055\\5ca2bf44663e3c537563c053.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\5eecde01fe43236369fc973e\\5eecde01fe43236369fc9734.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\5f91c832b5f5e80c35cfde6b\\5f91c832b5f5e80c35cfde63.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\61f286f9549c600926ddb325\\61f286f9549c600926ddb322.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63934bf01ed5aeed0efa9eeb\\63934bf01ed5aeed0efa9ee5.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63934c0a1ed5aeed0efa9eef\\63934c0a1ed5aeed0efa9ee5.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63934c731ed5aeed0efa9f00\\63934c731ed5aeed0efa9f04.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf15c630f7dce7caa9bd\\63a5cf15c630f7dce7caa9b5.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf25c630f7dce7caa9be\\63a5cf25c630f7dce7caa9b1.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf29c630f7dce7caa9bf\\63a5cf29c630f7dce7caa9b1.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf31c630f7dce7caa9c0\\63a5cf31c630f7dce7caa9c1.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf36c630f7dce7caa9c1\\63a5cf36c630f7dce7caa9c1.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf36c630f7dce7caa9c1\\63a5cf36c630f7dce7caa9c3.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf36c630f7dce7caa9c1\\63a5cf36c630f7dce7caa9c5.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\63a5cf64c630f7dce7caa9c6\\63a5cf64c630f7dce7caa9c5.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\644fe0c27f29b8ec2578fcfa\\644fe0c27f29b8ec2578fcf3.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6472d6ee7f29b8ec2578ff70\\6472d6ee7f29b8ec2578ff74.xml",
+        "issues": "xml_parse_error:not well-formed (invalid token): line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\64fc38cd018e7a976ed71d27\\64fc38cd018e7a976ed71d25.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\65506393018e7a976ed720f6\\65506393018e7a976ed720f5.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\65707af8018e7a976ed723ec\\65707af8018e7a976ed723e5.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\65707cb3018e7a976ed723f6\\65707cb3018e7a976ed723f3.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6570996e018e7a976ed7241b\\6570996e018e7a976ed72414.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6571fa0f018e7a976ed7245c\\6571fa0f018e7a976ed72455.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6571fabc018e7a976ed72465\\6571fabc018e7a976ed72465.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\65a8e4ae601a40b274210b9c\\65a8e4ae601a40b274210b91.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\66bcbaefd4c55804b12fa4b4\\66bcbaefd4c55804b12fa4b5.xml",
+        "issues": "xml_parse_error:no element found: line 1, column 0"
+      }
+    ],
+    "statistical_rows_with_warnings": [
+      {
+        "xml_path": "F:\\dym\\set_raw\\5c966fe9ec41aa750fc85870\\5c966fe9ec41aa750fc85875.xml",
+        "issues": "repaired_incorrect_utf16_declaration"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\5ca21e5a1e15b6287127c1a8\\5ca21e5a1e15b6287127c1a4.xml",
+        "issues": "repaired_incorrect_utf16_declaration"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\5d1b3d8dcb243f6212e9627c\\5d1b3d8dcb243f6212e96274.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\5d7a2b775c2cc369cc1d70fc\\5d7a2b775c2cc369cc1d70f3.xml",
+        "issues": "global_hold_sub_count_mismatch;right:orphan_or_unreferenced_sub"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\64cf923880de2656d400fa6d\\64cf923880de2656d400fa65.xml",
+        "issues": "front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\64cf98cb05620fefc068e842\\64cf98cb05620fefc068e845.xml",
+        "issues": "front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\64fc3829018e7a976ed71d1b\\64fc3829018e7a976ed71d13.xml",
+        "issues": "front:duplicate_note_id_within_side"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\65707f1e018e7a976ed72401\\65707f1e018e7a976ed72404.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\660961841c4cdd487f7a19ef\\660961841c4cdd487f7a19e2.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\66097b251c4cdd487f7a19f0\\66097b251c4cdd487f7a19f2.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch;left:broken_hold_sub_link;left:orphan_or_unreferenced_sub;right:broken_hold_sub_link;right:orphan_or_unreferenced_sub"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6616ac80f0680b773ec0798c\\6616ac80f0680b773ec07984.xml",
+        "issues": "front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6616af9cf0680b773ec079a5\\6616af9cf0680b773ec079a2.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch;left:broken_hold_sub_link;left:orphan_or_unreferenced_sub;right:broken_hold_sub_link;right:orphan_or_unreferenced_sub"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\66252195f0680b773ec07ab8\\66252195f0680b773ec07ab5.xml",
+        "issues": "front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6625254df0680b773ec07ab9\\6625254df0680b773ec07ab5.xml",
+        "issues": "front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\6625276ef0680b773ec07aba\\6625276ef0680b773ec07ab5.xml",
+        "issues": "front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\68989d43c5615a0dbb143719\\68989d43c5615a0dbb143715.xml",
+        "issues": "global_hold_sub_count_mismatch;left:orphan_or_unreferenced_sub"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\699dbc46c5615a0dbb1439ef\\699dbc46c5615a0dbb1439e5.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch;left:broken_hold_sub_link;left:orphan_or_unreferenced_sub;right:broken_hold_sub_link;right:orphan_or_unreferenced_sub"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\69a4696ec5615a0dbb143a0a\\69a4696ec5615a0dbb143a05.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      },
+      {
+        "xml_path": "F:\\dym\\set_raw\\69c550e3c5615a0dbb143a55\\69c550e3c5615a0dbb143a53.xml",
+        "issues": "front:broken_hold_sub_link;front:orphan_or_unreferenced_sub;global_hold_sub_count_mismatch"
+      }
+    ],
+    "duplicate_chart_ids": []
+  }
+}

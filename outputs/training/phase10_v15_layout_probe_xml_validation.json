@@ -1,0 +1,56 @@
+{
+  "files": 8,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\alb.xml",
+      "semantic_events": 1456,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\angels_salad_multi.xml",
+      "semantic_events": 1976,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\girls_exe.xml",
+      "semantic_events": 2139,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\il.xml",
+      "semantic_events": 1895,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\nacreous_snowmelt.xml",
+      "semantic_events": 1689,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\passage_d.xml",
+      "semantic_events": 1300,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_layout_probe\\we_are_hardcore.xml",
+      "semantic_events": 1575,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase10_v15_emptiness_grouped.xml",
+      "semantic_events": 1395,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "source": "work\\selected_maps.txt",
+  "selected_song_count": 52,
+  "resolved_chart_count": 51,
+  "evaluation_group_counts": {
+    "ranked": 26,
+    "unranked": 25
+  },
+  "unavailable": [
+    {
+      "song_id": "5eecde01fe43236369fc973e",
+      "selected_title": "Annihilator",
+      "group": "unranked",
+      "reason": "not present in rhythm manifest; source XML is unavailable or excluded"
+    }
+  ]
+}

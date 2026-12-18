@@ -1,0 +1,153 @@
+{
+  "selected_51_median": {
+    "exact_position_repeat_rate": 0.07983761840324763,
+    "near_position_repeat_rate": 0.12218649517684887,
+    "longest_tap_hold_type_run": 141.0,
+    "longest_tap_hold_run_duration_ms": 29231.0,
+    "tap_hold_events_in_4_plus_runs_ratio": 0.884732052578362,
+    "chord_same_position_pair_ratio": 0.02356020942408377,
+    "cross_side_chord_same_position_pair_ratio": 0.050387596899224806,
+    "chord_all_same_position_group_ratio": 0.0149812734082397
+  },
+  "selected_chart_count": 51,
+  "comparisons": {
+    "v16": {
+      "events": 1412,
+      "exact_position_repeat_rate": 0.3371185237757275,
+      "near_position_repeat_rate": 0.37757274662881474,
+      "longest_tap_hold_type_run": 36,
+      "longest_tap_hold_run_duration_ms": 4900,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.943762781186094,
+      "chord_same_position_pair_ratio": 0.3426294820717131,
+      "cross_side_chord_same_position_pair_ratio": 0.33755274261603374,
+      "chord_all_same_position_group_ratio": 0.3413654618473896,
+      "sides": {
+        "front": {
+          "events": 794,
+          "exact_position_repeat_rate": 0.31273644388398486,
+          "near_position_repeat_rate": 0.3493064312736444,
+          "longest_exact_position_run": 18,
+          "tap_hold_events": 731,
+          "longest_tap_hold_type_run": 36,
+          "tap_hold_switch_rate": 0.056164383561643834,
+          "longest_tap_hold_run_duration_ms": 3595,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9986320109439124
+        },
+        "left": {
+          "events": 371,
+          "exact_position_repeat_rate": 0.3621621621621622,
+          "near_position_repeat_rate": 0.4027027027027027,
+          "longest_exact_position_run": 14,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 247,
+          "exact_position_repeat_rate": 0.3780487804878049,
+          "near_position_repeat_rate": 0.43089430894308944,
+          "longest_exact_position_run": 9,
+          "tap_hold_events": 247,
+          "longest_tap_hold_type_run": 12,
+          "tap_hold_switch_rate": 0.2073170731707317,
+          "longest_tap_hold_run_duration_ms": 4900,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.7813765182186235
+        }
+      }
+    },
+    "v17_sampled": {
+      "events": 1928,
+      "exact_position_repeat_rate": 0.15376623376623377,
+      "near_position_repeat_rate": 0.19532467532467532,
+      "longest_tap_hold_type_run": 81,
+      "longest_tap_hold_run_duration_ms": 11940,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.9066241021548284,
+      "chord_same_position_pair_ratio": 0.13228699551569506,
+      "cross_side_chord_same_position_pair_ratio": 0.14814814814814814,
+      "chord_all_same_position_group_ratio": 0.11560693641618497,
+      "sides": {
+        "front": {
+          "events": 1264,
+          "exact_position_repeat_rate": 0.14093428345209819,
+          "near_position_repeat_rate": 0.17418844022169439,
+          "longest_exact_position_run": 6,
+          "tap_hold_events": 1015,
+          "longest_tap_hold_type_run": 81,
+          "tap_hold_switch_rate": 0.07297830374753451,
+          "longest_tap_hold_run_duration_ms": 11940,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9379310344827586
+        },
+        "left": {
+          "events": 426,
+          "exact_position_repeat_rate": 0.17411764705882352,
+          "near_position_repeat_rate": 0.22588235294117648,
+          "longest_exact_position_run": 6,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 238,
+          "exact_position_repeat_rate": 0.18565400843881857,
+          "near_position_repeat_rate": 0.25316455696202533,
+          "longest_exact_position_run": 6,
+          "tap_hold_events": 238,
+          "longest_tap_hold_type_run": 9,
+          "tap_hold_switch_rate": 0.3206751054852321,
+          "longest_tap_hold_run_duration_ms": 5505,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.773109243697479
+        }
+      }
+    },
+    "v18_sampled": {
+      "events": 1943,
+      "exact_position_repeat_rate": 0.177319587628866,
+      "near_position_repeat_rate": 0.2190721649484536,
+      "longest_tap_hold_type_run": 59,
+      "longest_tap_hold_run_duration_ms": 12090,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.8263157894736842,
+      "chord_same_position_pair_ratio": 0.09900990099009901,
+      "cross_side_chord_same_position_pair_ratio": 0.109375,
+      "chord_all_same_position_group_ratio": 0.11278195488721804,
+      "sides": {
+        "front": {
+          "events": 1430,
+          "exact_position_repeat_rate": 0.15815255423372987,
+          "near_position_repeat_rate": 0.2001399580125962,
+          "longest_exact_position_run": 9,
+          "tap_hold_events": 1202,
+          "longest_tap_hold_type_run": 59,
+          "tap_hold_switch_rate": 0.1398834304746045,
+          "longest_tap_hold_run_duration_ms": 7960,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.8252911813643927
+        },
+        "left": {
+          "events": 385,
+          "exact_position_repeat_rate": 0.22916666666666666,
+          "near_position_repeat_rate": 0.2682291666666667,
+          "longest_exact_position_run": 6,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 128,
+          "exact_position_repeat_rate": 0.23622047244094488,
+          "near_position_repeat_rate": 0.28346456692913385,
+          "longest_exact_position_run": 5,
+          "tap_hold_events": 128,
+          "longest_tap_hold_type_run": 11,
+          "tap_hold_switch_rate": 0.25196850393700787,
+          "longest_tap_hold_run_duration_ms": 12090,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.8359375
+        }
+      }
+    }
+  }
+}

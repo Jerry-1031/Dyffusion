@@ -1,0 +1,21 @@
+{
+  "primary_decoder": "D:/Dyffusion/runs/sparse_decoder_v2/checkpoint_0001000.pt",
+  "budget_ablation": "D:/Dyffusion/runs/sparse_decoder_v4_budget/checkpoint_0001000.pt",
+  "full_song": {
+    "first_death_v2_controlled": {"events": 665, "game_notes": 684, "f1_20ms": 0.6646616541, "side_accuracy": 0.9117647059, "type_accuracy": 0.7104072398, "position_mae": 1.0385180995},
+    "first_death_v4_controlled": {"events": 665, "game_notes": 684, "f1_20ms": 0.6646616541, "side_accuracy": 0.9117647059, "type_accuracy": 0.7081447964, "position_mae": 1.0882918552},
+    "first_death_v2_planner": {"events": 942, "game_notes": 1107, "f1_20ms": 0.6708151836, "side_accuracy": 0.6660482375, "type_accuracy": 0.5046382189, "position_mae": 1.0307977737},
+    "kunggu_v2_controlled": {"events": 413, "game_notes": 448, "f1_20ms": 0.3535108959}
+  },
+  "v4_test": {
+    "delta_accuracy": 0.5472113638,
+    "offset_accuracy": 0.6681715576,
+    "residual_accuracy": 0.5255739691,
+    "side_accuracy": 0.7801024060,
+    "type_accuracy": 0.7652370203,
+    "position_expectation_mae": 1.1262250179
+  },
+  "canonical_xml_parse_errors": 0,
+  "unit_tests": 17,
+  "decision": "Keep v2 primary; retain v4 as neutral/negative budget-conditioning ablation."
+}

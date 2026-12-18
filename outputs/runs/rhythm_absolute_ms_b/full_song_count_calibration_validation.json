@@ -1,0 +1,2164 @@
+{
+  "split": "validation",
+  "checkpoint": "D:\\Dyffusion\\runs\\rhythm_absolute_ms_b\\checkpoint_0002000.pt",
+  "selection_metric": "full-set WMAPE, then ordinary WMAPE",
+  "selected": {
+    "method": "argmax",
+    "threshold": 0.45,
+    "scale": 0.7981009521055784,
+    "charts": 124,
+    "target_total": 154573,
+    "prediction_total": 154576,
+    "bias": 0.024193548387096774,
+    "mae": 284.55645161290323,
+    "wmape": 0.2282740193953666,
+    "mean_ratio": 1.1010530572755235,
+    "correlation": 0.6492032665841576,
+    "ordinary": {
+      "charts": 116,
+      "target_total": 143389,
+      "prediction_total": 144059,
+      "bias": 5.775862068965517,
+      "mae": 276.4655172413793,
+      "wmape": 0.22365732378355382,
+      "mean_ratio": 1.1132023924766818,
+      "correlation": 0.6483019463889177
+    },
+    "burst": {
+      "charts": 8,
+      "target_total": 11184,
+      "prediction_total": 10517,
+      "bias": -83.375,
+      "mae": 401.875,
+      "wmape": 0.287464234620887,
+      "mean_ratio": 0.9248876968587346,
+      "correlation": 0.7272136769050271
+    },
+    "per_chart": [
+      {
+        "cid": "5c966b71ec41aa750fc85862",
+        "music_title": "Valanga 2017",
+        "target": 697,
+        "prediction": 566,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5c966b71ec41aa750fc85863",
+        "music_title": "Valanga 2017",
+        "target": 1020,
+        "prediction": 881,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5c966b71ec41aa750fc85864",
+        "music_title": "Valanga 2017",
+        "target": 1170,
+        "prediction": 1133,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5c9832d7db655737c9a36a54",
+        "music_title": "Take The Long Way Home",
+        "target": 1338,
+        "prediction": 1149,
+        "max_bin_count": 8
+      },
+      {
+        "cid": "5ca07d3cfd19633b8b02d014",
+        "music_title": "DovE -LarK 2nd Story-",
+        "target": 1559,
+        "prediction": 0,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5ca07d3cfd19633b8b02d015",
+        "music_title": "DovE -LarK 2nd Story-",
+        "target": 1785,
+        "prediction": 0,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5cb5acfc1e5ded4960958665",
+        "music_title": "Midnight City Warfare",
+        "target": 1068,
+        "prediction": 1306,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5cda8ca70d164963024e7da4",
+        "music_title": "Op.8 No.4 RV.297 \"冬\" 第一楽章",
+        "target": 1330,
+        "prediction": 1066,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "5cda8ca70d164963024e7da5",
+        "music_title": "Op.8 No.4 RV.297 \"冬\" 第一楽章",
+        "target": 1829,
+        "prediction": 1136,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "5cf4ba43cb243f6212e742a1",
+        "music_title": "다시",
+        "target": 179,
+        "prediction": 378,
+        "max_bin_count": 1
+      },
+      {
+        "cid": "5cf4ba43cb243f6212e742a2",
+        "music_title": "다시",
+        "target": 312,
+        "prediction": 828,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5cf4ba43cb243f6212e742a3",
+        "music_title": "다시",
+        "target": 576,
+        "prediction": 1174,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5cf4ba43cb243f6212e742a4",
+        "music_title": "다시",
+        "target": 963,
+        "prediction": 1314,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5d0cfc1dcb243f6212e89114",
+        "music_title": "In The White Sea",
+        "target": 1432,
+        "prediction": 1801,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5d16387bcb243f6212e920e5",
+        "music_title": "Solitude Oath",
+        "target": 1248,
+        "prediction": 1323,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5d2af1fa2a9fca117d579493",
+        "music_title": "Never Give It Up!!",
+        "target": 1102,
+        "prediction": 1425,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5d32e0815f04d950dd6e0cb5",
+        "music_title": "o†o",
+        "target": 1901,
+        "prediction": 1389,
+        "max_bin_count": 20
+      },
+      {
+        "cid": "5d7a5fde5c2cc369cc1d7f04",
+        "music_title": "resurREKT",
+        "target": 1050,
+        "prediction": 1156,
+        "max_bin_count": 9
+      },
+      {
+        "cid": "5d948b4d95618435b8cdd963",
+        "music_title": "ΩVERSOUL",
+        "target": 960,
+        "prediction": 897,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5d9de977bd053123a35da445",
+        "music_title": "煉獄-Purgatorium-",
+        "target": 1491,
+        "prediction": 1480,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5de2cd245c363c47b72f63b4",
+        "music_title": "FINALE",
+        "target": 1112,
+        "prediction": 1545,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "5e26c905a031455d4768eae5",
+        "music_title": "ICARUS",
+        "target": 1216,
+        "prediction": 0,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "5e4525706ad1f52a40b1af11",
+        "music_title": "Never Escape",
+        "target": 205,
+        "prediction": 419,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5e4525706ad1f52a40b1af12",
+        "music_title": "Never Escape",
+        "target": 480,
+        "prediction": 662,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5e4525706ad1f52a40b1af13",
+        "music_title": "Never Escape",
+        "target": 1035,
+        "prediction": 1163,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5e53d8919eb6046102b6ead5",
+        "music_title": "Passage D",
+        "target": 1774,
+        "prediction": 1176,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5ecc0ba1a99d811310a092d1",
+        "music_title": "右肩の蝶",
+        "target": 284,
+        "prediction": 728,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5ecc0ba1a99d811310a092d2",
+        "music_title": "右肩の蝶",
+        "target": 416,
+        "prediction": 807,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5ecc0ba1a99d811310a092d3",
+        "music_title": "右肩の蝶",
+        "target": 824,
+        "prediction": 886,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5ecc0ba1a99d811310a092d4",
+        "music_title": "右肩の蝶",
+        "target": 881,
+        "prediction": 1020,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5f02cefe9c0a800a7533fdc5",
+        "music_title": "AiAe",
+        "target": 2235,
+        "prediction": 2543,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5f0c844ca4915027482321e3",
+        "music_title": "GALAXY FOREST 11.6&12",
+        "target": 698,
+        "prediction": 781,
+        "max_bin_count": 20
+      },
+      {
+        "cid": "5f64c9d2967b9ee0ad9a5e43",
+        "music_title": "Evils Was Coming",
+        "target": 1010,
+        "prediction": 1033,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "5f66c5b3967b9ee0ad9b0503",
+        "music_title": "L.F.O",
+        "target": 1206,
+        "prediction": 1252,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5f66c5b3967b9ee0ad9b0505",
+        "music_title": "L.F.O",
+        "target": 1468,
+        "prediction": 1824,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "5f9cec5c2496ed90dd76faf5",
+        "music_title": "Venomous Firefly",
+        "target": 1433,
+        "prediction": 1383,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "5fe5cb7c45cfdb0823bf2855",
+        "music_title": "NANAIRO",
+        "target": 1438,
+        "prediction": 1113,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "6006c4f9d429240842b38232",
+        "music_title": "SAIKYO STRONGER",
+        "target": 905,
+        "prediction": 904,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "6006c4f9d429240842b38233",
+        "music_title": "SAIKYO STRONGER",
+        "target": 1246,
+        "prediction": 1300,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "6006c4f9d429240842b38234",
+        "music_title": "SAIKYO STRONGER",
+        "target": 1509,
+        "prediction": 1610,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "602fff426df0da3a9c3ffca5",
+        "music_title": "WHIRLWIND",
+        "target": 884,
+        "prediction": 1097,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "60901574d83a486d8245a1e4",
+        "music_title": "PIANY",
+        "target": 1734,
+        "prediction": 1990,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "60956733d83a486d8247d7e5",
+        "music_title": "Re:prosperitás",
+        "target": 1027,
+        "prediction": 1440,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "60a7cb61d83a486d824eb0a5",
+        "music_title": "Fastest Crash (cut)",
+        "target": 1121,
+        "prediction": 1315,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "60ac9951d83a486d8250d5b4",
+        "music_title": "Dahlia",
+        "target": 1127,
+        "prediction": 1382,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "60aceaa2d83a486d8250fbe4",
+        "music_title": "TearVid",
+        "target": 1144,
+        "prediction": 1443,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "60bc4db5fe59b862c3c0e264",
+        "music_title": "Eltaw",
+        "target": 1004,
+        "prediction": 1298,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "60c62acafe59b862c3c60212",
+        "music_title": "混乱-Confusion",
+        "target": 505,
+        "prediction": 541,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "60c62acafe59b862c3c60213",
+        "music_title": "混乱-Confusion",
+        "target": 867,
+        "prediction": 1021,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "60c62acafe59b862c3c60214",
+        "music_title": "混乱-Confusion",
+        "target": 941,
+        "prediction": 1100,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "60e453d1f0c89a08c5338831",
+        "music_title": "Last Dance",
+        "target": 711,
+        "prediction": 842,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "60e453d1f0c89a08c5338832",
+        "music_title": "Last Dance",
+        "target": 1149,
+        "prediction": 1008,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "60e453d1f0c89a08c5338833",
+        "music_title": "Last Dance",
+        "target": 1629,
+        "prediction": 1386,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "60e453d1f0c89a08c5338835",
+        "music_title": "Last Dance",
+        "target": 2489,
+        "prediction": 1999,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "60e63f8a65e8d04770e284f4",
+        "music_title": "Corruption",
+        "target": 1355,
+        "prediction": 1492,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "60ee6b1a65e8d04770e6b9f5",
+        "music_title": "Savage",
+        "target": 1006,
+        "prediction": 1055,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "610837e094fe0fc2f1c9fc15",
+        "music_title": "#1f1e33",
+        "target": 1588,
+        "prediction": 1828,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "613729d3c0391ca62f2f0c84",
+        "music_title": "Bangarang",
+        "target": 1249,
+        "prediction": 1375,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "61aa41f1fc9008319b613834",
+        "music_title": "Second Choice",
+        "target": 1211,
+        "prediction": 1212,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "61d8bc1fd526f0e238e9a375",
+        "music_title": "PRAGMATISM -RESURRECTION-",
+        "target": 1504,
+        "prediction": 1546,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "62789dd93fbe621f295f91b5",
+        "music_title": "Plasma Gun",
+        "target": 623,
+        "prediction": 627,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "627d2f733fbe621f2963c993",
+        "music_title": "JACKY [Remix]",
+        "target": 534,
+        "prediction": 650,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "627d33aa3fbe621f2963cde5",
+        "music_title": "Tommy Gun",
+        "target": 1136,
+        "prediction": 1381,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "638815ce6b8e3b67386e13c4",
+        "music_title": "glory day (Mintorment Remix)",
+        "target": 1111,
+        "prediction": 1184,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "638815e06b8e3b67386e13c2",
+        "music_title": "遷",
+        "target": 543,
+        "prediction": 555,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "638815e06b8e3b67386e13c3",
+        "music_title": "遷",
+        "target": 834,
+        "prediction": 887,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "638815e06b8e3b67386e13c4",
+        "music_title": "遷",
+        "target": 916,
+        "prediction": 1059,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "638816546b8e3b67386e13d3",
+        "music_title": "Dual Strikers(Rock Planet MIX)",
+        "target": 977,
+        "prediction": 1180,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "6388168f6b8e3b67386e13d5",
+        "music_title": "Calling",
+        "target": 1024,
+        "prediction": 1017,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "639345c91ed5aeed0efa9ec5",
+        "music_title": "うっせぇわ",
+        "target": 1658,
+        "prediction": 1504,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "63934c021ed5aeed0efa9ee5",
+        "music_title": "Ramen is god",
+        "target": 2507,
+        "prediction": 1459,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "63934d4e1ed5aeed0efa9f15",
+        "music_title": "lifeline",
+        "target": 2922,
+        "prediction": 2418,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "63934d781ed5aeed0efa9f21",
+        "music_title": "Rrhar'il",
+        "target": 468,
+        "prediction": 671,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "63934d781ed5aeed0efa9f24",
+        "music_title": "Rrhar'il",
+        "target": 1144,
+        "prediction": 1258,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "63934d781ed5aeed0efa9f25",
+        "music_title": "Rrhar'il",
+        "target": 1456,
+        "prediction": 1339,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "63934e211ed5aeed0efa9f33",
+        "music_title": "カゲロウデイズ",
+        "target": 679,
+        "prediction": 1251,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "63934e211ed5aeed0efa9f35",
+        "music_title": "カゲロウデイズ",
+        "target": 1022,
+        "prediction": 1615,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "63a83f2dc630f7dce7caaa04",
+        "music_title": "Violet Refracta(Radio Edit)",
+        "target": 840,
+        "prediction": 1235,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "63c0dc52c630f7dce7caab12",
+        "music_title": "你 和 驴",
+        "target": 803,
+        "prediction": 0,
+        "max_bin_count": 15
+      },
+      {
+        "cid": "63ce7463c630f7dce7caac24",
+        "music_title": "Aya",
+        "target": 1665,
+        "prediction": 1603,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "641ed51dc630f7dce7caaf55",
+        "music_title": "Picasso",
+        "target": 1935,
+        "prediction": 1498,
+        "max_bin_count": 20
+      },
+      {
+        "cid": "64270892c630f7dce7caafc6",
+        "music_title": "2000VOLT",
+        "target": 1778,
+        "prediction": 1408,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "644e10c77f29b8ec2578fcd5",
+        "music_title": "Pyromαncer",
+        "target": 1705,
+        "prediction": 1627,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64df4a41a00eda5285f3c593",
+        "music_title": "Rolling Beat",
+        "target": 1220,
+        "prediction": 1357,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "64df4c3da00eda5285f3c5b5",
+        "music_title": "Emergency 2",
+        "target": 1915,
+        "prediction": 1810,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "64df4ca7a00eda5285f3c5c4",
+        "music_title": "514",
+        "target": 1932,
+        "prediction": 2035,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "64df4d6aa00eda5285f3c5d4",
+        "music_title": "INFiNiTE ENERZY -Overdoze-",
+        "target": 980,
+        "prediction": 1188,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64df4d6aa00eda5285f3c5d5",
+        "music_title": "INFiNiTE ENERZY -Overdoze-",
+        "target": 1156,
+        "prediction": 1230,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64df520ba00eda5285f3c635",
+        "music_title": "OMAKENO Stroke",
+        "target": 1149,
+        "prediction": 1655,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64df5294a00eda5285f3c645",
+        "music_title": "Red Horse Massacre",
+        "target": 1529,
+        "prediction": 1381,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64df52cda00eda5285f3c654",
+        "music_title": "Red Rose",
+        "target": 1365,
+        "prediction": 1061,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64df5345a00eda5285f3c654",
+        "music_title": "下雨天",
+        "target": 533,
+        "prediction": 795,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64fc3874018e7a976ed71d25",
+        "music_title": "Obelisque",
+        "target": 797,
+        "prediction": 937,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "64fc3b36018e7a976ed71d45",
+        "music_title": "Odysseus",
+        "target": 1269,
+        "prediction": 1575,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "64fc3b6f018e7a976ed71d44",
+        "music_title": "Live Fast Die Young",
+        "target": 1412,
+        "prediction": 1178,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "651be89f018e7a976ed71ef5",
+        "music_title": "Cyberspace",
+        "target": 1388,
+        "prediction": 1196,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "651bf0bc018e7a976ed71f15",
+        "music_title": "トレセン音頭",
+        "target": 1299,
+        "prediction": 1342,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6550627d018e7a976ed720f4",
+        "music_title": "Keep It Up",
+        "target": 953,
+        "prediction": 1053,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "65506546018e7a976ed720f4",
+        "music_title": "Way to you",
+        "target": 782,
+        "prediction": 1093,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "6550655c018e7a976ed720f4",
+        "music_title": "Purified Frontier",
+        "target": 752,
+        "prediction": 1059,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "655066c8018e7a976ed72105",
+        "music_title": "Ennor",
+        "target": 1630,
+        "prediction": 1327,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6570784c018e7a976ed723d5",
+        "music_title": "《Ж》",
+        "target": 1277,
+        "prediction": 1637,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "65c669ad1c4cdd487f7a1574",
+        "music_title": "Don't let you down",
+        "target": 1258,
+        "prediction": 1282,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "65c66a451c4cdd487f7a1585",
+        "music_title": "LIN NE KRO NE",
+        "target": 1883,
+        "prediction": 1495,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6616abfef0680b773ec07984",
+        "music_title": "XING",
+        "target": 1130,
+        "prediction": 1231,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "6616b0d7f0680b773ec079b5",
+        "music_title": "Illusionist Tuner!!!",
+        "target": 1574,
+        "prediction": 1562,
+        "max_bin_count": 7
+      },
+      {
+        "cid": "6669be77f0680b773ec07e45",
+        "music_title": "Master",
+        "target": 1460,
+        "prediction": 1562,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "66a10ebccf41b443ea4689e4",
+        "music_title": "CO5M1C R4ILR0AD",
+        "target": 1380,
+        "prediction": 1260,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "66a11405cf41b443ea4689f4",
+        "music_title": "The Daybreak Will Never Come Again",
+        "target": 1874,
+        "prediction": 1957,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "66ccb68e15c0df846c8c1f76",
+        "music_title": "里红，但是无法作弊。",
+        "target": 1206,
+        "prediction": 2073,
+        "max_bin_count": 99
+      },
+      {
+        "cid": "66e06b7815c0df846c8c2124",
+        "music_title": "神的黄昏",
+        "target": 1340,
+        "prediction": 1218,
+        "max_bin_count": 6
+      },
+      {
+        "cid": "6715117410dff71a84537ab4",
+        "music_title": "青柳传说",
+        "target": 846,
+        "prediction": 1220,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6839cd3b50927eb748f98db4",
+        "music_title": "far in the blue sky...",
+        "target": 2553,
+        "prediction": 1683,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6839cd3b50927eb748f98db5",
+        "music_title": "far in the blue sky...",
+        "target": 2730,
+        "prediction": 1746,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6839cd3b50927eb748f98db6",
+        "music_title": "far in the blue sky...",
+        "target": 3167,
+        "prediction": 1816,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "68446d4150927eb748f98e14",
+        "music_title": "Deca Dance",
+        "target": 1117,
+        "prediction": 1158,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "69078cb0c5615a0dbb1438f5",
+        "music_title": "Sendan Life(katagiri bootleg)",
+        "target": 2253,
+        "prediction": 2471,
+        "max_bin_count": 12
+      },
+      {
+        "cid": "69441b0cc5615a0dbb143995",
+        "music_title": "Your voice so... feat. Such",
+        "target": 1675,
+        "prediction": 1507,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "69d4af9ec5615a0dbb143a95",
+        "music_title": "Eris",
+        "target": 1462,
+        "prediction": 1578,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6a15cdebc5615a0dbb143c02",
+        "music_title": "A C I - L",
+        "target": 843,
+        "prediction": 1130,
+        "max_bin_count": 2
+      },
+      {
+        "cid": "6a15cdebc5615a0dbb143c04",
+        "music_title": "A C I - L",
+        "target": 1338,
+        "prediction": 1317,
+        "max_bin_count": 3
+      },
+      {
+        "cid": "6a15cdebc5615a0dbb143c05",
+        "music_title": "A C I - L",
+        "target": 1654,
+        "prediction": 1362,
+        "max_bin_count": 5
+      },
+      {
+        "cid": "6a16e628c5615a0dbb143c24",
+        "music_title": "daze",
+        "target": 804,
+        "prediction": 915,
+        "max_bin_count": 4
+      },
+      {
+        "cid": "6a3d0a41c5615a0dbb143d56",
+        "music_title": "问",
+        "target": 778,
+        "prediction": 1777,
+        "max_bin_count": 1
+      }
+    ]
+  },
+  "candidates": [
+    {
+      "method": "argmax",
+      "threshold": 0.05,
+      "scale": 0.31988915746428037,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154574,
+      "bias": 0.008064516129032258,
+      "mae": 300.5241935483871,
+      "wmape": 0.24108350099952774,
+      "mean_ratio": 1.0846822831159044,
+      "correlation": 0.672821882125891,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144036,
+        "bias": 5.577586206896552,
+        "mae": 304.2844827586207,
+        "wmape": 0.24616253687521358,
+        "mean_ratio": 1.0951031305390864,
+        "correlation": 0.6584810930470475
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10538,
+        "bias": -80.75,
+        "mae": 246.0,
+        "wmape": 0.1759656652360515,
+        "mean_ratio": 0.9335799954797666,
+        "correlation": 0.8516380039459157
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.1,
+      "scale": 0.4346467807743463,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154570,
+      "bias": -0.024193548387096774,
+      "mae": 326.05645161290323,
+      "wmape": 0.26156573269587835,
+      "mean_ratio": 1.0957873564577187,
+      "correlation": 0.6415992484544889,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143345,
+        "bias": -0.3793103448275862,
+        "mae": 321.86206896551727,
+        "wmape": 0.2603825955965939,
+        "mean_ratio": 1.1029181993534936,
+        "correlation": 0.6335822142216557
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11225,
+        "bias": 5.125,
+        "mae": 386.875,
+        "wmape": 0.2767346208869814,
+        "mean_ratio": 0.9923901344689767,
+        "correlation": 0.7347290000627975
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.15,
+      "scale": 0.533254906560595,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154571,
+      "bias": -0.016129032258064516,
+      "mae": 306.1290322580645,
+      "wmape": 0.24557975843129137,
+      "mean_ratio": 1.1098330114212414,
+      "correlation": 0.651519196625928,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143479,
+        "bias": 0.7758620689655172,
+        "mae": 295.63793103448273,
+        "wmape": 0.23916757910299954,
+        "mean_ratio": 1.1180148000773094,
+        "correlation": 0.6652867012232716
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11092,
+        "bias": -11.5,
+        "mae": 458.25,
+        "wmape": 0.32778969957081544,
+        "mean_ratio": 0.9911970759082555,
+        "correlation": 0.5892245643335823
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.2,
+      "scale": 0.6090562707109393,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154572,
+      "bias": -0.008064516129032258,
+      "mae": 295.36290322580646,
+      "wmape": 0.23694306250121303,
+      "mean_ratio": 1.119870618719525,
+      "correlation": 0.6544135796672794,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143599,
+        "bias": 1.8103448275862069,
+        "mae": 282.8965517241379,
+        "wmape": 0.22885995438980675,
+        "mean_ratio": 1.1299675713465995,
+        "correlation": 0.6793315142253961
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10973,
+        "bias": -26.375,
+        "mae": 476.125,
+        "wmape": 0.3405758226037196,
+        "mean_ratio": 0.973464805626941,
+        "correlation": 0.5790069579281447
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.25,
+      "scale": 0.6645414250153696,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154570,
+      "bias": -0.024193548387096774,
+      "mae": 298.13709677419354,
+      "wmape": 0.23916854819405717,
+      "mean_ratio": 1.124499738354632,
+      "correlation": 0.6292827172352047,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143813,
+        "bias": 3.6551724137931036,
+        "mae": 288.6034482758621,
+        "wmape": 0.23347676600018133,
+        "mean_ratio": 1.136786015413404,
+        "correlation": 0.6372798963515187
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10757,
+        "bias": -53.375,
+        "mae": 436.375,
+        "wmape": 0.3121423462088698,
+        "mean_ratio": 0.9463487210024402,
+        "correlation": 0.659323170361149
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.3,
+      "scale": 0.7043654591023012,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154575,
+      "bias": 0.016129032258064516,
+      "mae": 294.93548387096774,
+      "wmape": 0.23660018243807132,
+      "mean_ratio": 1.1214602622040917,
+      "correlation": 0.6230507340527224,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144036,
+        "bias": 5.577586206896552,
+        "mae": 286.8189655172414,
+        "wmape": 0.23203314061748112,
+        "mean_ratio": 1.1352839157459222,
+        "correlation": 0.619709513894805
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10539,
+        "bias": -80.625,
+        "mae": 412.625,
+        "wmape": 0.29515379113018597,
+        "mean_ratio": 0.9210172858475524,
+        "correlation": 0.7311503552248555
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.35,
+      "scale": 0.7368268011554853,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154573,
+      "bias": 0.0,
+      "mae": 291.11290322580646,
+      "wmape": 0.233533670175257,
+      "mean_ratio": 1.1148130780399015,
+      "correlation": 0.6329226766391777,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144094,
+        "bias": 6.077586206896552,
+        "mae": 283.1810344827586,
+        "wmape": 0.22909009756675897,
+        "mean_ratio": 1.1286498252905701,
+        "correlation": 0.6284669205896792
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10479,
+        "bias": -88.125,
+        "mae": 406.125,
+        "wmape": 0.2905042918454936,
+        "mean_ratio": 0.9141802429052124,
+        "correlation": 0.7521168183130666
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.4,
+      "scale": 0.7675268507530127,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154575,
+      "bias": 0.016129032258064516,
+      "mae": 287.64516129032256,
+      "wmape": 0.2307518130592018,
+      "mean_ratio": 1.1084492922904923,
+      "correlation": 0.6408966121983245,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144060,
+        "bias": 5.7844827586206895,
+        "mae": 279.33620689655174,
+        "wmape": 0.22597967766007154,
+        "mean_ratio": 1.121454203850154,
+        "correlation": 0.6380451250146105
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10515,
+        "bias": -83.625,
+        "mae": 408.125,
+        "wmape": 0.2919349070100143,
+        "mean_ratio": 0.9198780746753976,
+        "correlation": 0.7446312223969355
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.45,
+      "scale": 0.7981009521055784,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154576,
+      "bias": 0.024193548387096774,
+      "mae": 284.55645161290323,
+      "wmape": 0.2282740193953666,
+      "mean_ratio": 1.1010530572755235,
+      "correlation": 0.6492032665841576,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144059,
+        "bias": 5.775862068965517,
+        "mae": 276.4655172413793,
+        "wmape": 0.22365732378355382,
+        "mean_ratio": 1.1132023924766818,
+        "correlation": 0.6483019463889177
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10517,
+        "bias": -83.375,
+        "mae": 401.875,
+        "wmape": 0.287464234620887,
+        "mean_ratio": 0.9248876968587346,
+        "correlation": 0.7272136769050271
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.5,
+      "scale": 0.8308187627990475,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154571,
+      "bias": -0.016129032258064516,
+      "mae": 284.8709677419355,
+      "wmape": 0.22852632736635764,
+      "mean_ratio": 1.0952599229974043,
+      "correlation": 0.6535884194333345,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144009,
+        "bias": 5.344827586206897,
+        "mae": 277.3448275862069,
+        "wmape": 0.2243686754214061,
+        "mean_ratio": 1.1065278270863665,
+        "correlation": 0.6537719859565263
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10562,
+        "bias": -77.75,
+        "mae": 394.0,
+        "wmape": 0.28183118741058655,
+        "mean_ratio": 0.9318753137074502,
+        "correlation": 0.7120912561654207
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.55,
+      "scale": 0.8695600810081008,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154574,
+      "bias": 0.008064516129032258,
+      "mae": 287.18548387096774,
+      "wmape": 0.23038305525544564,
+      "mean_ratio": 1.090595673815145,
+      "correlation": 0.6525306386190175,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144096,
+        "bias": 6.094827586206897,
+        "mae": 281.11206896551727,
+        "wmape": 0.22741632900710654,
+        "mean_ratio": 1.1017718516826778,
+        "correlation": 0.6530569618281733
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10478,
+        "bias": -88.25,
+        "mae": 375.25,
+        "wmape": 0.26841917024320455,
+        "mean_ratio": 0.9285410947359133,
+        "correlation": 0.6942165385511065
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.6,
+      "scale": 0.9181209090153126,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154570,
+      "bias": -0.024193548387096774,
+      "mae": 293.3306451612903,
+      "wmape": 0.2353127648425016,
+      "mean_ratio": 1.0846004100535864,
+      "correlation": 0.6520599953751226,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144231,
+        "bias": 7.258620689655173,
+        "mae": 286.58620689655174,
+        "wmape": 0.2318448416545202,
+        "mean_ratio": 1.0960437205551334,
+        "correlation": 0.6538402775031901
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10339,
+        "bias": -105.625,
+        "mae": 391.125,
+        "wmape": 0.27977467811158796,
+        "mean_ratio": 0.9186724077811527,
+        "correlation": 0.6711767778621648
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.65,
+      "scale": 0.9803887990359306,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154575,
+      "bias": 0.016129032258064516,
+      "mae": 295.9193548387097,
+      "wmape": 0.23738945352681257,
+      "mean_ratio": 1.077890754841103,
+      "correlation": 0.6561281351511463,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144430,
+        "bias": 8.974137931034482,
+        "mae": 288.5603448275862,
+        "wmape": 0.23344189582185523,
+        "mean_ratio": 1.0900639390139404,
+        "correlation": 0.6586402758109484
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10145,
+        "bias": -129.875,
+        "mae": 402.625,
+        "wmape": 0.28800071530758226,
+        "mean_ratio": 0.9013795843349611,
+        "correlation": 0.6631030118053991
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.7,
+      "scale": 1.0634683655777857,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154569,
+      "bias": -0.03225806451612903,
+      "mae": 293.61290322580646,
+      "wmape": 0.23553919507287818,
+      "mean_ratio": 1.071359650216712,
+      "correlation": 0.6650928924980233,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144666,
+        "bias": 11.008620689655173,
+        "mae": 287.3534482758621,
+        "wmape": 0.23246553082872465,
+        "mean_ratio": 1.0848368679800842,
+        "correlation": 0.6649652143304213
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 9903,
+        "bias": -160.125,
+        "mae": 384.375,
+        "wmape": 0.2749463519313305,
+        "mean_ratio": 0.8759399926478147,
+        "correlation": 0.706412915556787
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.75,
+      "scale": 1.1819314879951064,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154573,
+      "bias": 0.0,
+      "mae": 287.9032258064516,
+      "wmape": 0.23095883498411754,
+      "mean_ratio": 1.065836480249174,
+      "correlation": 0.6736794296488675,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144765,
+        "bias": 11.862068965517242,
+        "mae": 282.55172413793105,
+        "wmape": 0.228580992963198,
+        "mean_ratio": 1.0798442113941396,
+        "correlation": 0.671294680356951
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 9808,
+        "bias": -172.0,
+        "mae": 365.5,
+        "wmape": 0.261444921316166,
+        "mean_ratio": 0.8627243786471759,
+        "correlation": 0.7477661402239324
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.8,
+      "scale": 1.3517297467468867,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154570,
+      "bias": -0.024193548387096774,
+      "mae": 285.2016129032258,
+      "wmape": 0.22879157420765592,
+      "mean_ratio": 1.0598709992359412,
+      "correlation": 0.6743970698942896,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144715,
+        "bias": 11.431034482758621,
+        "mae": 278.9310344827586,
+        "wmape": 0.22565189798380628,
+        "mean_ratio": 1.0729182267474846,
+        "correlation": 0.6745268599795394
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 9855,
+        "bias": -166.125,
+        "mae": 376.125,
+        "wmape": 0.2690450643776824,
+        "mean_ratio": 0.8706862003185606,
+        "correlation": 0.7156566023723495
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.85,
+      "scale": 1.5870406686037557,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154575,
+      "bias": 0.016129032258064516,
+      "mae": 290.83870967741933,
+      "wmape": 0.23331370938003404,
+      "mean_ratio": 1.0488997329440586,
+      "correlation": 0.6724693621591389,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144676,
+        "bias": 11.094827586206897,
+        "mae": 282.92241379310343,
+        "wmape": 0.22888087649680242,
+        "mean_ratio": 1.0608750438284569,
+        "correlation": 0.6763160669578406
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 9899,
+        "bias": -160.625,
+        "mae": 405.625,
+        "wmape": 0.29014663805436336,
+        "mean_ratio": 0.875257725120281,
+        "correlation": 0.6739730982837114
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.9,
+      "scale": 1.9633802459099685,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154574,
+      "bias": 0.008064516129032258,
+      "mae": 315.8467741935484,
+      "wmape": 0.25337542779139954,
+      "mean_ratio": 1.0226244598778962,
+      "correlation": 0.6700687569175017,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144996,
+        "bias": 13.85344827586207,
+        "mae": 304.23275862068965,
+        "wmape": 0.24612069266122227,
+        "mean_ratio": 1.034148335934173,
+        "correlation": 0.6828167846257766
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 9578,
+        "bias": -200.75,
+        "mae": 484.25,
+        "wmape": 0.34638769670958514,
+        "mean_ratio": 0.8555282570618818,
+        "correlation": 0.577829717758719
+      }
+    },
+    {
+      "method": "argmax",
+      "threshold": 0.95,
+      "scale": 3.428479538649218,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154578,
+      "bias": 0.04032258064516129,
+      "mae": 461.4596774193548,
+      "wmape": 0.37018754892510336,
+      "mean_ratio": 0.9811591262651986,
+      "correlation": 0.5928168142059624,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 146690,
+        "bias": 28.45689655172414,
+        "mae": 440.57758620689657,
+        "wmape": 0.35642204074231637,
+        "mean_ratio": 0.9984213949053278,
+        "correlation": 0.6306271755338105
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 7888,
+        "bias": -412.0,
+        "mae": 764.25,
+        "wmape": 0.5466738197424893,
+        "mean_ratio": 0.7308562309833241,
+        "correlation": 0.20927885739566202
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.05,
+      "scale": 0.2584729040974944,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154573,
+      "bias": 0.0,
+      "mae": 332.7258064516129,
+      "wmape": 0.26691595556791936,
+      "mean_ratio": 1.0777805136589795,
+      "correlation": 0.6356271442595014,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143618,
+        "bias": 1.9741379310344827,
+        "mae": 333.0431034482759,
+        "wmape": 0.26942791985438214,
+        "mean_ratio": 1.0855604229699465,
+        "correlation": 0.6216147207975565
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10955,
+        "bias": -28.625,
+        "mae": 328.125,
+        "wmape": 0.23471030042918456,
+        "mean_ratio": 0.9649718286499624,
+        "correlation": 0.7957143127551883
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.1,
+      "scale": 0.35167952894923643,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154567,
+      "bias": -0.04838709677419355,
+      "mae": 355.741935483871,
+      "wmape": 0.28537972349634155,
+      "mean_ratio": 1.0854255384710634,
+      "correlation": 0.6065793962679751,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 142781,
+        "bias": -5.241379310344827,
+        "mae": 347.63793103448273,
+        "wmape": 0.28123496223559685,
+        "mean_ratio": 1.0886065854390259,
+        "correlation": 0.6009971231790611
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11786,
+        "bias": 75.25,
+        "mae": 473.25,
+        "wmape": 0.338519313304721,
+        "mean_ratio": 1.0393003574356057,
+        "correlation": 0.6686510245495644
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.15,
+      "scale": 0.43242524954120226,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154573,
+      "bias": 0.0,
+      "mae": 327.5483870967742,
+      "wmape": 0.26276257819929744,
+      "mean_ratio": 1.0986871390264932,
+      "correlation": 0.6152867821872738,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 142831,
+        "bias": -4.810344827586207,
+        "mae": 312.6034482758621,
+        "wmape": 0.2528924812921493,
+        "mean_ratio": 1.1020841018180918,
+        "correlation": 0.6336457287386725
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11742,
+        "bias": 69.75,
+        "mae": 544.25,
+        "wmape": 0.38930615164520743,
+        "mean_ratio": 1.0494311785483132,
+        "correlation": 0.5178633722534157
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.2,
+      "scale": 0.49527389008510203,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154576,
+      "bias": 0.024193548387096774,
+      "mae": 310.26612903225805,
+      "wmape": 0.24889857866509674,
+      "mean_ratio": 1.1086553686252336,
+      "correlation": 0.6223137363585098,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 142936,
+        "bias": -3.9051724137931036,
+        "mae": 293.3189655172414,
+        "wmape": 0.23729156350905578,
+        "mean_ratio": 1.1138420762525678,
+        "correlation": 0.6520999382701804
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11640,
+        "bias": 57.0,
+        "mae": 556.0,
+        "wmape": 0.3977110157367668,
+        "mean_ratio": 1.033448108028888,
+        "correlation": 0.5148989931235364
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.25,
+      "scale": 0.5410003604965753,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154573,
+      "bias": 0.0,
+      "mae": 306.56451612903226,
+      "wmape": 0.24592910792958667,
+      "mean_ratio": 1.1135716620061349,
+      "correlation": 0.6088499767191025,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143234,
+        "bias": -1.3362068965517242,
+        "mae": 294.11206896551727,
+        "wmape": 0.23793317479025589,
+        "mean_ratio": 1.121602076930262,
+        "correlation": 0.6202110410239671
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11339,
+        "bias": 19.375,
+        "mae": 487.125,
+        "wmape": 0.34844420600858367,
+        "mean_ratio": 0.9971306456062884,
+        "correlation": 0.6076633189750384
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.3,
+      "scale": 0.5731357782993508,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154576,
+      "bias": 0.024193548387096774,
+      "mae": 299.3467741935484,
+      "wmape": 0.24013896346709968,
+      "mean_ratio": 1.111272371364497,
+      "correlation": 0.6105582391257846,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143553,
+        "bias": 1.4137931034482758,
+        "mae": 289.4310344827586,
+        "wmape": 0.2341462734240423,
+        "mean_ratio": 1.12161890257956,
+        "correlation": 0.6083842712535991
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11023,
+        "bias": -20.125,
+        "mae": 443.125,
+        "wmape": 0.31697067238912735,
+        "mean_ratio": 0.9612476687460777,
+        "correlation": 0.6976246934402892
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.35,
+      "scale": 0.5987975470579804,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154573,
+      "bias": 0.0,
+      "mae": 294.4032258064516,
+      "wmape": 0.23617319971793263,
+      "mean_ratio": 1.10558413756934,
+      "correlation": 0.621781302822879,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143649,
+        "bias": 2.2413793103448274,
+        "mae": 284.8965517241379,
+        "wmape": 0.2304779306641374,
+        "mean_ratio": 1.1162990524910579,
+        "correlation": 0.6174198583557318
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10924,
+        "bias": -32.5,
+        "mae": 432.25,
+        "wmape": 0.3091917024320458,
+        "mean_ratio": 0.9502178712044334,
+        "correlation": 0.7281346738239398
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.4,
+      "scale": 0.6226179495132178,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154576,
+      "bias": 0.024193548387096774,
+      "mae": 291.3790322580645,
+      "wmape": 0.23374716153532635,
+      "mean_ratio": 1.1000786888107126,
+      "correlation": 0.6298195115236658,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143622,
+        "bias": 2.0086206896551726,
+        "mae": 281.62931034482756,
+        "wmape": 0.22783477114701964,
+        "mean_ratio": 1.1100805909321234,
+        "correlation": 0.6269532744804379
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10954,
+        "bias": -28.75,
+        "mae": 432.75,
+        "wmape": 0.309549356223176,
+        "mean_ratio": 0.9550511080502617,
+        "correlation": 0.7238198188562024
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.45,
+      "scale": 0.6458895695267385,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154571,
+      "bias": -0.016129032258064516,
+      "mae": 290.0483870967742,
+      "wmape": 0.2326797047349796,
+      "mean_ratio": 1.093573884142327,
+      "correlation": 0.6373168632986149,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143616,
+        "bias": 1.956896551724138,
+        "mae": 280.73275862068965,
+        "wmape": 0.22710947143783694,
+        "mean_ratio": 1.1028091883693791,
+        "correlation": 0.6362533151566584
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10955,
+        "bias": -28.625,
+        "mae": 425.125,
+        "wmape": 0.3040951359084406,
+        "mean_ratio": 0.9596619728500747,
+        "correlation": 0.7087846205311126
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.5,
+      "scale": 0.6704823457968249,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154575,
+      "bias": 0.016129032258064516,
+      "mae": 292.4032258064516,
+      "wmape": 0.23456877979983567,
+      "mean_ratio": 1.0884600420747208,
+      "correlation": 0.641446335854398,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143568,
+        "bias": 1.543103448275862,
+        "mae": 283.76724137931035,
+        "wmape": 0.2295643319919938,
+        "mean_ratio": 1.0968135721157866,
+        "correlation": 0.641691720066688
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 11007,
+        "bias": -22.125,
+        "mae": 417.625,
+        "wmape": 0.29873032904148783,
+        "mean_ratio": 0.9673338564792696,
+        "correlation": 0.693816179086915
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.55,
+      "scale": 0.6993841991195088,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154567,
+      "bias": -0.04838709677419355,
+      "mae": 296.3709677419355,
+      "wmape": 0.23775174189541512,
+      "mean_ratio": 1.0841550284544814,
+      "correlation": 0.6401030133287922,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143637,
+        "bias": 2.1379310344827585,
+        "mae": 289.7413793103448,
+        "wmape": 0.23439733870799015,
+        "mean_ratio": 1.0924070228397385,
+        "correlation": 0.64031290393663
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10930,
+        "bias": -31.75,
+        "mae": 392.5,
+        "wmape": 0.28075822603719597,
+        "mean_ratio": 0.9645011098682538,
+        "correlation": 0.6782691229910441
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.6,
+      "scale": 0.735298594792073,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154570,
+      "bias": -0.024193548387096774,
+      "mae": 301.5403225806452,
+      "wmape": 0.24189864982888343,
+      "mean_ratio": 1.0787113772718249,
+      "correlation": 0.6387764454067598,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143773,
+        "bias": 3.310344827586207,
+        "mae": 296.0,
+        "wmape": 0.23946048860093871,
+        "mean_ratio": 1.0872036086445531,
+        "correlation": 0.6396482459882376
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10797,
+        "bias": -48.375,
+        "mae": 381.875,
+        "wmape": 0.27315808297567956,
+        "mean_ratio": 0.9555740223672671,
+        "correlation": 0.6576183193777382
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.65,
+      "scale": 0.7810977705010814,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154569,
+      "bias": -0.03225806451612903,
+      "mae": 305.2903225806452,
+      "wmape": 0.24490693717531523,
+      "mean_ratio": 1.072429898839421,
+      "correlation": 0.6414984850332689,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 143973,
+        "bias": 5.0344827586206895,
+        "mae": 298.58620689655174,
+        "wmape": 0.24155269930050421,
+        "mean_ratio": 1.0816794460030277,
+        "correlation": 0.6423781098580701
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10596,
+        "bias": -73.5,
+        "mae": 402.5,
+        "wmape": 0.28791130185979974,
+        "mean_ratio": 0.9383114649671256,
+        "correlation": 0.6513046914866615
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.7,
+      "scale": 0.8418183402498666,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154562,
+      "bias": -0.08870967741935484,
+      "mae": 303.58870967741933,
+      "wmape": 0.24354188635790208,
+      "mean_ratio": 1.0662238631152468,
+      "correlation": 0.6479879356751955,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144220,
+        "bias": 7.163793103448276,
+        "mae": 297.5948275862069,
+        "wmape": 0.2407506851990041,
+        "mean_ratio": 1.07683481460463,
+        "correlation": 0.6454626883672688
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10342,
+        "bias": -105.25,
+        "mae": 390.5,
+        "wmape": 0.27932761087267527,
+        "mean_ratio": 0.9123650665191865,
+        "correlation": 0.6945141652549127
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.75,
+      "scale": 0.9281322429177025,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154577,
+      "bias": 0.03225806451612903,
+      "mae": 299.3225806451613,
+      "wmape": 0.24011955516163883,
+      "mean_ratio": 1.0610033749510412,
+      "correlation": 0.6533962068433301,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144349,
+        "bias": 8.275862068965518,
+        "mae": 294.3103448275862,
+        "wmape": 0.2380935776105559,
+        "mean_ratio": 1.0722398331508058,
+        "correlation": 0.6482093919094714
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10228,
+        "bias": -119.5,
+        "mae": 372.0,
+        "wmape": 0.26609442060085836,
+        "mean_ratio": 0.8980747310544553,
+        "correlation": 0.7356722464202351
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.8,
+      "scale": 1.0521826733920099,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154575,
+      "bias": 0.016129032258064516,
+      "mae": 294.38709677419354,
+      "wmape": 0.2361602608476254,
+      "mean_ratio": 1.0555354692385122,
+      "correlation": 0.6538617302057596,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144301,
+        "bias": 7.862068965517241,
+        "mae": 288.2758620689655,
+        "wmape": 0.23321175264490301,
+        "mean_ratio": 1.0658344678360343,
+        "correlation": 0.6511568151172893
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10274,
+        "bias": -113.75,
+        "mae": 383.0,
+        "wmape": 0.2739628040057225,
+        "mean_ratio": 0.9061999895744403,
+        "correlation": 0.7048059658682773
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.85,
+      "scale": 1.2260497802877675,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154569,
+      "bias": -0.03225806451612903,
+      "mae": 298.51612903225805,
+      "wmape": 0.23947261164627717,
+      "mean_ratio": 1.045528697221158,
+      "correlation": 0.6565098418321696,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144241,
+        "bias": 7.344827586206897,
+        "mae": 290.8448275862069,
+        "wmape": 0.23529001527313811,
+        "mean_ratio": 1.0546897335025114,
+        "correlation": 0.6582863037186083
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 10328,
+        "bias": -107.0,
+        "mae": 409.75,
+        "wmape": 0.2930972818311874,
+        "mean_ratio": 0.9126936711415292,
+        "correlation": 0.6608395642730538
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.9,
+      "scale": 1.511731166074974,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154572,
+      "bias": -0.008064516129032258,
+      "mae": 326.41129032258067,
+      "wmape": 0.2618503878426375,
+      "mean_ratio": 1.021855160711792,
+      "correlation": 0.6653956840296554,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 144632,
+        "bias": 10.71551724137931,
+        "mae": 314.4051724137931,
+        "wmape": 0.25435005474618,
+        "mean_ratio": 1.0309739686677248,
+        "correlation": 0.6780776841793243
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 9940,
+        "bias": -155.5,
+        "mae": 500.5,
+        "wmape": 0.35801144492131615,
+        "mean_ratio": 0.8896324453507699,
+        "correlation": 0.5600989581246384
+      }
+    },
+    {
+      "method": "expected",
+      "threshold": 0.95,
+      "scale": 2.7249537241075363,
+      "charts": 124,
+      "target_total": 154573,
+      "prediction_total": 154574,
+      "bias": 0.008064516129032258,
+      "mae": 463.05645161290323,
+      "wmape": 0.3714684970855195,
+      "mean_ratio": 0.9839759426600557,
+      "correlation": 0.5869552273900868,
+      "ordinary": {
+        "charts": 116,
+        "target_total": 143389,
+        "prediction_total": 146574,
+        "bias": 27.45689655172414,
+        "mae": 440.9913793103448,
+        "wmape": 0.35675679445424685,
+        "mean_ratio": 1.0000905185806752,
+        "correlation": 0.6273215578547325
+      },
+      "burst": {
+        "charts": 8,
+        "target_total": 11184,
+        "prediction_total": 8000,
+        "bias": -398.0,
+        "mae": 783.0,
+        "wmape": 0.5600858369098712,
+        "mean_ratio": 0.7503145918110715,
+        "correlation": 0.16343290608061506
+      }
+    }
+  ]
+}

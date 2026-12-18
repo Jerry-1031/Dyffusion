@@ -1,0 +1,172 @@
+{
+  "manifest": "D:\\Dyffusion\\processed\\v2_ms\\rhythm_manifest.csv",
+  "splits": {
+    "train": {
+      "charts": 3789,
+      "songs": 2923,
+      "multi_difficulty_songs": 503,
+      "charts_with_same_song_reference": 1369,
+      "chart_coverage": 0.3613090525204539,
+      "max_difficulties": 6
+    },
+    "validation": {
+      "charts": 124,
+      "songs": 94,
+      "multi_difficulty_songs": 16,
+      "charts_with_same_song_reference": 46,
+      "chart_coverage": 0.3709677419354839,
+      "max_difficulties": 4
+    },
+    "test": {
+      "charts": 119,
+      "songs": 94,
+      "multi_difficulty_songs": 13,
+      "charts_with_same_song_reference": 38,
+      "chart_coverage": 0.31932773109243695,
+      "max_difficulties": 5
+    }
+  },
+  "train_difficulty_combinations": [
+    {
+      "combination": "HARD+MEGA",
+      "songs": 85
+    },
+    {
+      "combination": "GIGA+MEGA",
+      "songs": 65
+    },
+    {
+      "combination": "HARD+MEGA+NORMAL",
+      "songs": 48
+    },
+    {
+      "combination": "CASUAL+HARD+NORMAL",
+      "songs": 41
+    },
+    {
+      "combination": "GIGA+HARD",
+      "songs": 37
+    },
+    {
+      "combination": "GIGA+HARD+MEGA",
+      "songs": 29
+    },
+    {
+      "combination": "CASUAL+HARD+MEGA+NORMAL",
+      "songs": 25
+    },
+    {
+      "combination": "GIGA+HARD+NORMAL",
+      "songs": 19
+    },
+    {
+      "combination": "CASUAL+HARD+MEGA",
+      "songs": 19
+    },
+    {
+      "combination": "GIGA+TERA",
+      "songs": 17
+    },
+    {
+      "combination": "GIGA+HARD+MEGA+NORMAL",
+      "songs": 15
+    },
+    {
+      "combination": "CASUAL+GIGA+HARD+MEGA+NORMAL",
+      "songs": 15
+    },
+    {
+      "combination": "CASUAL+MEGA+NORMAL",
+      "songs": 13
+    },
+    {
+      "combination": "HARD+NORMAL",
+      "songs": 12
+    },
+    {
+      "combination": "CASUAL+GIGA+HARD",
+      "songs": 12
+    },
+    {
+      "combination": "CASUAL+GIGA+HARD+MEGA",
+      "songs": 6
+    },
+    {
+      "combination": "GIGA+MEGA+NORMAL",
+      "songs": 5
+    },
+    {
+      "combination": "MEGA+NORMAL",
+      "songs": 4
+    },
+    {
+      "combination": "GIGA+NORMAL",
+      "songs": 4
+    },
+    {
+      "combination": "CASUAL+GIGA+MEGA+NORMAL",
+      "songs": 4
+    },
+    {
+      "combination": "CASUAL+GIGA+HARD+NORMAL",
+      "songs": 4
+    },
+    {
+      "combination": "CASUAL+GIGA+MEGA",
+      "songs": 3
+    },
+    {
+      "combination": "CASUAL+GIGA+HARD+MEGA+NORMAL+TERA",
+      "songs": 3
+    },
+    {
+      "combination": "CASUAL+MEGA",
+      "songs": 3
+    },
+    {
+      "combination": "CASUAL+GIGA+NORMAL",
+      "songs": 2
+    },
+    {
+      "combination": "GIGA+MEGA+TERA",
+      "songs": 2
+    },
+    {
+      "combination": "CASUAL+GIGA",
+      "songs": 2
+    },
+    {
+      "combination": "CASUAL+HARD",
+      "songs": 2
+    },
+    {
+      "combination": "CASUAL+NORMAL",
+      "songs": 1
+    },
+    {
+      "combination": "MEGA+TERA",
+      "songs": 1
+    },
+    {
+      "combination": "GIGA+HARD+MEGA+TERA",
+      "songs": 1
+    },
+    {
+      "combination": "NORMAL+TERA",
+      "songs": 1
+    },
+    {
+      "combination": "CASUAL+GIGA+NORMAL+TERA",
+      "songs": 1
+    },
+    {
+      "combination": "HARD+TERA",
+      "songs": 1
+    },
+    {
+      "combination": "GIGA+HARD+TERA",
+      "songs": 1
+    }
+  ],
+  "decision": "Reference charts are optional: use a dropout-trained branch and preserve reference-free inference. Never move siblings across song-level splits."
+}

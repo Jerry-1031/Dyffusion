@@ -1,0 +1,245 @@
+{
+  "selected_51_median": {
+    "exact_position_repeat_rate": 0.07983761840324763,
+    "near_position_repeat_rate": 0.12218649517684887,
+    "longest_tap_hold_type_run": 141.0,
+    "longest_tap_hold_run_duration_ms": 29231.0,
+    "tap_hold_events_in_4_plus_runs_ratio": 0.884732052578362,
+    "chord_same_position_pair_ratio": 0.02356020942408377,
+    "cross_side_chord_same_position_pair_ratio": 0.050387596899224806,
+    "chord_all_same_position_group_ratio": 0.0149812734082397
+  },
+  "selected_chart_count": 51,
+  "comparisons": {
+    "emptiness": {
+      "events": 1952,
+      "exact_position_repeat_rate": 0.06670087224217547,
+      "near_position_repeat_rate": 0.10672139558748076,
+      "longest_tap_hold_type_run": 408,
+      "longest_tap_hold_run_duration_ms": 106530,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.9843517138599106,
+      "chord_same_position_pair_ratio": 0.030710172744721688,
+      "cross_side_chord_same_position_pair_ratio": 0.036923076923076927,
+      "chord_all_same_position_group_ratio": 0.019753086419753086,
+      "sides": {
+        "front": {
+          "events": 1463,
+          "exact_position_repeat_rate": 0.0560875512995896,
+          "near_position_repeat_rate": 0.08891928864569083,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 1234,
+          "longest_tap_hold_type_run": 408,
+          "tap_hold_switch_rate": 0.021086780210867802,
+          "longest_tap_hold_run_duration_ms": 40865,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9829821717990276
+        },
+        "left": {
+          "events": 381,
+          "exact_position_repeat_rate": 0.09473684210526316,
+          "near_position_repeat_rate": 0.16052631578947368,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 108,
+          "exact_position_repeat_rate": 0.11214953271028037,
+          "near_position_repeat_rate": 0.1588785046728972,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 108,
+          "longest_tap_hold_type_run": 108,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 106530,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        }
+      }
+    },
+    "babel": {
+      "events": 1776,
+      "exact_position_repeat_rate": 0.11280315848843768,
+      "near_position_repeat_rate": 0.1263395375070502,
+      "longest_tap_hold_type_run": 570,
+      "longest_tap_hold_run_duration_ms": 116321,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.9829157175398633,
+      "chord_same_position_pair_ratio": 0.02857142857142857,
+      "cross_side_chord_same_position_pair_ratio": 0.044,
+      "chord_all_same_position_group_ratio": 0.014326647564469915,
+      "sides": {
+        "front": {
+          "events": 1518,
+          "exact_position_repeat_rate": 0.07514831905075807,
+          "near_position_repeat_rate": 0.08767303889255108,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 1498,
+          "longest_tap_hold_type_run": 570,
+          "tap_hold_switch_rate": 0.020708082832331328,
+          "longest_tap_hold_run_duration_ms": 45365,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9799732977303071
+        },
+        "left": {
+          "events": 127,
+          "exact_position_repeat_rate": 0.42063492063492064,
+          "near_position_repeat_rate": 0.42857142857142855,
+          "longest_exact_position_run": 10,
+          "tap_hold_events": 127,
+          "longest_tap_hold_type_run": 127,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 115583,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        },
+        "right": {
+          "events": 131,
+          "exact_position_repeat_rate": 0.25384615384615383,
+          "near_position_repeat_rate": 0.2846153846153846,
+          "longest_exact_position_run": 8,
+          "tap_hold_events": 131,
+          "longest_tap_hold_type_run": 131,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 116321,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        }
+      }
+    },
+    "alb": {
+      "events": 1968,
+      "exact_position_repeat_rate": 0.08600508905852418,
+      "near_position_repeat_rate": 0.15012722646310434,
+      "longest_tap_hold_type_run": 510,
+      "longest_tap_hold_run_duration_ms": 96430,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.9987063389391979,
+      "chord_same_position_pair_ratio": 0.012578616352201259,
+      "cross_side_chord_same_position_pair_ratio": 0.012861736334405145,
+      "chord_all_same_position_group_ratio": 0.012903225806451613,
+      "sides": {
+        "front": {
+          "events": 1014,
+          "exact_position_repeat_rate": 0.08983218163869694,
+          "near_position_repeat_rate": 0.1441263573543929,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 773,
+          "longest_tap_hold_type_run": 510,
+          "tap_hold_switch_rate": 0.0025906735751295338,
+          "longest_tap_hold_run_duration_ms": 96430,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9987063389391979
+        },
+        "left": {
+          "events": 481,
+          "exact_position_repeat_rate": 0.09166666666666666,
+          "near_position_repeat_rate": 0.15833333333333333,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        },
+        "right": {
+          "events": 473,
+          "exact_position_repeat_rate": 0.07203389830508475,
+          "near_position_repeat_rate": 0.15466101694915255,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        }
+      }
+    },
+    "angels_salad": {
+      "events": 2732,
+      "exact_position_repeat_rate": 0.07511909124221326,
+      "near_position_repeat_rate": 0.09747160131916453,
+      "longest_tap_hold_type_run": 269,
+      "longest_tap_hold_run_duration_ms": 133557,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.925067385444744,
+      "chord_same_position_pair_ratio": 0.028785982478097622,
+      "cross_side_chord_same_position_pair_ratio": 0.03289473684210526,
+      "chord_all_same_position_group_ratio": 0.022617124394184167,
+      "sides": {
+        "front": {
+          "events": 2357,
+          "exact_position_repeat_rate": 0.06918505942275043,
+          "near_position_repeat_rate": 0.0899830220713073,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 1526,
+          "longest_tap_hold_type_run": 269,
+          "tap_hold_switch_rate": 0.08918032786885247,
+          "longest_tap_hold_run_duration_ms": 22965,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.9089121887287025
+        },
+        "left": {
+          "events": 191,
+          "exact_position_repeat_rate": 0.09473684210526316,
+          "near_position_repeat_rate": 0.12105263157894737,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 167,
+          "longest_tap_hold_type_run": 167,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 133557,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        },
+        "right": {
+          "events": 184,
+          "exact_position_repeat_rate": 0.13114754098360656,
+          "near_position_repeat_rate": 0.16939890710382513,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 162,
+          "longest_tap_hold_type_run": 162,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 128472,
+          "tap_hold_events_in_4_plus_runs_ratio": 1.0
+        }
+      }
+    },
+    "9th5in": {
+      "events": 2146,
+      "exact_position_repeat_rate": 0.10639290713952403,
+      "near_position_repeat_rate": 0.13252449836677554,
+      "longest_tap_hold_type_run": 103,
+      "longest_tap_hold_run_duration_ms": 11485,
+      "tap_hold_events_in_4_plus_runs_ratio": 0.9300074460163812,
+      "chord_same_position_pair_ratio": 0.05281090289608177,
+      "cross_side_chord_same_position_pair_ratio": 0.05057471264367816,
+      "chord_all_same_position_group_ratio": 0.05030181086519115,
+      "sides": {
+        "front": {
+          "events": 1551,
+          "exact_position_repeat_rate": 0.09419354838709677,
+          "near_position_repeat_rate": 0.11741935483870967,
+          "longest_exact_position_run": 4,
+          "tap_hold_events": 983,
+          "longest_tap_hold_type_run": 103,
+          "tap_hold_switch_rate": 0.059063136456211814,
+          "longest_tap_hold_run_duration_ms": 11350,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.948118006103764
+        },
+        "left": {
+          "events": 360,
+          "exact_position_repeat_rate": 0.10306406685236769,
+          "near_position_repeat_rate": 0.13649025069637882,
+          "longest_exact_position_run": 3,
+          "tap_hold_events": 360,
+          "longest_tap_hold_type_run": 43,
+          "tap_hold_switch_rate": 0.12813370473537605,
+          "longest_tap_hold_run_duration_ms": 11485,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.8805555555555555
+        },
+        "right": {
+          "events": 235,
+          "exact_position_repeat_rate": 0.19230769230769232,
+          "near_position_repeat_rate": 0.2264957264957265,
+          "longest_exact_position_run": 5,
+          "tap_hold_events": 0,
+          "longest_tap_hold_type_run": 0,
+          "tap_hold_switch_rate": 0.0,
+          "longest_tap_hold_run_duration_ms": 0,
+          "tap_hold_events_in_4_plus_runs_ratio": 0.0
+        }
+      }
+    }
+  }
+}

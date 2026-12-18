@@ -1,0 +1,225 @@
+{
+  "current_controlled_checkpoint": "D:/Dyffusion/runs/sparse_decoder_v12_direct_controls/checkpoint_0000500.pt",
+  "test_metrics": {
+    "v2": {
+      "all": {
+        "loss": 2.526553671900966,
+        "eos_f1": 0.18943170488534397,
+        "delta_coarse_accuracy": 0.5419258932995651,
+        "side_accuracy": 0.773275339976876,
+        "type_accuracy": 0.7607774046137753,
+        "position_expectation_mae": 1.1251362660353466,
+        "width_mae": 0.2696966360182789,
+        "duration_coarse_accuracy": 0.44706632653061223
+      },
+      "focus": {
+        "loss": 2.5927887788185706,
+        "eos_f1": 0.18120805369127516,
+        "delta_coarse_accuracy": 0.5391996429634037,
+        "side_accuracy": 0.7762570663493008,
+        "type_accuracy": 0.7575126450461173,
+        "position_expectation_mae": 1.1289906277893484,
+        "width_mae": 0.2938783100267778,
+        "duration_coarse_accuracy": 0.44407345575959933
+      }
+    },
+    "v10": {
+      "all": {
+        "loss": 2.441224983760289,
+        "eos_f1": 0.20361990950226241,
+        "delta_coarse_accuracy": 0.5595991851566371,
+        "side_accuracy": 0.7726697131531135,
+        "type_accuracy": 0.765622419203876,
+        "position_expectation_mae": 1.1234184881352198,
+        "width_mae": 0.26141055992952705,
+        "duration_coarse_accuracy": 0.46875
+      },
+      "focus": {
+        "loss": 2.503253858823043,
+        "eos_f1": 0.17457305502846301,
+        "delta_coarse_accuracy": 0.5585391252603392,
+        "side_accuracy": 0.7699345432906873,
+        "type_accuracy": 0.7613805415055043,
+        "position_expectation_mae": 1.1272389169889914,
+        "width_mae": 0.28522017256768817,
+        "duration_coarse_accuracy": 0.4699499165275459
+      }
+    },
+    "v11": {
+      "all": {
+        "loss": 2.4439242537282095,
+        "eos_f1": 0.20022497187851518,
+        "delta_coarse_accuracy": 0.5651048835544789,
+        "side_accuracy": 0.7730551120409624,
+        "type_accuracy": 0.7668336728514012,
+        "position_expectation_mae": 1.1228238727082531,
+        "width_mae": 0.2592798546495623,
+        "duration_coarse_accuracy": 0.48086734693877553
+      },
+      "focus": {
+        "loss": 2.506271773423904,
+        "eos_f1": 0.18867924528301885,
+        "delta_coarse_accuracy": 0.56359714370723,
+        "side_accuracy": 0.7717197262719429,
+        "type_accuracy": 0.7637607854805117,
+        "position_expectation_mae": 1.1267368342755133,
+        "width_mae": 0.283918476643856,
+        "duration_coarse_accuracy": 0.4791318864774624
+      }
+    },
+    "v12": {
+      "all": {
+        "loss": 2.40551841008563,
+        "eos_f1": 0.22935779816513766,
+        "delta_coarse_accuracy": 0.5669768210097451,
+        "side_accuracy": 0.7765787590155812,
+        "type_accuracy": 0.76931123713043,
+        "position_expectation_mae": 1.1229986786323845,
+        "width_mae": 0.25886692726972416,
+        "duration_coarse_accuracy": 0.48214285714285715
+      },
+      "focus": {
+        "loss": 2.4723175978049254,
+        "eos_f1": 0.20202020202020202,
+        "delta_coarse_accuracy": 0.5659773876822374,
+        "side_accuracy": 0.775215709610235,
+        "type_accuracy": 0.7664385599523951,
+        "position_expectation_mae": 1.1270566795596548,
+        "width_mae": 0.2826986016066647,
+        "duration_coarse_accuracy": 0.48580968280467446
+      }
+    }
+  },
+  "control_ablations": {
+    "v12_actual": {
+      "loss": 2.4723175978049254,
+      "eos_f1": 0.20202020202020202,
+      "delta_coarse_accuracy": 0.5659773876822374,
+      "side_accuracy": 0.775215709610235,
+      "type_accuracy": 0.7664385599523951,
+      "position_expectation_mae": 1.1270566795596548,
+      "width_mae": 0.2826986016066647,
+      "duration_coarse_accuracy": 0.48580968280467446
+    },
+    "v12_no_level": {
+      "loss": 2.4678991238276162,
+      "eos_f1": 0.18285714285714288,
+      "delta_coarse_accuracy": 0.5663493008033323,
+      "side_accuracy": 0.7743975007438263,
+      "type_accuracy": 0.766959238321928,
+      "position_expectation_mae": 1.1270269265099673,
+      "width_mae": 0.28292174947932164,
+      "duration_coarse_accuracy": 0.48330550918196996
+    },
+    "v12_no_direct_metadata": {
+      "loss": 2.472797752955021,
+      "eos_f1": 0.203240058910162,
+      "delta_coarse_accuracy": 0.5659773876822374,
+      "side_accuracy": 0.775364474858673,
+      "type_accuracy": 0.7665129425766141,
+      "position_expectation_mae": 1.127041803034811,
+      "width_mae": 0.2826986016066647,
+      "duration_coarse_accuracy": 0.48580968280467446
+    }
+  },
+  "listening_set": {
+    "count": 51,
+    "evaluation_ranked_count": 26,
+    "evaluation_unranked_count": 25,
+    "metadata_group_mismatch_count": 2,
+    "variable_candidate_count": 2
+  },
+  "selected_style_top_differences": [
+    {
+      "feature": "median_ioi_ms",
+      "ranked_median": 115.0,
+      "unranked_median": 82.0,
+      "standardized_unranked_minus_ranked": -1.8548495885606366
+    },
+    {
+      "feature": "p90_ioi_ms",
+      "ranked_median": 239.0,
+      "unranked_median": 164.0,
+      "standardized_unranked_minus_ranked": -1.58083771752327
+    },
+    {
+      "feature": "mean_width",
+      "ranked_median": 1.215733393413931,
+      "unranked_median": 1.350187149095446,
+      "standardized_unranked_minus_ranked": 1.5375161405201887
+    },
+    {
+      "feature": "width_std",
+      "ranked_median": 0.5004890891774489,
+      "unranked_median": 0.6853858403382439,
+      "standardized_unranked_minus_ranked": 1.0983636612035477
+    },
+    {
+      "feature": "game_note_density",
+      "ranked_median": 10.588112791006028,
+      "unranked_median": 12.949987919787388,
+      "standardized_unranked_minus_ranked": 1.00130261687974
+    },
+    {
+      "feature": "event_density",
+      "ranked_median": 9.758656288703751,
+      "unranked_median": 11.511626241063624,
+      "standardized_unranked_minus_ranked": 0.8524293811657307
+    },
+    {
+      "feature": "right_mean_center",
+      "ranked_median": 2.9695545977011495,
+      "unranked_median": 2.7480680061823803,
+      "standardized_unranked_minus_ranked": -0.8440863651202255
+    },
+    {
+      "feature": "mean_chord_size",
+      "ranked_median": 2.2083307465466397,
+      "unranked_median": 2.288908765652952,
+      "standardized_unranked_minus_ranked": 0.6088241478835221
+    },
+    {
+      "feature": "density_1s_cv",
+      "ranked_median": 0.4759320756962831,
+      "unranked_median": 0.5346822976312636,
+      "standardized_unranked_minus_ranked": 0.5704067369070355
+    },
+    {
+      "feature": "median_hold_ms",
+      "ranked_median": 195.25,
+      "unranked_median": 135.0,
+      "standardized_unranked_minus_ranked": -0.5644176147009009
+    },
+    {
+      "feature": "layout_bigram_entropy",
+      "ranked_median": 3.171224827190075,
+      "unranked_median": 3.395428486942282,
+      "standardized_unranked_minus_ranked": 0.5537091549222413
+    },
+    {
+      "feature": "type_hold_ratio",
+      "ranked_median": 0.08789217791012346,
+      "unranked_median": 0.11579980372914622,
+      "standardized_unranked_minus_ranked": 0.5222059250013886
+    },
+    {
+      "feature": "side_right_ratio",
+      "ranked_median": 0.10291152328885089,
+      "unranked_median": 0.11738703339882121,
+      "standardized_unranked_minus_ranked": 0.4118947877722677
+    },
+    {
+      "feature": "rest_second_fraction",
+      "ranked_median": 0.0546875,
+      "unranked_median": 0.06716417910447761,
+      "standardized_unranked_minus_ranked": 0.3885074264128854
+    },
+    {
+      "feature": "front_mean_center",
+      "ranked_median": 2.502724831184776,
+      "unranked_median": 2.521018593371059,
+      "standardized_unranked_minus_ranked": 0.3477982398638219
+    }
+  ],
+  "decision": "Promote v12 as the current controllable decoder because it accepts every required generation condition and improves broad/focus automatic metrics. Keep v2 as the human style baseline until blind reviews are collected."
+}

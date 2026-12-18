@@ -1,0 +1,72 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v18_audio_onset_layout\\checkpoint_0001000.pt",
+  "split": "validation",
+  "windows_per_chart": 2,
+  "examples": 12500,
+  "audio_layout_side_bias": 0.0296647772192955,
+  "audio_layout_cross_side_bias": -0.3406774401664734,
+  "decision_audio_layout_side_bias": 0.949999988079071,
+  "decision_audio_layout_cross_side_bias": 0.20000000298023224,
+  "baseline_nll": 0.7611759901046753,
+  "fitted_nll": 0.7597867250442505,
+  "baseline": {
+    "grouped_layout_accuracy": 0.6997600197792053,
+    "side_presence": {
+      "precision": 0.6884735202492211,
+      "recall": 0.058807876530069185,
+      "f1": 0.10835989213042413
+    },
+    "pure_side": {
+      "precision": 0.2631578947368421,
+      "recall": 0.007503751875937969,
+      "f1": 0.014591439688715954
+    },
+    "cross_side": {
+      "precision": 0.3333333333333333,
+      "recall": 0.025,
+      "f1": 0.046511627906976744
+    },
+    "predicted_side_onset_ratio": 0.025679999962449074,
+    "target_side_onset_ratio": 0.3006399869918823
+  },
+  "fitted": {
+    "grouped_layout_accuracy": 0.7003200054168701,
+    "side_presence": {
+      "precision": 0.68,
+      "recall": 0.0633315593400745,
+      "f1": 0.11587147030185005
+    },
+    "pure_side": {
+      "precision": 0.25,
+      "recall": 0.007503751875937969,
+      "f1": 0.014570179698882952
+    },
+    "cross_side": {
+      "precision": 0.75,
+      "recall": 0.009375,
+      "f1": 0.018518518518518517
+    },
+    "predicted_side_onset_ratio": 0.02800000086426735,
+    "target_side_onset_ratio": 0.3006399869918823
+  },
+  "decision_calibrated": {
+    "grouped_layout_accuracy": 0.6399999856948853,
+    "side_presence": {
+      "precision": 0.4505928853754941,
+      "recall": 0.4550292708887706,
+      "f1": 0.45280021183635644
+    },
+    "pure_side": {
+      "precision": 0.2948717948717949,
+      "recall": 0.1265632816408204,
+      "f1": 0.17710885544277216
+    },
+    "cross_side": {
+      "precision": 0.304,
+      "recall": 0.11875,
+      "f1": 0.1707865168539326
+    },
+    "predicted_side_onset_ratio": 0.303600013256073,
+    "target_side_onset_ratio": 0.3006399869918823
+  }
+}

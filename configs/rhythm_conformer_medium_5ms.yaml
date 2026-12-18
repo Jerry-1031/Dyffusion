@@ -1,0 +1,35 @@
+dataset:
+  root: D:/Dyffusion/processed/v1
+  manifest: D:/Dyffusion/processed/v1/rhythm_manifest.csv
+  feature_root: D:/Dyffusion/features/logmel_16k_80_25mswin_5ms
+  sample_rate: 16000
+  n_mels: 80
+  n_fft: 512
+  win_length: 400
+  hop_length: 80
+  window_beats: 8
+  ticks_per_beat: 48
+  max_events_per_tick: 7
+
+model:
+  d_model: 256
+  num_heads: 8
+  ffn_dim: 1024
+  num_layers: 8
+  conv_kernel_size: 31
+  dropout: 0.1
+
+training:
+  seed: 20260717
+  batch_size: 12
+  num_workers: 4
+  learning_rate: 0.0003
+  weight_decay: 0.01
+  max_steps: 2000
+  warmup_steps: 200
+  gradient_accumulation: 2
+  gradient_clip_norm: 1.0
+  validate_every: 250
+  save_every: 500
+  presence_pos_weight: 16.0
+  output_dir: D:/Dyffusion/runs/rhythm_conformer_medium_5ms_v1

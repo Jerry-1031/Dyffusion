@@ -1,0 +1,82 @@
+{
+  "primary_decoder": "D:\\Dyffusion\\runs\\sparse_decoder_v2\\checkpoint_0001000.pt",
+  "v7_hierarchical_position": {
+    "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v7_hierarchical_position\\checkpoint_0001000.pt",
+    "test_expectation_mae": 1.123176237405715,
+    "test_hierarchical_mae": 1.2590045697296701,
+    "first_death_position_mae": 1.066685520361992,
+    "decision": "negative; do not promote"
+  },
+  "v8_layout_conditioned_geometry": {
+    "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v8_layout_conditioned_geometry\\checkpoint_0001000.pt",
+    "test_v2_position_expectation_mae": 1.1251362660353466,
+    "test_v8_position_expectation_mae": 1.1234418873534107,
+    "test_v2_width_mae": 0.2696966360182789,
+    "test_v8_width_mae": 0.2467598964928701,
+    "full_song_v2_position_mae_mean": 1.1522707620284427,
+    "full_song_v8_position_mae_mean": 1.1495865075952478,
+    "decision": "marginal positive ablation; keep v2 as primary"
+  },
+  "full_song_comparisons": [
+    {
+      "slug": "first_death",
+      "title": "first death",
+      "variable_candidate": false,
+      "f1_20ms": 0.6646616541353384,
+      "v2_position_mae": 1.0385180995475125,
+      "v8_position_mae": 1.0337669683257937,
+      "position_delta_v8_minus_v2": -0.004751131221718774,
+      "v2_width_mae": 0.5471719457013573,
+      "v8_width_mae": 0.5471719457013573
+    },
+    {
+      "slug": "confession",
+      "title": "Confession (MUSYNC edit)",
+      "variable_candidate": false,
+      "f1_20ms": 0.6652719665271967,
+      "v2_position_mae": 1.1939203354297696,
+      "v8_position_mae": 1.196226415094341,
+      "position_delta_v8_minus_v2": 0.0023060796645713033,
+      "v2_width_mae": 0.04067085953878406,
+      "v8_width_mae": 0.04067085953878406
+    },
+    {
+      "slug": "scarlet",
+      "title": "Scarlet",
+      "variable_candidate": false,
+      "f1_20ms": 0.5583090379008746,
+      "v2_position_mae": 1.1895561357702351,
+      "v8_position_mae": 1.1819843342036553,
+      "position_delta_v8_minus_v2": -0.007571801566579772,
+      "v2_width_mae": 0.17493472584856398,
+      "v8_width_mae": 0.17493472584856398
+    },
+    {
+      "slug": "urania_variable",
+      "title": "Urania",
+      "variable_candidate": true,
+      "f1_20ms": 0.37587006960556846,
+      "v2_position_mae": 1.1870884773662538,
+      "v8_position_mae": 1.1863683127572016,
+      "position_delta_v8_minus_v2": -0.0007201646090522207,
+      "v2_width_mae": 0.3291152263374486,
+      "v8_width_mae": 0.3291152263374486
+    }
+  ],
+  "candidate_sampling": {
+    "temperature_0_7": {
+      "temperature": 0.7,
+      "selected_position_mae": 1.356617647058824,
+      "oracle_position_mae": 1.3181561085972853,
+      "selected_index": 5
+    },
+    "temperature_0_25": {
+      "temperature": 0.25,
+      "selected_position_mae": 1.343042986425339,
+      "oracle_position_mae": 1.2477941176470595,
+      "selected_index": 5
+    },
+    "deterministic_v2_first_death_position_mae": 1.0385180995475125,
+    "decision": "negative; direct categorical geometry sampling has no useful oracle gain"
+  }
+}

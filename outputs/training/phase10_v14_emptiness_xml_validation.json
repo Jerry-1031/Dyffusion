@@ -1,0 +1,14 @@
+{
+  "files": 1,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase10_v14_emptiness_learned.xml",
+      "semantic_events": 1444,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

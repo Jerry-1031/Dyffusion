@@ -1,0 +1,255 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v20_geometry_interactions\\checkpoint_0002000.pt",
+  "split": "validation",
+  "windows_per_chart": 2,
+  "examples": 12744,
+  "audio_layout_side_bias": 0.097287118434906,
+  "audio_layout_cross_side_bias": 0.047366663813591,
+  "decision_audio_layout_side_bias": 0.8999999761581421,
+  "decision_audio_layout_cross_side_bias": 0.30000001192092896,
+  "baseline_nll": 0.776926577091217,
+  "fitted_nll": 0.7759440541267395,
+  "baseline": {
+    "grouped_layout_accuracy": 0.6812617778778076,
+    "side_presence": {
+      "precision": 0.6548507462686567,
+      "recall": 0.0857352222765022,
+      "f1": 0.15161987041036717
+    },
+    "pure_side": {
+      "precision": 0.40625,
+      "recall": 0.021181262729124236,
+      "f1": 0.0402632597754549
+    },
+    "cross_side": {
+      "precision": 0.3855421686746988,
+      "recall": 0.06584362139917696,
+      "f1": 0.1124780316344464
+    },
+    "predicted_side_onset_ratio": 0.04205900803208351,
+    "target_side_onset_ratio": 0.32124921679496765
+  },
+  "fitted": {
+    "grouped_layout_accuracy": 0.6807125210762024,
+    "side_presence": {
+      "precision": 0.6366279069767442,
+      "recall": 0.10698583292623351,
+      "f1": 0.18318695106649938
+    },
+    "pure_side": {
+      "precision": 0.46153846153846156,
+      "recall": 0.03177189409368635,
+      "f1": 0.05945121951219512
+    },
+    "cross_side": {
+      "precision": 0.3695652173913043,
+      "recall": 0.06995884773662552,
+      "f1": 0.11764705882352941
+    },
+    "predicted_side_onset_ratio": 0.053986188024282455,
+    "target_side_onset_ratio": 0.32124921679496765
+  },
+  "decision_calibrated": {
+    "grouped_layout_accuracy": 0.6337099671363831,
+    "side_presence": {
+      "precision": 0.4876255819652046,
+      "recall": 0.4860771861260381,
+      "f1": 0.48685015290519884
+    },
+    "pure_side": {
+      "precision": 0.43404634581105167,
+      "recall": 0.1983706720977597,
+      "f1": 0.2722952194576461
+    },
+    "cross_side": {
+      "precision": 0.3076923076923077,
+      "recall": 0.13168724279835392,
+      "f1": 0.18443804034582134
+    },
+    "predicted_side_onset_ratio": 0.32022911310195923,
+    "target_side_onset_ratio": 0.32124921679496765
+  },
+  "region_pair_decision_calibration": {
+    "PAD|PAD": {
+      "examples": 6390,
+      "audio_layout_side_bias": 0.699999988079071,
+      "audio_layout_cross_side_bias": 1.0499999523162842,
+      "metrics": {
+        "grouped_layout_accuracy": 0.7159624695777893,
+        "side_presence": {
+          "precision": 0.42275280898876405,
+          "recall": 0.4330935251798561,
+          "f1": 0.4278606965174129
+        },
+        "pure_side": {
+          "precision": 0.0847457627118644,
+          "recall": 0.006811989100817439,
+          "f1": 0.012610340479192938
+        },
+        "cross_side": {
+          "precision": 0.16033755274261605,
+          "recall": 0.20430107526881722,
+          "f1": 0.17966903073286053
+        },
+        "predicted_side_onset_ratio": 0.22284820675849915,
+        "target_side_onset_ratio": 0.2175273895263672
+      }
+    },
+    "PAD|MIXER": {
+      "examples": 5077,
+      "audio_layout_side_bias": 1.149999976158142,
+      "audio_layout_cross_side_bias": 0.20000000298023224,
+      "metrics": {
+        "grouped_layout_accuracy": 0.5910971164703369,
+        "side_presence": {
+          "precision": 0.5716285580961269,
+          "recall": 0.5660813308687616,
+          "f1": 0.5688414209426516
+        },
+        "pure_side": {
+          "precision": 0.48862275449101794,
+          "recall": 0.3004418262150221,
+          "f1": 0.37209302325581395
+        },
+        "cross_side": {
+          "precision": 0.26495726495726496,
+          "recall": 0.15656565656565657,
+          "f1": 0.19682539682539685
+        },
+        "predicted_side_onset_ratio": 0.42209967970848083,
+        "target_side_onset_ratio": 0.42623597383499146
+      }
+    },
+    "PAD|MULTI": {
+      "examples": 175,
+      "audio_layout_side_bias": 1.100000023841858,
+      "audio_layout_cross_side_bias": -0.15000000596046448,
+      "metrics": {
+        "grouped_layout_accuracy": 0.7828571200370789,
+        "side_presence": {
+          "precision": 0.5,
+          "recall": 0.4838709677419355,
+          "f1": 0.4918032786885246
+        },
+        "pure_side": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_side": {
+          "precision": 0.25,
+          "recall": 0.3333333333333333,
+          "f1": 0.28571428571428575
+        },
+        "predicted_side_onset_ratio": 0.17142857611179352,
+        "target_side_onset_ratio": 0.17714285850524902
+      }
+    },
+    "MIXER|MIXER": {
+      "examples": 916,
+      "audio_layout_side_bias": 0.4000000059604645,
+      "audio_layout_cross_side_bias": 1.2000000476837158,
+      "metrics": {
+        "grouped_layout_accuracy": 0.5207423567771912,
+        "side_presence": {
+          "precision": 0.569937369519833,
+          "recall": 0.621867881548975,
+          "f1": 0.5947712418300654
+        },
+        "pure_side": {
+          "precision": 0.4351851851851852,
+          "recall": 0.4246987951807229,
+          "f1": 0.4298780487804878
+        },
+        "cross_side": {
+          "precision": 0.3023255813953488,
+          "recall": 0.582089552238806,
+          "f1": 0.3979591836734694
+        },
+        "predicted_side_onset_ratio": 0.5229257345199585,
+        "target_side_onset_ratio": 0.47925764322280884
+      }
+    },
+    "MULTI|MULTI": {
+      "examples": 186,
+      "audio_layout_side_bias": 0.75,
+      "audio_layout_cross_side_bias": 0.6499999761581421,
+      "metrics": {
+        "grouped_layout_accuracy": 0.6612903475761414,
+        "side_presence": {
+          "precision": 0.6575342465753424,
+          "recall": 0.6857142857142857,
+          "f1": 0.6713286713286712
+        },
+        "pure_side": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_side": {
+          "precision": 0.8461538461538461,
+          "recall": 0.7586206896551724,
+          "f1": 0.8
+        },
+        "predicted_side_onset_ratio": 0.39247313141822815,
+        "target_side_onset_ratio": 0.37634408473968506
+      }
+    }
+  },
+  "multiplicity_decision_calibration": {
+    "multiplicity_chord_bias": 0.20000000298023224,
+    "multiplicity_high_chord_bias": 0.0,
+    "validation_fitted_high_chord_bias": 0.3499999940395355,
+    "baseline": {
+      "accuracy": 0.6660389304161072,
+      "chord": {
+        "precision": 0.5801758108517733,
+        "recall": 0.4637751393263872,
+        "f1": 0.5154861298141664
+      },
+      "high_chord": {
+        "precision": 0.265993265993266,
+        "recall": 0.07640232108317214,
+        "f1": 0.11870773854244929
+      },
+      "predicted_chord_ratio": 0.25886690616607666,
+      "target_chord_ratio": 0.3238386809825897,
+      "predicted_high_chord_ratio": 0.02330508455634117,
+      "target_high_chord_ratio": 0.08113621920347214
+    },
+    "calibrated": {
+      "accuracy": 0.6514438390731812,
+      "chord": {
+        "precision": 0.5507031828275352,
+        "recall": 0.5408286891204265,
+        "f1": 0.5457212713936431
+      },
+      "high_chord": {
+        "precision": 0.2651006711409396,
+        "recall": 0.07640232108317214,
+        "f1": 0.11861861861861862
+      },
+      "predicted_chord_ratio": 0.31803202629089355,
+      "target_chord_ratio": 0.3238386809825897,
+      "predicted_high_chord_ratio": 0.023383552208542824,
+      "target_high_chord_ratio": 0.08113621920347214
+    },
+    "validation_fitted": {
+      "accuracy": 0.6377118825912476,
+      "chord": {
+        "precision": 0.5504926108374384,
+        "recall": 0.5415556094015023,
+        "f1": 0.5459875412238916
+      },
+      "high_chord": {
+        "precision": 0.2524366471734893,
+        "recall": 0.2504835589941973,
+        "f1": 0.25145631067961166
+      },
+      "predicted_chord_ratio": 0.3185812830924988,
+      "target_chord_ratio": 0.3238386809825897,
+      "predicted_high_chord_ratio": 0.08050847798585892,
+      "target_high_chord_ratio": 0.08113621920347214
+    }
+  }
+}

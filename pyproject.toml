@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "dyffusion"
+version = "0.1.0"
+description = "Dynamix/Dynamite beatmap generation research pipeline"
+requires-python = ">=3.11"
+dependencies = [
+  "numpy>=2.0",
+  "PyYAML>=6.0",
+  "torch>=2.11",
+  "torchaudio>=2.11",
+  "torchcodec>=0.15",
+  "tqdm>=4.66",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

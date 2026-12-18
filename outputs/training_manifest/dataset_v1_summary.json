@@ -1,0 +1,119 @@
+{
+  "dataset_version": "1.0.0",
+  "created_at_utc": "2026-07-16T19:10:36.165119+00:00",
+  "source_root": "F:\\dym",
+  "output_root": "D:\\Dyffusion\\processed\\v1",
+  "source_policy": "read_only",
+  "split_ratios": {
+    "train": 0.94,
+    "validation": 0.03,
+    "test": 0.03
+  },
+  "split_seed": 20260892,
+  "split_search_score": 0.6105841167930526,
+  "total_xml": 4304,
+  "eligible_charts": 4040,
+  "excluded_charts": 264,
+  "eligible_songs": 3117,
+  "split_chart_counts": {
+    "test": 119,
+    "train": 3797,
+    "validation": 124
+  },
+  "split_song_counts": {
+    "test": 94,
+    "validation": 94,
+    "train": 2929
+  },
+  "difficulty_distribution": {
+    "test": {
+      "CASUAL": 5,
+      "GIGA": 45,
+      "HARD": 18,
+      "MEGA": 40,
+      "NORMAL": 6,
+      "TERA": 5
+    },
+    "train": {
+      "CASUAL": 190,
+      "GIGA": 1351,
+      "HARD": 608,
+      "MEGA": 1279,
+      "NORMAL": 230,
+      "TERA": 139
+    },
+    "validation": {
+      "CASUAL": 5,
+      "GIGA": 47,
+      "HARD": 17,
+      "MEGA": 41,
+      "NORMAL": 10,
+      "TERA": 4
+    }
+  },
+  "ranked_distribution": {
+    "test": {
+      "False": 82,
+      "True": 37
+    },
+    "train": {
+      "False": 2837,
+      "True": 960
+    },
+    "validation": {
+      "False": 89,
+      "True": 35
+    }
+  },
+  "left_region_distribution": {
+    "test": {
+      "MIXER": 46,
+      "MULTI": 2,
+      "PAD": 71
+    },
+    "train": {
+      "MIXER": 1416,
+      "MULTI": 63,
+      "PAD": 2318
+    },
+    "validation": {
+      "MIXER": 48,
+      "MULTI": 2,
+      "PAD": 74
+    }
+  },
+  "right_region_distribution": {
+    "test": {
+      "MIXER": 14,
+      "MULTI": 2,
+      "PAD": 103
+    },
+    "train": {
+      "MIXER": 506,
+      "MULTI": 63,
+      "PAD": 3228
+    },
+    "validation": {
+      "MIXER": 19,
+      "MULTI": 3,
+      "PAD": 102
+    }
+  },
+  "exclusion_counts": {
+    "missing_excel_metadata": 180,
+    "invalid_xml_content": 26,
+    "non_finite_numeric_value": 23,
+    "hold_sub_structure_error": 21,
+    "region_note_type_violation": 16,
+    "unknown_region": 7,
+    "missing_full_audio": 1,
+    "duplicate_note_id_within_side": 1
+  },
+  "warning_counts": {
+    "repaired_incorrect_utf16_declaration": 2,
+    "unranked_nonzero_r_value_ignored": 1
+  },
+  "exact_duplicate_audio_groups": 102,
+  "cross_split_exact_duplicate_audio_groups": 13,
+  "duplicate_metadata_cids": []
+}

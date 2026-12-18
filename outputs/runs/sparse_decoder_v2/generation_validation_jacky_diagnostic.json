@@ -1,0 +1,438 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v2\\checkpoint_0001000.pt",
+  "split": "validation",
+  "song_id": "627d2f733fbe621f2963c999",
+  "cid": "627d2f733fbe621f2963c993",
+  "music_title": "JACKY [Remix]",
+  "window_start_ms": 45140,
+  "window_ms": 8000,
+  "left_region": "PAD",
+  "right_region": "PAD",
+  "target_event_count": 19,
+  "generated_event_count": 57,
+  "planner_predicted_event_budget": 69,
+  "planner_diagnostics": {
+    "target_side_positive_bins": {
+      "front": 10,
+      "left": 7,
+      "right": 0
+    },
+    "target_type_positive_bins": {
+      "tap": 17,
+      "hold": 1,
+      "chain": 0
+    },
+    "planner_side_mean_on_target_bins": {
+      "front": 0.851239800453186,
+      "left": 0.2824457287788391,
+      "right": 0.35878950357437134
+    },
+    "planner_type_mean_on_target_bins": {
+      "tap": 0.8326011300086975,
+      "hold": 0.3293344974517822,
+      "chain": 0.17057253420352936
+    }
+  },
+  "stop_reason": "eos",
+  "events": [
+    {
+      "time_ms": 45220,
+      "side": "front",
+      "type": "tap",
+      "position": 1.2,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45330,
+      "side": "front",
+      "type": "tap",
+      "position": 1.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45440,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45555,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45665,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45775,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45885,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46000,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46220,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46440,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46665,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46885,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47000,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47110,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47330,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47555,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47775,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47995,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47995,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48110,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48330,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48440,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48555,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48665,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48775,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 48885,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49000,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49110,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49220,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49330,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49440,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49555,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49775,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 49885,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 50000,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 50220,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 50440,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 50555,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 50665,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 50885,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51000,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51110,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51220,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51330,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51555,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51555,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51775,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 51995,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52110,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52220,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52330,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52445,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52445,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52665,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 52885,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 53000,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 53110,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    }
+  ]
+}

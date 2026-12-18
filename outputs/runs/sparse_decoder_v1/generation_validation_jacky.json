@@ -1,0 +1,192 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v1\\checkpoint_0001000.pt",
+  "split": "validation",
+  "song_id": "627d2f733fbe621f2963c999",
+  "cid": "627d2f733fbe621f2963c993",
+  "music_title": "JACKY [Remix]",
+  "window_start_ms": 45140,
+  "window_ms": 8000,
+  "left_region": "PAD",
+  "right_region": "PAD",
+  "target_event_count": 19,
+  "generated_event_count": 25,
+  "planner_predicted_event_budget": 82,
+  "stop_reason": "eos",
+  "events": [
+    {
+      "time_ms": 45330,
+      "side": "front",
+      "type": "tap",
+      "position": 1.2,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45440,
+      "side": "front",
+      "type": "tap",
+      "position": 1.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45555,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45665,
+      "side": "front",
+      "type": "tap",
+      "position": 1.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45775,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 45885,
+      "side": "front",
+      "type": "tap",
+      "position": 1.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46000,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46110,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46220,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46330,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46440,
+      "side": "front",
+      "type": "tap",
+      "position": 3.3,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46555,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46665,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46775,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 46885,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47000,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47110,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47220,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47330,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47440,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47555,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47665,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47775,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47885,
+      "side": "front",
+      "type": "tap",
+      "position": 0.7,
+      "width": 1.0
+    },
+    {
+      "time_ms": 47995,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    }
+  ]
+}

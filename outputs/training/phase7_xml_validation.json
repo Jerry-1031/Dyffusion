@@ -1,0 +1,38 @@
+{
+  "files": 5,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase7_v9_lapis_with_reference.xml",
+      "semantic_events": 910,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase7_v9_lapis_without_reference.xml",
+      "semantic_events": 910,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase7_lapis_timing_default_regression.xml",
+      "semantic_events": 910,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase7_lapis_timing_relax40.xml",
+      "semantic_events": 910,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase7_lapis_timing_decoder_relax40.xml",
+      "semantic_events": 910,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

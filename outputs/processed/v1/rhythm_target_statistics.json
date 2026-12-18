@@ -1,0 +1,58 @@
+{
+  "manifest": "D:\\Dyffusion\\processed\\v1\\rhythm_manifest.csv",
+  "split": "train",
+  "charts": 3789,
+  "ticks_per_beat": 48,
+  "total_ticks": 90065997,
+  "positive_ticks": 3347336,
+  "presence_positive_rate": 0.03716536885723921,
+  "event_count_distribution": {
+    "1": 2275965,
+    "2": 833142,
+    "3": 185155,
+    "4": 41166,
+    "5": 5360,
+    "6": 2838,
+    "7": 3710
+  },
+  "side": {
+    "front": {
+      "positive_ticks": 2789645,
+      "positive_rate_within_event_ticks": 0.8333925844313209,
+      "neg_to_pos_ratio": 0.19991468448494343,
+      "suggested_sqrt_pos_weight": 1.0
+    },
+    "left": {
+      "positive_ticks": 597319,
+      "positive_rate_within_event_ticks": 0.1784460836916282,
+      "neg_to_pos_ratio": 4.6039335765311336,
+      "suggested_sqrt_pos_weight": 2.1456778827520067
+    },
+    "right": {
+      "positive_ticks": 498586,
+      "positive_rate_within_event_ticks": 0.14895009045999566,
+      "neg_to_pos_ratio": 5.7136582254616055,
+      "suggested_sqrt_pos_weight": 2.3903259663614094
+    }
+  },
+  "type": {
+    "tap": {
+      "positive_ticks": 2317610,
+      "positive_rate_within_event_ticks": 0.6923744733125088,
+      "neg_to_pos_ratio": 0.4443051246758514,
+      "suggested_sqrt_pos_weight": 1.0
+    },
+    "hold": {
+      "positive_ticks": 365935,
+      "positive_rate_within_event_ticks": 0.10932126323739236,
+      "neg_to_pos_ratio": 8.14735130555973,
+      "suggested_sqrt_pos_weight": 2.854356548429038
+    },
+    "chain": {
+      "positive_ticks": 1047789,
+      "positive_rate_within_event_ticks": 0.31302175819816114,
+      "neg_to_pos_ratio": 2.194666101667416,
+      "suggested_sqrt_pos_weight": 1.4814405494880367
+    }
+  }
+}

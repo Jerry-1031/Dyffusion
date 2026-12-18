@@ -1,0 +1,47 @@
+{
+  "source": {
+    "event_count": 1562,
+    "position_min": -0.8,
+    "position_max": 4.5,
+    "position_std": 1.4170753053185692,
+    "near_position_2_ratio": 0.08130601792573623,
+    "unique_position_count": 111,
+    "width_min": 0.3,
+    "width_max": 6.0,
+    "width_std": 0.7376480501424774,
+    "width_1_ratio": 0.5236875800256082,
+    "unique_width_count": 36,
+    "exact_geometry_repeat_rate": 0.13470173187940987,
+    "longest_exact_geometry_run": 16
+  },
+  "v13_deterministic": {
+    "event_count": 1344,
+    "position_min": 1.8,
+    "position_max": 2.2,
+    "position_std": 0.07600642180135411,
+    "near_position_2_ratio": 1.0,
+    "unique_position_count": 5,
+    "width_min": 1.0,
+    "width_max": 1.0,
+    "width_std": 0.0,
+    "width_1_ratio": 1.0,
+    "unique_width_count": 1,
+    "exact_geometry_repeat_rate": 0.7240865026099925,
+    "longest_exact_geometry_run": 41
+  },
+  "v13_sampled": {
+    "event_count": 1344,
+    "position_min": -0.1,
+    "position_max": 4.1,
+    "position_std": 1.0987366658916513,
+    "near_position_2_ratio": 0.16815476190476192,
+    "unique_position_count": 43,
+    "width_min": 0.6,
+    "width_max": 4.0,
+    "width_std": 0.28405005761736135,
+    "width_1_ratio": 0.8459821428571429,
+    "unique_width_count": 20,
+    "exact_geometry_repeat_rate": 0.0529455630126771,
+    "longest_exact_geometry_run": 3
+  }
+}

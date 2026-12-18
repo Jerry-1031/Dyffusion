@@ -1,0 +1,13 @@
+{
+  "dataset_version": "2.0.0",
+  "source_dataset": "D:\\Dyffusion\\processed\\v1",
+  "output_dataset": "D:\\Dyffusion\\processed\\v2_ms",
+  "timing_unit": "millisecond",
+  "rounding": "ROUND_HALF_UP",
+  "charts": 4040,
+  "rhythm_charts": 4032,
+  "maximum_rounding_error_ms": 0.5,
+  "submillisecond_value_count": 4681025,
+  "distinct_time_merge_count": 2091,
+  "negative_time_event_count": 0
+}

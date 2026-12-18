@@ -1,0 +1,198 @@
+{
+  "selected_51": {
+    "widths": {
+      "front": {
+        "count": 65552,
+        "mean": 1.0834627471320477,
+        "median": 1.0,
+        "mode": 1.0,
+        "mode_ratio": 0.6948224310471076,
+        "p10": 0.9,
+        "p90": 1.25,
+        "width_1_ratio": 0.6948224310471076,
+        "width_2_ratio": 0.008298755186721992,
+        "visual_normalized_median": 1.0
+      },
+      "left": {
+        "count": 9266,
+        "mean": 1.9908104899633066,
+        "median": 2.0,
+        "mode": 2.0,
+        "mode_ratio": 0.3481545434923376,
+        "p10": 1.2,
+        "p90": 2.65,
+        "width_1_ratio": 0.06658752428232247,
+        "width_2_ratio": 0.3481545434923376,
+        "visual_normalized_median": 1.0
+      },
+      "right": {
+        "count": 8952,
+        "mean": 2.080624441465594,
+        "median": 2.0,
+        "mode": 2.0,
+        "mode_ratio": 0.42236371760500446,
+        "p10": 1.5,
+        "p90": 2.9,
+        "width_1_ratio": 0.030942806076854335,
+        "width_2_ratio": 0.42236371760500446,
+        "visual_normalized_median": 1.0
+      }
+    },
+    "chords": {
+      "event_count": 83770,
+      "distinct_time_count": 48175,
+      "group_size_counts": {
+        "1": 26979,
+        "2": 12783,
+        "3": 5080,
+        "4": 2042,
+        "5+": 1291
+      },
+      "group_size_ratios": {
+        "1": 0.5600207576543851,
+        "2": 0.2653450960041515,
+        "3": 0.1054488842760768,
+        "4": 0.042387130254281265,
+        "5+": 0.026798131811105345
+      },
+      "events_in_chords_ratio": 0.6779395965142653,
+      "chord_group_ratio": 0.4399792423456149,
+      "cross_side_chord_ratio": 0.4481034157388186,
+      "same_side_chord_ratio": 0.5518965842611814,
+      "chord_side_sets": {
+        "front": 11368,
+        "front+left": 3646,
+        "front+right": 3599,
+        "front+left+right": 1393,
+        "left+right": 860,
+        "right": 171,
+        "left": 159
+      }
+    }
+  },
+  "emptiness_source": {
+    "widths": {
+      "front": {
+        "count": 912,
+        "mean": 1.0838815789473684,
+        "median": 1.0,
+        "mode": 1.0,
+        "mode_ratio": 0.694078947368421,
+        "p10": 0.9,
+        "p90": 1.0,
+        "width_1_ratio": 0.694078947368421,
+        "width_2_ratio": 0.01206140350877193,
+        "visual_normalized_median": 1.0
+      },
+      "left": {
+        "count": 495,
+        "mean": 1.4417171717171717,
+        "median": 1.2,
+        "mode": 1.0,
+        "mode_ratio": 0.37373737373737376,
+        "p10": 1.0,
+        "p90": 2.8,
+        "width_1_ratio": 0.37373737373737376,
+        "width_2_ratio": 0.024242424242424242,
+        "visual_normalized_median": 0.6
+      },
+      "right": {
+        "count": 155,
+        "mean": 1.9903225806451612,
+        "median": 2.0,
+        "mode": 2.0,
+        "mode_ratio": 0.5548387096774193,
+        "p10": 1.5,
+        "p90": 2.0,
+        "width_1_ratio": 0.0,
+        "width_2_ratio": 0.5548387096774193,
+        "visual_normalized_median": 1.0
+      }
+    },
+    "chords": {
+      "event_count": 1562,
+      "distinct_time_count": 1086,
+      "group_size_counts": {
+        "1": 738,
+        "2": 242,
+        "3": 86,
+        "4": 18,
+        "5+": 2
+      },
+      "group_size_ratios": {
+        "1": 0.6795580110497238,
+        "2": 0.22283609576427257,
+        "3": 0.07918968692449356,
+        "4": 0.016574585635359115,
+        "5+": 0.001841620626151013
+      },
+      "events_in_chords_ratio": 0.5275288092189501,
+      "chord_group_ratio": 0.32044198895027626,
+      "cross_side_chord_ratio": 0.7212643678160919,
+      "same_side_chord_ratio": 0.27873563218390807,
+      "chord_side_sets": {
+        "front+left": 138,
+        "front": 96,
+        "front+left+right": 54,
+        "front+right": 47,
+        "left+right": 12,
+        "left": 1
+      }
+    }
+  },
+  "emptiness_v13": {
+    "widths": {
+      "front": {
+        "count": 774,
+        "mean": 1.0815245478036175,
+        "median": 1.0,
+        "mode": 1.0,
+        "mode_ratio": 0.8540051679586563,
+        "p10": 1.0,
+        "p90": 1.5,
+        "width_1_ratio": 0.8540051679586563,
+        "width_2_ratio": 0.029715762273901807,
+        "visual_normalized_median": 1.0
+      },
+      "left": {
+        "count": 367,
+        "mean": 1.101089918256131,
+        "median": 1.0,
+        "mode": 1.0,
+        "mode_ratio": 0.8583106267029973,
+        "p10": 1.0,
+        "p90": 1.5,
+        "width_1_ratio": 0.8583106267029973,
+        "width_2_ratio": 0.027247956403269755,
+        "visual_normalized_median": 0.5
+      },
+      "right": {
+        "count": 203,
+        "mean": 1.1428571428571428,
+        "median": 1.0,
+        "mode": 1.0,
+        "mode_ratio": 0.7931034482758621,
+        "p10": 1.0,
+        "p90": 1.5,
+        "width_1_ratio": 0.7931034482758621,
+        "width_2_ratio": 0.029556650246305417,
+        "visual_normalized_median": 0.5
+      }
+    },
+    "chords": {
+      "event_count": 1344,
+      "distinct_time_count": 1344,
+      "group_size_counts": {
+        "1": 1344
+      },
+      "group_size_ratios": {
+        "1": 1.0
+      },
+      "events_in_chords_ratio": 0.0,
+      "chord_group_ratio": 0.0,
+      "cross_side_chord_ratio": 0.0,
+      "same_side_chord_ratio": 0.0,
+      "chord_side_sets": {}
+    }
+  }
+}

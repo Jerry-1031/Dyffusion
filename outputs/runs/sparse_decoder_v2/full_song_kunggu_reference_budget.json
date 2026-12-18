@@ -1,0 +1,3475 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v2\\checkpoint_0001000.pt",
+  "split": "test",
+  "song_id": "5e82bc930102b60ea4a0943b",
+  "cid": "5e82bc930102b60ea4a09431",
+  "music_title": "Kung-gu Empire",
+  "audio_duration_ms": 43512,
+  "window_ms": 8000,
+  "stride_ms": 6000,
+  "window_count": 7,
+  "generated_event_count": 413,
+  "generated_game_note_count": 448,
+  "generated_side_counts": {
+    "front": 318,
+    "left": 78,
+    "right": 17
+  },
+  "generated_type_counts": {
+    "tap": 65,
+    "hold": 35,
+    "chain": 313
+  },
+  "requested_game_note_count": 448,
+  "requested_side_counts": {
+    "front": 318,
+    "left": 78,
+    "right": 17
+  },
+  "requested_type_counts": {
+    "tap": 65,
+    "hold": 35,
+    "chain": 313
+  },
+  "xml_asset_count": 448,
+  "xml_path": "D:\\Dyffusion\\runs\\sparse_decoder_v2\\full_song_kunggu_reference_budget.xml",
+  "onset_comparison": {
+    "tolerance_5ms": {
+      "precision": 0.3414043583535109,
+      "recall": 0.3414043583535109,
+      "f1": 0.3414043583535109,
+      "matches": 141
+    },
+    "tolerance_10ms": {
+      "precision": 0.34382566585956414,
+      "recall": 0.34382566585956414,
+      "f1": 0.34382566585956414,
+      "matches": 142
+    },
+    "tolerance_20ms": {
+      "precision": 0.3486682808716707,
+      "recall": 0.3486682808716707,
+      "f1": 0.3486682808716707,
+      "matches": 144
+    },
+    "tolerance_50ms": {
+      "precision": 0.3922518159806295,
+      "recall": 0.3922518159806295,
+      "f1": 0.3922518159806295,
+      "matches": 162
+    }
+  },
+  "windows": [
+    {
+      "start_ms": 0,
+      "predicted_event_budget": 35,
+      "requested_event_budget": 56,
+      "selected_slots": [
+        1695,
+        1860,
+        2030,
+        2200,
+        2370,
+        2540,
+        2710,
+        2880,
+        3050,
+        3135,
+        3220,
+        3390,
+        4065,
+        4235,
+        4320,
+        4405,
+        4445,
+        4490,
+        4530,
+        4575,
+        4660,
+        4745,
+        4830,
+        4870,
+        4915,
+        4955,
+        5000,
+        5040,
+        5085,
+        5125,
+        5210,
+        5250,
+        5420,
+        5505,
+        5590,
+        5675,
+        5760,
+        5800,
+        5845,
+        5890,
+        5930,
+        6015,
+        6100,
+        6140,
+        6185,
+        6270,
+        6310,
+        6355,
+        6395,
+        6440,
+        6480,
+        6525,
+        6565,
+        6610,
+        6780,
+        6945
+      ],
+      "local_start_ms": 0,
+      "local_end_ms": 7000,
+      "generated": 56
+    },
+    {
+      "start_ms": 6000,
+      "predicted_event_budget": 38,
+      "requested_event_budget": 61,
+      "selected_slots": [
+        1030,
+        1115,
+        1200,
+        1285,
+        1370,
+        1455,
+        1540,
+        1625,
+        1710,
+        1795,
+        1880,
+        1965,
+        2050,
+        2135,
+        2305,
+        2475,
+        2640,
+        2725,
+        2810,
+        2980,
+        3025,
+        3065,
+        3150,
+        3235,
+        3320,
+        3490,
+        3660,
+        3745,
+        3830,
+        3915,
+        4000,
+        4165,
+        4335,
+        4340,
+        4380,
+        4420,
+        4505,
+        4550,
+        4590,
+        4675,
+        4760,
+        4845,
+        5015,
+        5185,
+        5270,
+        5355,
+        5525,
+        5695,
+        5780,
+        5860,
+        5905,
+        5945,
+        6030,
+        6115,
+        6200,
+        6370,
+        6540,
+        6625,
+        6710,
+        6795,
+        6880
+      ],
+      "local_start_ms": 1000,
+      "local_end_ms": 7000,
+      "generated": 61
+    },
+    {
+      "start_ms": 12000,
+      "predicted_event_budget": 44,
+      "requested_event_budget": 71,
+      "selected_slots": [
+        1050,
+        1135,
+        1220,
+        1260,
+        1305,
+        1390,
+        1555,
+        1560,
+        1725,
+        1895,
+        1980,
+        2065,
+        2150,
+        2235,
+        2320,
+        2405,
+        2490,
+        2575,
+        2660,
+        2745,
+        2830,
+        2915,
+        3080,
+        3165,
+        3250,
+        3335,
+        3420,
+        3505,
+        3590,
+        3675,
+        3760,
+        3845,
+        3930,
+        4015,
+        4100,
+        4185,
+        4270,
+        4440,
+        4525,
+        4610,
+        4775,
+        4780,
+        4860,
+        4945,
+        5030,
+        5115,
+        5200,
+        5285,
+        5370,
+        5455,
+        5540,
+        5625,
+        5710,
+        5795,
+        5880,
+        5965,
+        6050,
+        6135,
+        6220,
+        6305,
+        6390,
+        6470,
+        6560,
+        6600,
+        6640,
+        6685,
+        6725,
+        6770,
+        6810,
+        6895,
+        6980
+      ],
+      "local_start_ms": 1000,
+      "local_end_ms": 7000,
+      "generated": 71
+    },
+    {
+      "start_ms": 18000,
+      "predicted_event_budget": 42,
+      "requested_event_budget": 67,
+      "selected_slots": [
+        1065,
+        1150,
+        1235,
+        1320,
+        1405,
+        1490,
+        1575,
+        1660,
+        1745,
+        1830,
+        2000,
+        2165,
+        2250,
+        2335,
+        2340,
+        2505,
+        2590,
+        2675,
+        2760,
+        2845,
+        2930,
+        3015,
+        3100,
+        3185,
+        3270,
+        3355,
+        3440,
+        3525,
+        3610,
+        3695,
+        3860,
+        3945,
+        4030,
+        4115,
+        4200,
+        4285,
+        4370,
+        4455,
+        4540,
+        4625,
+        4710,
+        4795,
+        4880,
+        4965,
+        5050,
+        5220,
+        5305,
+        5390,
+        5470,
+        5555,
+        5560,
+        5640,
+        5725,
+        5810,
+        5895,
+        5980,
+        6065,
+        6150,
+        6235,
+        6320,
+        6405,
+        6490,
+        6575,
+        6660,
+        6745,
+        6830,
+        6915
+      ],
+      "local_start_ms": 1000,
+      "local_end_ms": 7000,
+      "generated": 67
+    },
+    {
+      "start_ms": 24000,
+      "predicted_event_budget": 25,
+      "requested_event_budget": 40,
+      "selected_slots": [
+        1000,
+        1040,
+        1085,
+        1125,
+        1165,
+        1210,
+        1250,
+        1335,
+        1380,
+        1420,
+        1465,
+        1505,
+        1550,
+        1590,
+        1675,
+        1760,
+        1930,
+        2100,
+        2270,
+        2440,
+        2610,
+        3115,
+        4475,
+        4640,
+        4810,
+        4980,
+        5065,
+        5150,
+        5320,
+        5490,
+        5660,
+        5830,
+        6000,
+        6170,
+        6335,
+        6340,
+        6505,
+        6675,
+        6845,
+        6930
+      ],
+      "local_start_ms": 1000,
+      "local_end_ms": 7000,
+      "generated": 40
+    },
+    {
+      "start_ms": 30000,
+      "predicted_event_budget": 52,
+      "requested_event_budget": 84,
+      "selected_slots": [
+        1015,
+        1185,
+        1355,
+        1525,
+        1695,
+        1865,
+        2030,
+        2200,
+        2370,
+        2455,
+        2540,
+        2580,
+        2625,
+        2670,
+        2710,
+        2795,
+        2835,
+        2880,
+        2920,
+        2965,
+        3005,
+        3050,
+        3090,
+        3135,
+        3175,
+        3220,
+        3260,
+        3305,
+        3345,
+        3390,
+        3430,
+        3470,
+        3515,
+        3555,
+        3560,
+        3600,
+        3640,
+        3685,
+        3725,
+        3770,
+        3810,
+        3895,
+        3940,
+        3980,
+        4025,
+        4065,
+        4110,
+        4150,
+        4190,
+        4235,
+        4280,
+        4320,
+        4360,
+        4405,
+        4445,
+        4490,
+        4530,
+        4575,
+        4615,
+        4660,
+        4700,
+        4745,
+        4785,
+        4830,
+        4870,
+        4915,
+        4955,
+        5000,
+        5040,
+        5085,
+        5125,
+        5165,
+        5250,
+        5420,
+        5505,
+        5590,
+        5760,
+        5845,
+        5930,
+        6100,
+        6185,
+        6270,
+        6440,
+        6610
+      ],
+      "local_start_ms": 1000,
+      "local_end_ms": 6760,
+      "generated": 84
+    },
+    {
+      "start_ms": 35520,
+      "predicted_event_budget": 21,
+      "requested_event_budget": 34,
+      "selected_slots": [
+        1260,
+        1300,
+        1345,
+        1425,
+        1510,
+        1555,
+        1595,
+        1640,
+        1680,
+        1725,
+        1765,
+        1850,
+        1935,
+        1980,
+        2020,
+        2105,
+        2190,
+        2275,
+        2445,
+        3460,
+        3545,
+        3630,
+        3800,
+        5155,
+        5325,
+        5495,
+        5665,
+        5835,
+        7190,
+        7275,
+        7315,
+        7360,
+        7445,
+        7530
+      ],
+      "local_start_ms": 1240,
+      "local_end_ms": 8000,
+      "generated": 34
+    }
+  ],
+  "events": [
+    {
+      "time_ms": 1695,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 1860,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 2030,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 2200,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 2370,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 2540,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 2710,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 2880,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 3050,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 3135,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 3220,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 3390,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4065,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4235,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4320,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4405,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4445,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4490,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4530,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4575,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4660,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4745,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4830,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4870,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4915,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 4955,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5000,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5040,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5085,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5125,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5210,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5250,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5420,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5505,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5590,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5675,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5760,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5800,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5845,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5890,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 5930,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6015,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6100,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6140,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6185,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6270,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6310,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6355,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6395,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 6440,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 250
+    },
+    {
+      "time_ms": 6480,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 250
+    },
+    {
+      "time_ms": 6525,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6565,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6610,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 6780,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 6945,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 250
+    },
+    {
+      "time_ms": 7030,
+      "side": "front",
+      "type": "chain",
+      "position": 1.8,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7115,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7200,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7285,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7370,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7455,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7540,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7625,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7710,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7795,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7880,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 7965,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8050,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8135,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8305,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8475,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8640,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8725,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8810,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 8980,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9025,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9065,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9150,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9235,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9320,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9490,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9660,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9745,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9830,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 9915,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10000,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10165,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10335,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10340,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10380,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10420,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10505,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10550,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10590,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10675,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10760,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 10845,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11015,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11185,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11270,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11355,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11525,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11695,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11780,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11860,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11905,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 11945,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 12030,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 12115,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 12200,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 12370,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 12540,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 12625,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 12710,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 12795,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 12880,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 13050,
+      "side": "front",
+      "type": "chain",
+      "position": 1.8,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13135,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13220,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13260,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13305,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13390,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13555,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13560,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13725,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13895,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 13980,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14065,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14150,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14235,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14320,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14405,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14490,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14575,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14660,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14745,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14830,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 14915,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15080,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15165,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15250,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15335,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15420,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15505,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15590,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15675,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15760,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15845,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 15930,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16015,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16100,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16185,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16270,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16440,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16525,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16610,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16775,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16780,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16860,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 16945,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17030,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17115,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17200,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17285,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17370,
+      "side": "right",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17455,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17540,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17625,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17710,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17795,
+      "side": "front",
+      "type": "tap",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17880,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 17965,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18050,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18135,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18220,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18305,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18390,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18470,
+      "side": "front",
+      "type": "tap",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18560,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18600,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 18640,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 18685,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 18725,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 18770,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 18810,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18895,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 18980,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 19065,
+      "side": "front",
+      "type": "chain",
+      "position": 1.8,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19150,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19235,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19320,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19405,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19490,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19575,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19660,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19745,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 19830,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20000,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20165,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20250,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20335,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20340,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20505,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20590,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20675,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20760,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20845,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 20930,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21015,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21100,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21185,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21270,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21355,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21440,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21525,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21610,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21695,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21860,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 21945,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22030,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22115,
+      "side": "front",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22200,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22285,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22370,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22455,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22540,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22625,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22710,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22795,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22880,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 22965,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23050,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23220,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23305,
+      "side": "left",
+      "type": "chain",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23390,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23470,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23555,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23560,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23640,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23725,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23810,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23895,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 23980,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 24065,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 24150,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 24235,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 24320,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 24405,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 24490,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 24575,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 24660,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 24745,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 24830,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 24915,
+      "side": "front",
+      "type": "hold",
+      "position": 2.1,
+      "width": 1.0,
+      "duration_ms": 170
+    },
+    {
+      "time_ms": 25000,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25040,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25085,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25125,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25165,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25210,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25250,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25335,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25380,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25420,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25465,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25505,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25550,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25590,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25675,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25760,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 25930,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 26100,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 26270,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 26440,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 26610,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 27115,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 28475,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 28640,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 28810,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 28980,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 29065,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 29150,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 29320,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 29490,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 29660,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 29830,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 350
+    },
+    {
+      "time_ms": 30000,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 30170,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 30335,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 30340,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 30505,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 350
+    },
+    {
+      "time_ms": 30675,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 30845,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 30930,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 350
+    },
+    {
+      "time_ms": 31017,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 31187,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 31355,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 31525,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 31695,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 31865,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32030,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32200,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32370,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32455,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32540,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32580,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32625,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32670,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32710,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32795,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32835,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32880,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32920,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 32965,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33005,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33050,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33090,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33135,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33175,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33220,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33260,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33305,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33345,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33390,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33430,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33470,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33515,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33555,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33560,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33600,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33640,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33685,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33725,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33770,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33810,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33895,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33940,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 33980,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34025,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34065,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34110,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34150,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34190,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34235,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34280,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34320,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34360,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34405,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34445,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34490,
+      "side": "right",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34530,
+      "side": "right",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34575,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34615,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34660,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34700,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34745,
+      "side": "right",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34785,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34830,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34870,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34915,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 34955,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 35000,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 250
+    },
+    {
+      "time_ms": 35040,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 35085,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35125,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35165,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35250,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35420,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35505,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35590,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35760,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35845,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 35930,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 36100,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 36185,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 36270,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 36440,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 36610,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 36780,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 36820,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 36865,
+      "side": "front",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 36945,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37030,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37075,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37115,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37160,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37200,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37245,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37285,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37370,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37455,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37500,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37540,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37625,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37710,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37795,
+      "side": "front",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 37965,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 38980,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 39065,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 39150,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 39320,
+      "side": "right",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 40675,
+      "side": "left",
+      "type": "chain",
+      "position": 1.9,
+      "width": 1.0
+    },
+    {
+      "time_ms": 40845,
+      "side": "left",
+      "type": "chain",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 41015,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 41185,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 41355,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 42710,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 42795,
+      "side": "front",
+      "type": "tap",
+      "position": 2.1,
+      "width": 1.0
+    },
+    {
+      "time_ms": 42835,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 42880,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    },
+    {
+      "time_ms": 42965,
+      "side": "front",
+      "type": "tap",
+      "position": 2.0,
+      "width": 1.0
+    },
+    {
+      "time_ms": 43050,
+      "side": "front",
+      "type": "hold",
+      "position": 2.0,
+      "width": 1.0,
+      "duration_ms": 90
+    }
+  ]
+}

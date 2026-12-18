@@ -1,0 +1,268 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v15_learned_side_chords\\checkpoint_0002000.pt",
+  "chart_count": 8,
+  "distribution": {
+    "events_in_chords_ratio": {
+      "generated": {
+        "min": 0.29395604395604397,
+        "median": 0.4338705738705739,
+        "max": 0.5479195885928003
+      },
+      "source": {
+        "min": 0.39531368102796677,
+        "median": 0.5043330809853219,
+        "max": 0.556369785794814
+      }
+    },
+    "cross_side_chord_ratio": {
+      "generated": {
+        "min": 0.8177570093457944,
+        "median": 0.885715719734993,
+        "max": 0.9280742459396751
+      },
+      "source": {
+        "min": 0.24565217391304348,
+        "median": 0.4331584753227995,
+        "max": 0.7212643678160919
+      }
+    },
+    "groups_3_plus": {
+      "generated": {
+        "min": 0.0,
+        "median": 0.0,
+        "max": 5.0
+      },
+      "source": {
+        "min": 5.0,
+        "median": 76.5,
+        "max": 106.0
+      }
+    }
+  },
+  "charts": [
+    {
+      "cid": "638816c36b8e3b67386e13d4",
+      "music_title": "Alb",
+      "split": "train",
+      "left_region": "MIXER",
+      "right_region": "MIXER",
+      "generated_game_notes": 1655,
+      "generated_hold_count": 199,
+      "generated": {
+        "event_count": 1456,
+        "events_in_chords_ratio": 0.29395604395604397,
+        "cross_side_chord_ratio": 0.8177570093457944,
+        "groups_3_plus": 0,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 199
+      },
+      "source": {
+        "event_count": 1323,
+        "events_in_chords_ratio": 0.39531368102796677,
+        "cross_side_chord_ratio": 0.4092664092664093,
+        "groups_3_plus": 5,
+        "front_width_median": 1.0,
+        "left_width_median": 1.25,
+        "right_width_median": 1.25
+      }
+    },
+    {
+      "cid": "60646af0b891f96398a7bd05",
+      "music_title": "Angel's Salad",
+      "split": "train",
+      "left_region": "MULTI",
+      "right_region": "MULTI",
+      "generated_game_notes": 2404,
+      "generated_hold_count": 428,
+      "generated": {
+        "event_count": 1976,
+        "events_in_chords_ratio": 0.4645748987854251,
+        "cross_side_chord_ratio": 0.8823529411764706,
+        "groups_3_plus": 0,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 233
+      },
+      "source": {
+        "event_count": 1282,
+        "events_in_chords_ratio": 0.5234009360374415,
+        "cross_side_chord_ratio": 0.5649122807017544,
+        "groups_3_plus": 69,
+        "front_width_median": 1.25,
+        "left_width_median": 1.75,
+        "right_width_median": 2.0
+      }
+    },
+    {
+      "cid": "6a58cfb1c5615a0dbb143e65",
+      "music_title": "girls.exe",
+      "split": "train",
+      "left_region": "MULTI",
+      "right_region": "MULTI",
+      "generated_game_notes": 2640,
+      "generated_hold_count": 501,
+      "generated": {
+        "event_count": 2139,
+        "events_in_chords_ratio": 0.5479195885928003,
+        "cross_side_chord_ratio": 0.8890784982935154,
+        "groups_3_plus": 0,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 284
+      },
+      "source": {
+        "event_count": 1802,
+        "events_in_chords_ratio": 0.47780244173140957,
+        "cross_side_chord_ratio": 0.4255874673629243,
+        "groups_3_plus": 75,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 1.85
+      }
+    },
+    {
+      "cid": "64cfa4e805620fefc068e855",
+      "music_title": "iL",
+      "split": "test",
+      "left_region": "PAD",
+      "right_region": "PAD",
+      "generated_game_notes": 2396,
+      "generated_hold_count": 501,
+      "generated": {
+        "event_count": 1895,
+        "events_in_chords_ratio": 0.4575197889182058,
+        "cross_side_chord_ratio": 0.9280742459396751,
+        "groups_3_plus": 5,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 283
+      },
+      "source": {
+        "event_count": 2036,
+        "events_in_chords_ratio": 0.48526522593320237,
+        "cross_side_chord_ratio": 0.5673076923076923,
+        "groups_3_plus": 103,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0
+      }
+    },
+    {
+      "cid": "5eb7d05b310869d9d35bb0f5",
+      "music_title": "Nacreous Snowmelt (Ver.5)",
+      "split": "test",
+      "left_region": "PAD",
+      "right_region": "PAD",
+      "generated_game_notes": 2053,
+      "generated_hold_count": 364,
+      "generated": {
+        "event_count": 1689,
+        "events_in_chords_ratio": 0.3812907045589106,
+        "cross_side_chord_ratio": 0.8944099378881988,
+        "groups_3_plus": 0,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 208
+      },
+      "source": {
+        "event_count": 1394,
+        "events_in_chords_ratio": 0.48421807747489237,
+        "cross_side_chord_ratio": 0.3242320819112628,
+        "groups_3_plus": 85,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0
+      }
+    },
+    {
+      "cid": "5e53d8919eb6046102b6ead5",
+      "music_title": "Passage D",
+      "split": "validation",
+      "left_region": "PAD",
+      "right_region": "PAD",
+      "generated_game_notes": 1601,
+      "generated_hold_count": 301,
+      "generated": {
+        "event_count": 1300,
+        "events_in_chords_ratio": 0.4461538461538462,
+        "cross_side_chord_ratio": 0.906896551724138,
+        "groups_3_plus": 0,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 171
+      },
+      "source": {
+        "event_count": 1774,
+        "events_in_chords_ratio": 0.556369785794814,
+        "cross_side_chord_ratio": 0.24565217391304348,
+        "groups_3_plus": 62,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.3
+      }
+    },
+    {
+      "cid": "5e22eef1880d9a6f26075665",
+      "music_title": "WE ARE HARDCORE",
+      "split": "test",
+      "left_region": "MIXER",
+      "right_region": "PAD",
+      "generated_game_notes": 1870,
+      "generated_hold_count": 295,
+      "generated": {
+        "event_count": 1575,
+        "events_in_chords_ratio": 0.42158730158730157,
+        "cross_side_chord_ratio": 0.8704819277108434,
+        "groups_3_plus": 0,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 225
+      },
+      "source": {
+        "event_count": 1358,
+        "events_in_chords_ratio": 0.5515463917525774,
+        "cross_side_chord_ratio": 0.44072948328267475,
+        "groups_3_plus": 78,
+        "front_width_median": 1.0,
+        "left_width_median": 1.2,
+        "right_width_median": 2.0
+      }
+    },
+    {
+      "cid": "5d371bfb5f04d950dd6e4865",
+      "music_title": "Emptiness",
+      "split": "test",
+      "left_region": "MIXER",
+      "right_region": "PAD",
+      "generated_game_notes": 1630,
+      "generated_hold_count": 235,
+      "generated": {
+        "event_count": 1395,
+        "events_in_chords_ratio": 0.38064516129032255,
+        "cross_side_chord_ratio": 0.8415094339622642,
+        "groups_3_plus": 1,
+        "front_width_median": 1.0,
+        "left_width_median": 2.0,
+        "right_width_median": 2.0,
+        "front_hold_count": 175
+      },
+      "source": {
+        "event_count": 1562,
+        "events_in_chords_ratio": 0.5275288092189501,
+        "cross_side_chord_ratio": 0.7212643678160919,
+        "groups_3_plus": 106,
+        "front_width_median": 1.0,
+        "left_width_median": 1.2,
+        "right_width_median": 2.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,1012 @@
+{
+  "split": "test",
+  "planner_results": "D:\\Dyffusion\\runs\\rhythm_absolute_ms_b\\full_song_count_calibration_test.json",
+  "source_model": "D:\\Dyffusion\\runs\\rhythm_absolute_ms_b\\full_song_count_prior_validation.json",
+  "calibration": {
+    "coefficients": [
+      2.5335080045785476,
+      0.8994243132059353,
+      0.00030823480500468607,
+      0.37065848542785507,
+      -0.4018343949760528,
+      -0.839266840911863,
+      -0.38396321608834194,
+      -0.02264921606957757,
+      0.19395238146736782,
+      0.40632810161398863,
+      0.6455987638425335,
+      -0.06922643608828448,
+      0.014816749122041077,
+      0.0544096552784787,
+      -0.08850489846657553,
+      0.05429060847823407,
+      0.03421427864485784
+    ],
+    "metadata_scale": 1.0427622828316427,
+    "planner_weight": 0.125
+  },
+  "planner": {
+    "charts": 119,
+    "target_total": 165563,
+    "prediction_total": 154604,
+    "bias": -92.09243697478992,
+    "mae": 316.781512605042,
+    "wmape": 0.22768976160132398,
+    "mean_ratio": 0.9930868631299181,
+    "correlation": 0.7380249545123457
+  },
+  "metadata": {
+    "charts": 119,
+    "target_total": 165563,
+    "prediction_total": 155911,
+    "bias": -81.10924369747899,
+    "mae": 222.42016806722688,
+    "wmape": 0.15986663686934882,
+    "mean_ratio": 0.9679812519739155,
+    "correlation": 0.8882715662465868
+  },
+  "blended": {
+    "charts": 119,
+    "target_total": 165563,
+    "prediction_total": 155745,
+    "bias": -82.50420168067227,
+    "mae": 222.25210084033614,
+    "wmape": 0.1597458369321648,
+    "mean_ratio": 0.9710874662265193,
+    "correlation": 0.8901731410311404
+  },
+  "per_chart": [
+    {
+      "cid": "5c9efa4ccaabce293e536823",
+      "music_title": "分からない",
+      "target": 1721,
+      "planner": 1805,
+      "metadata": 1289,
+      "blended": 1354
+    },
+    {
+      "cid": "5ca0d7f52f72ed50b22f8aa3",
+      "music_title": "Confession (MUSYNC edit)",
+      "target": 717,
+      "planner": 974,
+      "metadata": 735,
+      "blended": 765
+    },
+    {
+      "cid": "5ca21ead1e15b6287127c1c4",
+      "music_title": "Macuilxochitl",
+      "target": 895,
+      "planner": 914,
+      "metadata": 857,
+      "blended": 864
+    },
+    {
+      "cid": "5caefa957d090160b6a17124",
+      "music_title": "Lost My Memory",
+      "target": 1353,
+      "planner": 1947,
+      "metadata": 1920,
+      "blended": 1923
+    },
+    {
+      "cid": "5cde8b520d164963024ec5f4",
+      "music_title": "Claiomh Solaris",
+      "target": 987,
+      "planner": 1232,
+      "metadata": 1040,
+      "blended": 1064
+    },
+    {
+      "cid": "5cea96dab9ced61d1336a045",
+      "music_title": "Magical Toy Box",
+      "target": 2042,
+      "planner": 1713,
+      "metadata": 1670,
+      "blended": 1675
+    },
+    {
+      "cid": "5cfe5e61cb243f6212e7d0e5",
+      "music_title": "AiAe",
+      "target": 2242,
+      "planner": 2457,
+      "metadata": 2314,
+      "blended": 2332
+    },
+    {
+      "cid": "5d2c1c8d5f04d950dd6d9354",
+      "music_title": "Between Boundaries",
+      "target": 1001,
+      "planner": 1023,
+      "metadata": 1002,
+      "blended": 1005
+    },
+    {
+      "cid": "5d35dbae5f04d950dd6e34c1",
+      "music_title": "Lapis",
+      "target": 363,
+      "planner": 474,
+      "metadata": 280,
+      "blended": 304
+    },
+    {
+      "cid": "5d35dbae5f04d950dd6e34c2",
+      "music_title": "Lapis",
+      "target": 690,
+      "planner": 793,
+      "metadata": 442,
+      "blended": 486
+    },
+    {
+      "cid": "5d35dbae5f04d950dd6e34c3",
+      "music_title": "Lapis",
+      "target": 799,
+      "planner": 981,
+      "metadata": 749,
+      "blended": 778
+    },
+    {
+      "cid": "5d35dbae5f04d950dd6e34c4",
+      "music_title": "Lapis",
+      "target": 910,
+      "planner": 1080,
+      "metadata": 1066,
+      "blended": 1068
+    },
+    {
+      "cid": "5d35dbae5f04d950dd6e34c5",
+      "music_title": "Lapis",
+      "target": 1124,
+      "planner": 1148,
+      "metadata": 1395,
+      "blended": 1364
+    },
+    {
+      "cid": "5d371bfb5f04d950dd6e4863",
+      "music_title": "Emptiness",
+      "target": 1171,
+      "planner": 1042,
+      "metadata": 794,
+      "blended": 825
+    },
+    {
+      "cid": "5d371bfb5f04d950dd6e4865",
+      "music_title": "Emptiness",
+      "target": 1562,
+      "planner": 1274,
+      "metadata": 1354,
+      "blended": 1344
+    },
+    {
+      "cid": "5d4161b15f04d950dd6f3d94",
+      "music_title": "Welcome to the Mosh Pit",
+      "target": 1023,
+      "planner": 1123,
+      "metadata": 1044,
+      "blended": 1054
+    },
+    {
+      "cid": "5df79ae456e576c40069c7f3",
+      "music_title": "暁光",
+      "target": 1043,
+      "planner": 1039,
+      "metadata": 887,
+      "blended": 906
+    },
+    {
+      "cid": "5dfee06be5d8311591730c06",
+      "music_title": "Prometheus",
+      "target": 1500,
+      "planner": 2009,
+      "metadata": 2150,
+      "blended": 2132
+    },
+    {
+      "cid": "5e0a34172468e9f54bde5115",
+      "music_title": "Pixel Rebelz",
+      "target": 1616,
+      "planner": 1378,
+      "metadata": 1588,
+      "blended": 1562
+    },
+    {
+      "cid": "5e0e2992dcf574b161e355b4",
+      "music_title": "BLUFF",
+      "target": 1362,
+      "planner": 1068,
+      "metadata": 1110,
+      "blended": 1105
+    },
+    {
+      "cid": "5e1f1d26c16399e82293a414",
+      "music_title": "Sunset Road",
+      "target": 1276,
+      "planner": 1194,
+      "metadata": 1102,
+      "blended": 1114
+    },
+    {
+      "cid": "5e22eef1880d9a6f26075661",
+      "music_title": "WE ARE HARDCORE",
+      "target": 695,
+      "planner": 614,
+      "metadata": 343,
+      "blended": 377
+    },
+    {
+      "cid": "5e22eef1880d9a6f26075662",
+      "music_title": "WE ARE HARDCORE",
+      "target": 568,
+      "planner": 650,
+      "metadata": 431,
+      "blended": 458
+    },
+    {
+      "cid": "5e22eef1880d9a6f26075663",
+      "music_title": "WE ARE HARDCORE",
+      "target": 1034,
+      "planner": 1246,
+      "metadata": 762,
+      "blended": 822
+    },
+    {
+      "cid": "5e22eef1880d9a6f26075665",
+      "music_title": "WE ARE HARDCORE",
+      "target": 1358,
+      "planner": 1516,
+      "metadata": 1526,
+      "blended": 1525
+    },
+    {
+      "cid": "5e23cfc8880d9a6f2607c0b5",
+      "music_title": "Urania",
+      "target": 1293,
+      "planner": 0,
+      "metadata": 1222,
+      "blended": 1069
+    },
+    {
+      "cid": "5e284bf44ed33e394200eeb1",
+      "music_title": "Azure Wave",
+      "target": 375,
+      "planner": 434,
+      "metadata": 345,
+      "blended": 356
+    },
+    {
+      "cid": "5e284bf44ed33e394200eeb2",
+      "music_title": "Azure Wave",
+      "target": 641,
+      "planner": 738,
+      "metadata": 545,
+      "blended": 569
+    },
+    {
+      "cid": "5e284bf44ed33e394200eeb3",
+      "music_title": "Azure Wave",
+      "target": 1086,
+      "planner": 1325,
+      "metadata": 909,
+      "blended": 961
+    },
+    {
+      "cid": "5e284bf44ed33e394200eeb4",
+      "music_title": "Azure Wave",
+      "target": 1258,
+      "planner": 1499,
+      "metadata": 1345,
+      "blended": 1364
+    },
+    {
+      "cid": "5e7396043a1d6386cd248e83",
+      "music_title": "終の舞姫",
+      "target": 946,
+      "planner": 1190,
+      "metadata": 832,
+      "blended": 877
+    },
+    {
+      "cid": "5e7396043a1d6386cd248e84",
+      "music_title": "終の舞姫",
+      "target": 1200,
+      "planner": 1369,
+      "metadata": 1085,
+      "blended": 1120
+    },
+    {
+      "cid": "5e7396043a1d6386cd248e85",
+      "music_title": "終の舞姫",
+      "target": 1380,
+      "planner": 1445,
+      "metadata": 1442,
+      "blended": 1442
+    },
+    {
+      "cid": "5e82bc930102b60ea4a09431",
+      "music_title": "Kung-gu Empire",
+      "target": 413,
+      "planner": 242,
+      "metadata": 180,
+      "blended": 188
+    },
+    {
+      "cid": "5eb7d05b310869d9d35bb0f5",
+      "music_title": "Nacreous Snowmelt (Ver.5)",
+      "target": 1394,
+      "planner": 1694,
+      "metadata": 1634,
+      "blended": 1642
+    },
+    {
+      "cid": "5ebe9000310869d9d35e46a4",
+      "music_title": "Forbidden Area",
+      "target": 999,
+      "planner": 1057,
+      "metadata": 1010,
+      "blended": 1016
+    },
+    {
+      "cid": "5ed8e6d0a99d811310a370c5",
+      "music_title": "γuarδina",
+      "target": 1213,
+      "planner": 1375,
+      "metadata": 1354,
+      "blended": 1357
+    },
+    {
+      "cid": "5edcfa35a99d811310a4d094",
+      "music_title": "Infinity Heaven",
+      "target": 1347,
+      "planner": 1448,
+      "metadata": 1378,
+      "blended": 1387
+    },
+    {
+      "cid": "5fa397c62496ed90dd79f6f4",
+      "music_title": "8bit Voyager",
+      "target": 1220,
+      "planner": 1441,
+      "metadata": 1272,
+      "blended": 1293
+    },
+    {
+      "cid": "5fa68d662496ed90dd7b8894",
+      "music_title": "King of Galaxy (short edit)",
+      "target": 1231,
+      "planner": 1212,
+      "metadata": 1112,
+      "blended": 1124
+    },
+    {
+      "cid": "605748a4b891f96398a30635",
+      "music_title": "Through the Fire and Flames",
+      "target": 6982,
+      "planner": 4902,
+      "metadata": 4385,
+      "blended": 4450
+    },
+    {
+      "cid": "60ec5ccd65e8d04770e5d672",
+      "music_title": "JUMP OVER",
+      "target": 1008,
+      "planner": 1105,
+      "metadata": 716,
+      "blended": 765
+    },
+    {
+      "cid": "60ec5ccd65e8d04770e5d673",
+      "music_title": "JUMP OVER",
+      "target": 1299,
+      "planner": 1360,
+      "metadata": 1028,
+      "blended": 1070
+    },
+    {
+      "cid": "60ec5ccd65e8d04770e5d674",
+      "music_title": "JUMP OVER",
+      "target": 1506,
+      "planner": 1352,
+      "metadata": 1278,
+      "blended": 1287
+    },
+    {
+      "cid": "60ec5ccd65e8d04770e5d675",
+      "music_title": "JUMP OVER",
+      "target": 1625,
+      "planner": 1376,
+      "metadata": 1580,
+      "blended": 1554
+    },
+    {
+      "cid": "61083b2394fe0fc2f1c9fc44",
+      "music_title": "Toys Etude",
+      "target": 1302,
+      "planner": 1394,
+      "metadata": 1337,
+      "blended": 1344
+    },
+    {
+      "cid": "61083d8f94fe0fc2f1c9fca5",
+      "music_title": "彩",
+      "target": 1392,
+      "planner": 2121,
+      "metadata": 2057,
+      "blended": 2065
+    },
+    {
+      "cid": "62374aad08a19bc0858c23b2",
+      "music_title": "UNiCoЯE",
+      "target": 509,
+      "planner": 781,
+      "metadata": 682,
+      "blended": 694
+    },
+    {
+      "cid": "62374aad08a19bc0858c23b3",
+      "music_title": "UNiCoЯE",
+      "target": 1209,
+      "planner": 1255,
+      "metadata": 1065,
+      "blended": 1089
+    },
+    {
+      "cid": "62374aad08a19bc0858c23b5",
+      "music_title": "UNiCoЯE",
+      "target": 1489,
+      "planner": 1642,
+      "metadata": 1505,
+      "blended": 1522
+    },
+    {
+      "cid": "62499775f7540216a08fa5d4",
+      "music_title": "INF-B《L-aste-R》",
+      "target": 1053,
+      "planner": 1135,
+      "metadata": 967,
+      "blended": 988
+    },
+    {
+      "cid": "62499775f7540216a08fa5d6",
+      "music_title": "INF-B《L-aste-R》",
+      "target": 1564,
+      "planner": 1436,
+      "metadata": 1753,
+      "blended": 1713
+    },
+    {
+      "cid": "6260c9b5efc1c54a341cb2f4",
+      "music_title": "Rosa azuL",
+      "target": 1036,
+      "planner": 1032,
+      "metadata": 1064,
+      "blended": 1060
+    },
+    {
+      "cid": "6277e07e3fbe621f295f4634",
+      "music_title": "Brave Escape",
+      "target": 1068,
+      "planner": 1259,
+      "metadata": 1106,
+      "blended": 1125
+    },
+    {
+      "cid": "627d03053fbe621f29637eb5",
+      "music_title": "ZEUS",
+      "target": 1394,
+      "planner": 1405,
+      "metadata": 1379,
+      "blended": 1382
+    },
+    {
+      "cid": "628268da3fbe621f296a97f5",
+      "music_title": "INF-B《L-aste-R》",
+      "target": 1318,
+      "planner": 1208,
+      "metadata": 1196,
+      "blended": 1198
+    },
+    {
+      "cid": "62998f5f73dff6547eab7a35",
+      "music_title": "Gekka (Short Version)",
+      "target": 1677,
+      "planner": 1358,
+      "metadata": 1804,
+      "blended": 1748
+    },
+    {
+      "cid": "629c740973dff6547eb05405",
+      "music_title": "Re=correct",
+      "target": 1217,
+      "planner": 1389,
+      "metadata": 1352,
+      "blended": 1357
+    },
+    {
+      "cid": "629da76873dff6547eb1e9b5",
+      "music_title": "G e n g a o z o",
+      "target": 2794,
+      "planner": 1486,
+      "metadata": 1631,
+      "blended": 1613
+    },
+    {
+      "cid": "63934ce71ed5aeed0efa9f05",
+      "music_title": "Apollo",
+      "target": 1705,
+      "planner": 11,
+      "metadata": 1598,
+      "blended": 1400
+    },
+    {
+      "cid": "63934d341ed5aeed0efa9f15",
+      "music_title": "BIG SHOT (かめりあ Remix)",
+      "target": 2674,
+      "planner": 3202,
+      "metadata": 2761,
+      "blended": 2816
+    },
+    {
+      "cid": "63934ddb1ed5aeed0efa9f35",
+      "music_title": "enchanted love",
+      "target": 1156,
+      "planner": 0,
+      "metadata": 1348,
+      "blended": 1180
+    },
+    {
+      "cid": "63934df31ed5aeed0efa9f35",
+      "music_title": "circumscription",
+      "target": 1717,
+      "planner": 1872,
+      "metadata": 1526,
+      "blended": 1569
+    },
+    {
+      "cid": "63934e2c1ed5aeed0efa9f34",
+      "music_title": "Get 'em up to R.A.V.E.",
+      "target": 1045,
+      "planner": 1281,
+      "metadata": 1215,
+      "blended": 1223
+    },
+    {
+      "cid": "63934e4b1ed5aeed0efa9f35",
+      "music_title": "Blue Fountain",
+      "target": 1201,
+      "planner": 1090,
+      "metadata": 1387,
+      "blended": 1350
+    },
+    {
+      "cid": "63a5cfbac630f7dce7caa9d3",
+      "music_title": "Midnight Blood",
+      "target": 1018,
+      "planner": 1018,
+      "metadata": 937,
+      "blended": 947
+    },
+    {
+      "cid": "63a5cfbac630f7dce7caa9d4",
+      "music_title": "Midnight Blood",
+      "target": 1464,
+      "planner": 1166,
+      "metadata": 1164,
+      "blended": 1164
+    },
+    {
+      "cid": "63a83ea9c630f7dce7caa9f1",
+      "music_title": "黄道、知希朋友と紡ぎありく",
+      "target": 1650,
+      "planner": 1510,
+      "metadata": 601,
+      "blended": 715
+    },
+    {
+      "cid": "63a83efbc630f7dce7caaa03",
+      "music_title": "first death",
+      "target": 665,
+      "planner": 766,
+      "metadata": 650,
+      "blended": 664
+    },
+    {
+      "cid": "63a83f5cc630f7dce7caaa14",
+      "music_title": "Axium Crisis",
+      "target": 980,
+      "planner": 1325,
+      "metadata": 1185,
+      "blended": 1202
+    },
+    {
+      "cid": "63ce756fc630f7dce7caac55",
+      "music_title": "Catalinésie",
+      "target": 1952,
+      "planner": 1853,
+      "metadata": 1824,
+      "blended": 1828
+    },
+    {
+      "cid": "63ce76ffc630f7dce7caac65",
+      "music_title": "Capella",
+      "target": 932,
+      "planner": 1618,
+      "metadata": 1649,
+      "blended": 1645
+    },
+    {
+      "cid": "641ed470c630f7dce7caaf44",
+      "music_title": "Manic Jeer",
+      "target": 1475,
+      "planner": 1524,
+      "metadata": 1255,
+      "blended": 1289
+    },
+    {
+      "cid": "642fa4487f29b8ec2578fba4",
+      "music_title": "Lucky Comes True!",
+      "target": 1092,
+      "planner": 1447,
+      "metadata": 1199,
+      "blended": 1230
+    },
+    {
+      "cid": "642fa4487f29b8ec2578fba5",
+      "music_title": "Lucky Comes True!",
+      "target": 1390,
+      "planner": 1593,
+      "metadata": 1483,
+      "blended": 1497
+    },
+    {
+      "cid": "644a8b447f29b8ec2578fcb4",
+      "music_title": "Knight Rider (demo)",
+      "target": 1565,
+      "planner": 1533,
+      "metadata": 1100,
+      "blended": 1154
+    },
+    {
+      "cid": "644fe0c27f29b8ec2578fcf5",
+      "music_title": "Disappearing Act",
+      "target": 1454,
+      "planner": 1457,
+      "metadata": 984,
+      "blended": 1043
+    },
+    {
+      "cid": "6471c2ec7f29b8ec2578ff04",
+      "music_title": "スノーホワイト",
+      "target": 1312,
+      "planner": 0,
+      "metadata": 1029,
+      "blended": 900
+    },
+    {
+      "cid": "6471c70c7f29b8ec2578ff05",
+      "music_title": "Angel's Ladder",
+      "target": 1410,
+      "planner": 1140,
+      "metadata": 1323,
+      "blended": 1300
+    },
+    {
+      "cid": "6471c7857f29b8ec2578ff15",
+      "music_title": "片恋花舞",
+      "target": 1400,
+      "planner": 1257,
+      "metadata": 1382,
+      "blended": 1366
+    },
+    {
+      "cid": "64cfa4e805620fefc068e855",
+      "music_title": "iL",
+      "target": 2036,
+      "planner": 1687,
+      "metadata": 1839,
+      "blended": 1820
+    },
+    {
+      "cid": "64df43a996fe01e88dfbada4",
+      "music_title": "Somnidiscotheque",
+      "target": 1221,
+      "planner": 1486,
+      "metadata": 1176,
+      "blended": 1215
+    },
+    {
+      "cid": "64df486da00eda5285f3c575",
+      "music_title": "Annihilation in F Minor",
+      "target": 1892,
+      "planner": 1678,
+      "metadata": 1663,
+      "blended": 1665
+    },
+    {
+      "cid": "64df4ad4a00eda5285f3c5a4",
+      "music_title": "Armageddon",
+      "target": 1322,
+      "planner": 1745,
+      "metadata": 1397,
+      "blended": 1440
+    },
+    {
+      "cid": "64df4adca00eda5285f3c5a4",
+      "music_title": "月下繚乱",
+      "target": 1548,
+      "planner": 1332,
+      "metadata": 1338,
+      "blended": 1337
+    },
+    {
+      "cid": "64df4d0da00eda5285f3c5d5",
+      "music_title": "999 (\"666\" Camellia's Unofficial / Rejected Remix)",
+      "target": 1627,
+      "planner": 1204,
+      "metadata": 1296,
+      "blended": 1284
+    },
+    {
+      "cid": "64df51caa00eda5285f3c633",
+      "music_title": "Apsaras",
+      "target": 1301,
+      "planner": 915,
+      "metadata": 813,
+      "blended": 826
+    },
+    {
+      "cid": "64df537fa00eda5285f3c653",
+      "music_title": "Find the Pieces",
+      "target": 545,
+      "planner": 700,
+      "metadata": 699,
+      "blended": 699
+    },
+    {
+      "cid": "64df537fa00eda5285f3c654",
+      "music_title": "Find the Pieces",
+      "target": 716,
+      "planner": 842,
+      "metadata": 938,
+      "blended": 926
+    },
+    {
+      "cid": "64df5387a00eda5285f3c662",
+      "music_title": "Seclusion",
+      "target": 409,
+      "planner": 660,
+      "metadata": 597,
+      "blended": 605
+    },
+    {
+      "cid": "64df5387a00eda5285f3c663",
+      "music_title": "Seclusion",
+      "target": 740,
+      "planner": 977,
+      "metadata": 767,
+      "blended": 793
+    },
+    {
+      "cid": "64df5387a00eda5285f3c664",
+      "music_title": "Seclusion",
+      "target": 1235,
+      "planner": 1133,
+      "metadata": 1226,
+      "blended": 1214
+    },
+    {
+      "cid": "64df53dca00eda5285f3c664",
+      "music_title": "空想都市トーキョー",
+      "target": 946,
+      "planner": 901,
+      "metadata": 977,
+      "blended": 968
+    },
+    {
+      "cid": "64f89a87018e7a976ed71d05",
+      "music_title": "国士無双",
+      "target": 2324,
+      "planner": 1956,
+      "metadata": 2094,
+      "blended": 2077
+    },
+    {
+      "cid": "64fc3841018e7a976ed71d14",
+      "music_title": "5.1.5.0",
+      "target": 1160,
+      "planner": 1014,
+      "metadata": 1013,
+      "blended": 1013
+    },
+    {
+      "cid": "64fc3ac6018e7a976ed71d44",
+      "music_title": "FUSE",
+      "target": 1253,
+      "planner": 1256,
+      "metadata": 1194,
+      "blended": 1202
+    },
+    {
+      "cid": "64fc3ae5018e7a976ed71d43",
+      "music_title": "レクイエム",
+      "target": 1247,
+      "planner": 1224,
+      "metadata": 1038,
+      "blended": 1061
+    },
+    {
+      "cid": "651bec8e018e7a976ed71f05",
+      "music_title": "Pumpkin Lollipop",
+      "target": 1408,
+      "planner": 1600,
+      "metadata": 1454,
+      "blended": 1472
+    },
+    {
+      "cid": "651bef47018e7a976ed71f03",
+      "music_title": "alpha-lonone",
+      "target": 1032,
+      "planner": 1304,
+      "metadata": 947,
+      "blended": 992
+    },
+    {
+      "cid": "65506633018e7a976ed720f4",
+      "music_title": "Riverside Cafe",
+      "target": 911,
+      "planner": 1215,
+      "metadata": 1025,
+      "blended": 1049
+    },
+    {
+      "cid": "65707e4a018e7a976ed723f5",
+      "music_title": "Arghena",
+      "target": 1682,
+      "planner": 1660,
+      "metadata": 1638,
+      "blended": 1641
+    },
+    {
+      "cid": "6570a7e6018e7a976ed72435",
+      "music_title": "inertia",
+      "target": 919,
+      "planner": 1529,
+      "metadata": 1294,
+      "blended": 1323
+    },
+    {
+      "cid": "65c66a631c4cdd487f7a1594",
+      "music_title": "Scarlet",
+      "target": 686,
+      "planner": 820,
+      "metadata": 825,
+      "blended": 824
+    },
+    {
+      "cid": "65f9a9111c4cdd487f7a1984",
+      "music_title": "〇、",
+      "target": 1522,
+      "planner": 1155,
+      "metadata": 1169,
+      "blended": 1167
+    },
+    {
+      "cid": "662a5617f0680b773ec07b23",
+      "music_title": "[X]",
+      "target": 1127,
+      "planner": 0,
+      "metadata": 967,
+      "blended": 846
+    },
+    {
+      "cid": "662a5617f0680b773ec07b24",
+      "music_title": "[X]",
+      "target": 1763,
+      "planner": 0,
+      "metadata": 1201,
+      "blended": 1051
+    },
+    {
+      "cid": "6640839af0680b773ec07cc5",
+      "music_title": "∀NOMALY",
+      "target": 3028,
+      "planner": 3386,
+      "metadata": 2924,
+      "blended": 2982
+    },
+    {
+      "cid": "669aa0e7cf41b443ea468975",
+      "music_title": "ツクョミステップ",
+      "target": 1360,
+      "planner": 1382,
+      "metadata": 1469,
+      "blended": 1458
+    },
+    {
+      "cid": "66acf603cf41b443ea468b26",
+      "music_title": "墜光の都市より",
+      "target": 4147,
+      "planner": 3751,
+      "metadata": 3950,
+      "blended": 3925
+    },
+    {
+      "cid": "66dfc68415c0df846c8c2125",
+      "music_title": "Winter Memories",
+      "target": 1221,
+      "planner": 903,
+      "metadata": 1048,
+      "blended": 1030
+    },
+    {
+      "cid": "68984d5bc5615a0dbb143704",
+      "music_title": "‪SUPER RENDA BEAT",
+      "target": 1258,
+      "planner": 1181,
+      "metadata": 1354,
+      "blended": 1332
+    },
+    {
+      "cid": "689856bbc5615a0dbb143715",
+      "music_title": "Xaleid◆scopiX",
+      "target": 3629,
+      "planner": 1836,
+      "metadata": 2516,
+      "blended": 2431
+    },
+    {
+      "cid": "68cb9f2cc5615a0dbb1438a6",
+      "music_title": "Prism Fountain",
+      "target": 1626,
+      "planner": 1765,
+      "metadata": 1911,
+      "blended": 1893
+    },
+    {
+      "cid": "6922e3c8c5615a0dbb143924",
+      "music_title": "Asphalt Crack",
+      "target": 897,
+      "planner": 813,
+      "metadata": 957,
+      "blended": 939
+    },
+    {
+      "cid": "69442407c5615a0dbb1439a6",
+      "music_title": "DATURA [paroxysm]",
+      "target": 2371,
+      "planner": 1763,
+      "metadata": 2683,
+      "blended": 2568
+    },
+    {
+      "cid": "69affa13c5615a0dbb143a35",
+      "music_title": "Ultimate Weapon -the Last Ruling",
+      "target": 2262,
+      "planner": 2316,
+      "metadata": 2242,
+      "blended": 2251
+    },
+    {
+      "cid": "69df52b0c5615a0dbb143ab5",
+      "music_title": "Wonderful Days",
+      "target": 1409,
+      "planner": 1623,
+      "metadata": 1820,
+      "blended": 1795
+    },
+    {
+      "cid": "6a144994c5615a0dbb143c05",
+      "music_title": "Melodiniq",
+      "target": 2702,
+      "planner": 0,
+      "metadata": 2313,
+      "blended": 2024
+    },
+    {
+      "cid": "6a3d36dec5615a0dbb143d65",
+      "music_title": "BPM160の练习曲",
+      "target": 1334,
+      "planner": 1070,
+      "metadata": 1139,
+      "blended": 1130
+    }
+  ]
+}

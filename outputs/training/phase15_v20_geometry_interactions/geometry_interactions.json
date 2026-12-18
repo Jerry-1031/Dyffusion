@@ -1,0 +1,92 @@
+{
+  "definitions": {
+    "position": "XML left boundary",
+    "overlap": "max(pos1,pos2) < min(pos1+wid1,pos2+wid2)",
+    "tap_hold_repeat": "consecutive same-side same-type Tap or Hold events within 500 ms",
+    "chain_sandwich": "same-side Chain/non-Chain/Chain within 1000 ms"
+  },
+  "selected_51_median": {
+    "simultaneous_overlap_ratio": 0.0056022408963585435,
+    "mixed_type_overlap_ratio": 0.0,
+    "tap_hold_repeat_overlap_ratio_500ms": 0.28056426332288403,
+    "chain_sandwich_overlap_ratio_1000ms": 0.2
+  },
+  "selected_chart_count": 51,
+  "comparisons": {
+    "emptiness": {
+      "events": 1952,
+      "simultaneous_same_side_pairs": 196,
+      "simultaneous_overlap_pairs": 22,
+      "simultaneous_overlap_ratio": 0.11224489795918367,
+      "mixed_type_simultaneous_pairs": 15,
+      "mixed_type_overlap_pairs": 2,
+      "mixed_type_overlap_ratio": 0.13333333333333333,
+      "tap_hold_repeat_pairs_500ms": 1014,
+      "tap_hold_repeat_overlap_pairs_500ms": 188,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.1854043392504931,
+      "chain_sandwich_patterns_1000ms": 18,
+      "chain_sandwich_overlap_patterns_1000ms": 3,
+      "chain_sandwich_overlap_ratio_1000ms": 0.16666666666666666
+    },
+    "babel": {
+      "events": 1776,
+      "simultaneous_same_side_pairs": 135,
+      "simultaneous_overlap_pairs": 5,
+      "simultaneous_overlap_ratio": 0.037037037037037035,
+      "mixed_type_simultaneous_pairs": 11,
+      "mixed_type_overlap_pairs": 0,
+      "mixed_type_overlap_ratio": 0.0,
+      "tap_hold_repeat_pairs_500ms": 1410,
+      "tap_hold_repeat_overlap_pairs_500ms": 201,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.1425531914893617,
+      "chain_sandwich_patterns_1000ms": 1,
+      "chain_sandwich_overlap_patterns_1000ms": 1,
+      "chain_sandwich_overlap_ratio_1000ms": 1.0
+    },
+    "alb": {
+      "events": 1968,
+      "simultaneous_same_side_pairs": 7,
+      "simultaneous_overlap_pairs": 0,
+      "simultaneous_overlap_ratio": 0.0,
+      "mixed_type_simultaneous_pairs": 0,
+      "mixed_type_overlap_pairs": 0,
+      "mixed_type_overlap_ratio": 0.0,
+      "tap_hold_repeat_pairs_500ms": 720,
+      "tap_hold_repeat_overlap_pairs_500ms": 160,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.2222222222222222,
+      "chain_sandwich_patterns_1000ms": 11,
+      "chain_sandwich_overlap_patterns_1000ms": 4,
+      "chain_sandwich_overlap_ratio_1000ms": 0.36363636363636365
+    },
+    "angels_salad": {
+      "events": 2732,
+      "simultaneous_same_side_pairs": 343,
+      "simultaneous_overlap_pairs": 50,
+      "simultaneous_overlap_ratio": 0.1457725947521866,
+      "mixed_type_simultaneous_pairs": 51,
+      "mixed_type_overlap_pairs": 8,
+      "mixed_type_overlap_ratio": 0.1568627450980392,
+      "tap_hold_repeat_pairs_500ms": 1201,
+      "tap_hold_repeat_overlap_pairs_500ms": 239,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.1990008326394671,
+      "chain_sandwich_patterns_1000ms": 9,
+      "chain_sandwich_overlap_patterns_1000ms": 6,
+      "chain_sandwich_overlap_ratio_1000ms": 0.6666666666666666
+    },
+    "9th5in": {
+      "events": 2146,
+      "simultaneous_same_side_pairs": 152,
+      "simultaneous_overlap_pairs": 35,
+      "simultaneous_overlap_ratio": 0.23026315789473684,
+      "mixed_type_simultaneous_pairs": 24,
+      "mixed_type_overlap_pairs": 6,
+      "mixed_type_overlap_ratio": 0.25,
+      "tap_hold_repeat_pairs_500ms": 945,
+      "tap_hold_repeat_overlap_pairs_500ms": 244,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.2582010582010582,
+      "chain_sandwich_patterns_1000ms": 53,
+      "chain_sandwich_overlap_patterns_1000ms": 15,
+      "chain_sandwich_overlap_ratio_1000ms": 0.2830188679245283
+    }
+  }
+}

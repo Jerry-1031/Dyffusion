@@ -1,0 +1,26 @@
+{
+  "files": 3,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase13_v18_region_multiplicity_calibrated_probe\\emptiness.xml",
+      "semantic_events": 1983,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase13_v18_region_multiplicity_calibrated_probe\\alb.xml",
+      "semantic_events": 1982,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase13_v18_region_multiplicity_calibrated_probe\\angels_salad.xml",
+      "semantic_events": 2802,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

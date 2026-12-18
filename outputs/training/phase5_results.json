@@ -1,0 +1,31 @@
+{
+  "planner_count_calibration": {
+    "method": "argmax",
+    "threshold": 0.45,
+    "scale": 0.7981009521055784,
+    "validation_wmape": 0.2282740193953666,
+    "test_wmape": 0.22768976160132398
+  },
+  "metadata_blend": {
+    "planner_weight": 0.125,
+    "validation_wmape": 0.18176525007601585,
+    "test_wmape": 0.1597458369321648,
+    "test_correlation": 0.8901731410311404
+  },
+  "first_death_automatic": {
+    "planner_raw": 960,
+    "planner_scaled": 766,
+    "metadata_prior": 650,
+    "blended": 664,
+    "target": 665,
+    "f1_20ms": 0.6651617757712567,
+    "xml_assets": 797
+  },
+  "continuous_position_v6": {
+    "checkpoint": "D:/Dyffusion/runs/sparse_decoder_v6_continuous_position/checkpoint_0000500.pt",
+    "test_expectation_mae": 1.1241218411055443,
+    "test_continuous_mae": 1.121920938171007,
+    "first_death_full_song_position_mae": 1.1255636357748684,
+    "decision": "negative; keep v2 primary"
+  }
+}

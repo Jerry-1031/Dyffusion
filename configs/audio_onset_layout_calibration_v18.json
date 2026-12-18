@@ -1,0 +1,255 @@
+{
+  "checkpoint": "D:\\Dyffusion\\runs\\sparse_decoder_v18_audio_onset_layout\\checkpoint_0001000.pt",
+  "split": "validation",
+  "windows_per_chart": 2,
+  "examples": 12500,
+  "audio_layout_side_bias": 0.0296647772192955,
+  "audio_layout_cross_side_bias": -0.3406774401664734,
+  "decision_audio_layout_side_bias": 0.949999988079071,
+  "decision_audio_layout_cross_side_bias": 0.20000000298023224,
+  "baseline_nll": 0.7611759901046753,
+  "fitted_nll": 0.7597867250442505,
+  "baseline": {
+    "grouped_layout_accuracy": 0.6997600197792053,
+    "side_presence": {
+      "precision": 0.6884735202492211,
+      "recall": 0.058807876530069185,
+      "f1": 0.10835989213042413
+    },
+    "pure_side": {
+      "precision": 0.2631578947368421,
+      "recall": 0.007503751875937969,
+      "f1": 0.014591439688715954
+    },
+    "cross_side": {
+      "precision": 0.3333333333333333,
+      "recall": 0.025,
+      "f1": 0.046511627906976744
+    },
+    "predicted_side_onset_ratio": 0.025679999962449074,
+    "target_side_onset_ratio": 0.3006399869918823
+  },
+  "fitted": {
+    "grouped_layout_accuracy": 0.7003200054168701,
+    "side_presence": {
+      "precision": 0.68,
+      "recall": 0.0633315593400745,
+      "f1": 0.11587147030185005
+    },
+    "pure_side": {
+      "precision": 0.25,
+      "recall": 0.007503751875937969,
+      "f1": 0.014570179698882952
+    },
+    "cross_side": {
+      "precision": 0.75,
+      "recall": 0.009375,
+      "f1": 0.018518518518518517
+    },
+    "predicted_side_onset_ratio": 0.02800000086426735,
+    "target_side_onset_ratio": 0.3006399869918823
+  },
+  "decision_calibrated": {
+    "grouped_layout_accuracy": 0.6399999856948853,
+    "side_presence": {
+      "precision": 0.4505928853754941,
+      "recall": 0.4550292708887706,
+      "f1": 0.45280021183635644
+    },
+    "pure_side": {
+      "precision": 0.2948717948717949,
+      "recall": 0.1265632816408204,
+      "f1": 0.17710885544277216
+    },
+    "cross_side": {
+      "precision": 0.304,
+      "recall": 0.11875,
+      "f1": 0.1707865168539326
+    },
+    "predicted_side_onset_ratio": 0.303600013256073,
+    "target_side_onset_ratio": 0.3006399869918823
+  },
+  "region_pair_decision_calibration": {
+    "PAD|PAD": {
+      "examples": 6149,
+      "audio_layout_side_bias": 0.699999988079071,
+      "audio_layout_cross_side_bias": 0.8999999761581421,
+      "metrics": {
+        "grouped_layout_accuracy": 0.731501042842865,
+        "side_presence": {
+          "precision": 0.41697416974169743,
+          "recall": 0.4509177972865124,
+          "f1": 0.4332822085889571
+        },
+        "pure_side": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_side": {
+          "precision": 0.16842105263157894,
+          "recall": 0.25806451612903225,
+          "f1": 0.2038216560509554
+        },
+        "predicted_side_onset_ratio": 0.22036103904247284,
+        "target_side_onset_ratio": 0.20377297699451447
+      }
+    },
+    "PAD|MIXER": {
+      "examples": 5184,
+      "audio_layout_side_bias": 1.25,
+      "audio_layout_cross_side_bias": 0.20000000298023224,
+      "metrics": {
+        "grouped_layout_accuracy": 0.5850694179534912,
+        "side_presence": {
+          "precision": 0.5318204242723237,
+          "recall": 0.5121140142517815,
+          "f1": 0.5217812197483059
+        },
+        "pure_side": {
+          "precision": 0.44650499286733236,
+          "recall": 0.25405844155844154,
+          "f1": 0.3238489394723228
+        },
+        "cross_side": {
+          "precision": 0.2905982905982906,
+          "recall": 0.22818791946308725,
+          "f1": 0.25563909774436094
+        },
+        "predicted_side_onset_ratio": 0.3910107910633087,
+        "target_side_onset_ratio": 0.40605708956718445
+      }
+    },
+    "PAD|MULTI": {
+      "examples": 174,
+      "audio_layout_side_bias": 1.25,
+      "audio_layout_cross_side_bias": -0.05000000074505806,
+      "metrics": {
+        "grouped_layout_accuracy": 0.6264367699623108,
+        "side_presence": {
+          "precision": 0.2564102564102564,
+          "recall": 0.23809523809523808,
+          "f1": 0.24691358024691357
+        },
+        "pure_side": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_side": {
+          "precision": 0.3333333333333333,
+          "recall": 0.25,
+          "f1": 0.28571428571428575
+        },
+        "predicted_side_onset_ratio": 0.22413793206214905,
+        "target_side_onset_ratio": 0.24137930572032928
+      }
+    },
+    "MIXER|MIXER": {
+      "examples": 828,
+      "audio_layout_side_bias": 0.5,
+      "audio_layout_cross_side_bias": 1.149999976158142,
+      "metrics": {
+        "grouped_layout_accuracy": 0.5579710006713867,
+        "side_presence": {
+          "precision": 0.4585987261146497,
+          "recall": 0.46905537459283386,
+          "f1": 0.463768115942029
+        },
+        "pure_side": {
+          "precision": 0.22164948453608246,
+          "recall": 0.2529411764705882,
+          "f1": 0.23626373626373626
+        },
+        "cross_side": {
+          "precision": 0.34328358208955223,
+          "recall": 0.5476190476190477,
+          "f1": 0.4220183486238532
+        },
+        "predicted_side_onset_ratio": 0.37922704219818115,
+        "target_side_onset_ratio": 0.37077295780181885
+      }
+    },
+    "MULTI|MULTI": {
+      "examples": 165,
+      "audio_layout_side_bias": 0.75,
+      "audio_layout_cross_side_bias": 0.75,
+      "metrics": {
+        "grouped_layout_accuracy": 0.6545454263687134,
+        "side_presence": {
+          "precision": 0.5192307692307693,
+          "recall": 0.5294117647058824,
+          "f1": 0.5242718446601942
+        },
+        "pure_side": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "cross_side": {
+          "precision": 0.16666666666666666,
+          "recall": 1.0,
+          "f1": 0.2857142857142857
+        },
+        "predicted_side_onset_ratio": 0.31515151262283325,
+        "target_side_onset_ratio": 0.30909091234207153
+      }
+    }
+  },
+  "multiplicity_decision_calibration": {
+    "multiplicity_chord_bias": 0.10000000149011612,
+    "multiplicity_high_chord_bias": 0.0,
+    "validation_fitted_high_chord_bias": 0.4000000059604645,
+    "baseline": {
+      "accuracy": 0.6603848934173584,
+      "chord": {
+        "precision": 0.5770686857760952,
+        "recall": 0.5122419587133942,
+        "f1": 0.5427263479145472
+      },
+      "high_chord": {
+        "precision": 0.35269709543568467,
+        "recall": 0.0821256038647343,
+        "f1": 0.13322884012539188
+      },
+      "predicted_chord_ratio": 0.29529666900634766,
+      "target_chord_ratio": 0.33266788721084595,
+      "predicted_high_chord_ratio": 0.019244590774178505,
+      "target_high_chord_ratio": 0.08264792710542679
+    },
+    "calibrated": {
+      "accuracy": 0.6481673717498779,
+      "chord": {
+        "precision": 0.5546666666666666,
+        "recall": 0.5492078732597215,
+        "f1": 0.5519237727656494
+      },
+      "high_chord": {
+        "precision": 0.35269709543568467,
+        "recall": 0.0821256038647343,
+        "f1": 0.13322884012539188
+      },
+      "predicted_chord_ratio": 0.3293939232826233,
+      "target_chord_ratio": 0.33266788721084595,
+      "predicted_high_chord_ratio": 0.019244590774178505,
+      "target_high_chord_ratio": 0.08264792710542679
+    },
+    "validation_fitted": {
+      "accuracy": 0.6341930627822876,
+      "chord": {
+        "precision": 0.5537050446536327,
+        "recall": 0.5506481036965915,
+        "f1": 0.5521723432422674
+      },
+      "high_chord": {
+        "precision": 0.27338782924613986,
+        "recall": 0.29082125603864734,
+        "f1": 0.28183520599250933
+      },
+      "predicted_chord_ratio": 0.33083125948905945,
+      "target_chord_ratio": 0.33266788721084595,
+      "predicted_high_chord_ratio": 0.0879182294011116,
+      "target_high_chord_ratio": 0.08264792710542679
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "files": 3,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase12_v17_2000_probe\\emptiness_blend.xml",
+      "semantic_events": 1928,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase12_v17_2000_probe\\alb_blend.xml",
+      "semantic_events": 1953,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase12_v17_2000_probe\\angels_salad_blend.xml",
+      "semantic_events": 2672,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

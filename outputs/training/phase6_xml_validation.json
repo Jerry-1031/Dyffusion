@@ -1,0 +1,44 @@
+{
+  "files": 6,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "D:\\Dyffusion\\runs\\sparse_decoder_v7_hierarchical_position\\full_song_first_death_reference_budget.xml",
+      "semantic_events": 665,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "D:\\Dyffusion\\runs\\sparse_decoder_v8_layout_conditioned_geometry\\full_song_first_death_reference_budget.xml",
+      "semantic_events": 665,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "D:\\Dyffusion\\runs\\sparse_decoder_v8_layout_conditioned_geometry\\full_song_confession_reference_budget.xml",
+      "semantic_events": 717,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "D:\\Dyffusion\\runs\\sparse_decoder_v8_layout_conditioned_geometry\\full_song_scarlet_reference_budget.xml",
+      "semantic_events": 686,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "D:\\Dyffusion\\runs\\sparse_decoder_v8_layout_conditioned_geometry\\full_song_urania_variable_reference_budget.xml",
+      "semantic_events": 1293,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "D:\\Dyffusion\\runs\\sparse_decoder_v2\\full_song_first_death_candidates8_t025.xml",
+      "semantic_events": 665,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

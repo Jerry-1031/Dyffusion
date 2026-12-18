@@ -1,0 +1,28 @@
+{
+  "validated_at_utc": "2026-07-16T21:27:05.135130+00:00",
+  "dataset": "D:\\Dyffusion\\processed\\v1",
+  "ok": true,
+  "manifest_rows": 4040,
+  "all_manifest_rows": 4304,
+  "excluded_rows": 264,
+  "event_files": 4040,
+  "unique_cids": 4040,
+  "split_chart_counts": {
+    "test": 119,
+    "train": 3797,
+    "validation": 124
+  },
+  "split_song_counts": {
+    "test": 94,
+    "train": 2929,
+    "validation": 94
+  },
+  "tick_quantization_error_buckets": {
+    "<=1e-3": 2099,
+    "exact": 1141,
+    ">0.1": 725,
+    "<=0.1": 75
+  },
+  "errors": [],
+  "warnings": []
+}

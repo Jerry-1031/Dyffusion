@@ -1,0 +1,26 @@
+{
+  "files": 3,
+  "error_count": 0,
+  "warning_count": 0,
+  "ok": true,
+  "results": [
+    {
+      "path": "outputs\\training\\phase12_v17_5000_probe\\emptiness.xml",
+      "semantic_events": 1928,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase12_v17_5000_probe\\alb.xml",
+      "semantic_events": 1948,
+      "errors": [],
+      "warnings": []
+    },
+    {
+      "path": "outputs\\training\\phase12_v17_5000_probe\\angels_salad.xml",
+      "semantic_events": 2686,
+      "errors": [],
+      "warnings": []
+    }
+  ]
+}

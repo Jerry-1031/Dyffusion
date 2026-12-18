@@ -1,0 +1,47 @@
+{
+  "definitions": {
+    "position": "XML left boundary",
+    "overlap": "max(pos1,pos2) < min(pos1+wid1,pos2+wid2)",
+    "tap_hold_repeat": "consecutive same-side same-type Tap or Hold events within 500 ms",
+    "chain_sandwich": "same-side Chain/non-Chain/Chain within 1000 ms"
+  },
+  "selected_51_median": {
+    "simultaneous_overlap_ratio": 0.0056022408963585435,
+    "mixed_type_overlap_ratio": 0.0,
+    "tap_hold_repeat_overlap_ratio_500ms": 0.28056426332288403,
+    "chain_sandwich_overlap_ratio_1000ms": 0.2
+  },
+  "selected_chart_count": 51,
+  "comparisons": {
+    "v18": {
+      "events": 1943,
+      "simultaneous_same_side_pairs": 121,
+      "simultaneous_overlap_pairs": 28,
+      "simultaneous_overlap_ratio": 0.23140495867768596,
+      "mixed_type_simultaneous_pairs": 36,
+      "mixed_type_overlap_pairs": 10,
+      "mixed_type_overlap_ratio": 0.2777777777777778,
+      "tap_hold_repeat_pairs_500ms": 791,
+      "tap_hold_repeat_overlap_pairs_500ms": 330,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.41719342604298354,
+      "chain_sandwich_patterns_1000ms": 2,
+      "chain_sandwich_overlap_patterns_1000ms": 2,
+      "chain_sandwich_overlap_ratio_1000ms": 1.0
+    },
+    "v20": {
+      "events": 1952,
+      "simultaneous_same_side_pairs": 196,
+      "simultaneous_overlap_pairs": 22,
+      "simultaneous_overlap_ratio": 0.11224489795918367,
+      "mixed_type_simultaneous_pairs": 15,
+      "mixed_type_overlap_pairs": 2,
+      "mixed_type_overlap_ratio": 0.13333333333333333,
+      "tap_hold_repeat_pairs_500ms": 1014,
+      "tap_hold_repeat_overlap_pairs_500ms": 188,
+      "tap_hold_repeat_overlap_ratio_500ms": 0.1854043392504931,
+      "chain_sandwich_patterns_1000ms": 18,
+      "chain_sandwich_overlap_patterns_1000ms": 3,
+      "chain_sandwich_overlap_ratio_1000ms": 0.16666666666666666
+    }
+  }
+}

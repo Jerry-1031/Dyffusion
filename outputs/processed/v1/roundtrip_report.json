@@ -1,0 +1,7 @@
+{
+  "manifest": "D:\\Dyffusion\\processed\\v1\\train_manifest.csv",
+  "output_root": "D:\\Dyffusion\\processed\\v1\\roundtrip_xml",
+  "charts": 4040,
+  "failures": [],
+  "ok": true
+}

@@ -1,0 +1,16 @@
+{
+  "charts": 4032,
+  "events": 5080998,
+  "position": {
+    "minimum": -59.9,
+    "maximum": 15.0,
+    "outside_minus1_5_to_5_5": 8940,
+    "non_tenth_values": 1501063
+  },
+  "width": {
+    "minimum": -9.0,
+    "maximum": 108.2,
+    "outside_0_1_to_8": 13201,
+    "non_tenth_values": 614108
+  }
+}

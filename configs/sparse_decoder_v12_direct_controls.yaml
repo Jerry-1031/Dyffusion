@@ -1,0 +1,52 @@
+initialize_checkpoint: D:/Dyffusion/runs/sparse_decoder_v11_decoder_level_conditioned/checkpoint_0000500.pt
+audio_encoder_checkpoint: D:/Dyffusion/runs/rhythm_absolute_ms_b/checkpoint_0002000.pt
+
+dataset:
+  manifest: D:/Dyffusion/processed/v2_ms/rhythm_manifest.csv
+  feature_root: D:/Dyffusion/features/logmel_16k_80_25mswin_5ms
+  window_ms: 8000
+  coarse_bin_ms: 20
+  fine_bin_ms: 5
+  max_events_per_bin: 15
+  phase_harmonics: 4
+  use_base_phase: true
+  variable_song_ids: work/tempo_map_inference/output/offgrid_audit/likely_variable_songs.csv
+  variable_candidate_sampling_fraction: 0.10
+  max_sequence_events: 512
+  max_duration_ms: 60000
+  train_windows_per_chart: 2
+  validation_windows_per_chart: 1
+  difficulty_overrides: configs/difficulty_overrides.json
+  focus_difficulty_names: [HARD, MEGA, GIGA, TERA]
+  focus_min_level: 13
+  focus_max_level: 17
+  focus_sampling_fraction: 0.75
+
+model:
+  d_model: 256
+  num_heads: 8
+  ffn_dim: 1024
+  num_layers: 6
+  dropout: 0.1
+  freeze_audio_encoder: true
+  input_corruption_probability: 0.15
+  difficulty_feature_dim: 4
+  condition_difficulty_on_decoder_inputs: true
+  condition_metadata_on_decoder_inputs: true
+
+training:
+  seed: 20260717
+  batch_size: 2
+  num_workers: 2
+  learning_rate: 0.00005
+  weight_decay: 0.01
+  max_steps: 500
+  warmup_steps: 25
+  gradient_accumulation: 4
+  gradient_clip_norm: 1.0
+  eos_class_weight: 16.0
+  side_class_weight: [1.0, 2.1457, 2.3903]
+  type_class_weight: [1.0, 2.8544, 1.4814]
+  validate_every: 100
+  save_every: 250
+  output_dir: D:/Dyffusion/runs/sparse_decoder_v12_direct_controls

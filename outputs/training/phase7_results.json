@@ -1,0 +1,97 @@
+{
+  "checkpoint": "D:/Dyffusion/runs/sparse_decoder_v9_optional_reference/checkpoint_0001000.pt",
+  "paired_teacher_forcing": {
+    "validation": {
+      "v2": {
+        "loss": 2.5830869493277175,
+        "position_expectation_mae": 1.1020585600260628,
+        "position_mae": 1.3503827985013845,
+        "width_mae": 0.17393712330998534,
+        "side_accuracy": 0.801759244176576,
+        "type_accuracy": 0.7844925883694412,
+        "duration_coarse_accuracy": 0.3593314763231198
+      },
+      "v9_no_reference": {
+        "loss": 2.495546600093012,
+        "position_expectation_mae": 1.100425557908454,
+        "position_mae": 1.2840853559211598,
+        "width_mae": 0.1718032252809904,
+        "side_accuracy": 0.8081120703697671,
+        "type_accuracy": 0.7887278058315687,
+        "duration_coarse_accuracy": 0.3816155988857939
+      },
+      "v9_with_reference": {
+        "loss": 2.49467104414235,
+        "position_expectation_mae": 1.100580306238801,
+        "position_mae": 1.2979475484606613,
+        "width_mae": 0.17206385404789054,
+        "side_accuracy": 0.8086007493077049,
+        "type_accuracy": 0.7879133409350056,
+        "duration_coarse_accuracy": 0.3871866295264624
+      }
+    },
+    "test": {
+      "v2": {
+        "loss": 2.5173848114515605,
+        "position_expectation_mae": 1.1252629408125387,
+        "position_mae": 1.2984120437203548,
+        "width_mae": 0.20738296555990926,
+        "side_accuracy": 0.7721179624664879,
+        "type_accuracy": 0.7504640131985977,
+        "duration_coarse_accuracy": 0.43389830508474575
+      },
+      "v9_no_reference": {
+        "loss": 2.4389207112161735,
+        "position_expectation_mae": 1.1237162301505466,
+        "position_mae": 1.2846566302330378,
+        "width_mae": 0.19872138585275315,
+        "side_accuracy": 0.7785110332027222,
+        "type_accuracy": 0.7607754176118787,
+        "duration_coarse_accuracy": 0.44745762711864406
+      },
+      "v9_with_reference": {
+        "loss": 2.438178027931013,
+        "position_expectation_mae": 1.1235976489997939,
+        "position_mae": 1.2916477624252423,
+        "width_mae": 0.19987626314704063,
+        "side_accuracy": 0.7799546298205816,
+        "type_accuracy": 0.7591255929057538,
+        "duration_coarse_accuracy": 0.45084745762711864
+      }
+    }
+  },
+  "full_song_lapis": {
+    "cid": "5d35dbae5f04d950dd6e34c4",
+    "reference_cid": "5d35dbae5f04d950dd6e34c5",
+    "event_count": 910,
+    "with_reference": {
+      "precision": 0.5813186813186814,
+      "recall": 0.5813186813186814,
+      "f1": 0.5813186813186814,
+      "matches": 529,
+      "side_accuracy": 0.7051039697542533,
+      "type_accuracy": 0.6332703213610587,
+      "position_mae": 1.015122873345936,
+      "width_mae": 0.06011342155009452
+    },
+    "without_reference": {
+      "precision": 0.5813186813186814,
+      "recall": 0.5813186813186814,
+      "f1": 0.5813186813186814,
+      "matches": 529,
+      "side_accuracy": 0.7051039697542533,
+      "type_accuracy": 0.6332703213610587,
+      "position_mae": 1.0158790170132328,
+      "width_mae": 0.06011342155009452
+    },
+    "same_side_counts": true,
+    "same_type_counts": true
+  },
+  "planner_anchor_relaxation": {
+    "default_f1_20ms": 0.5813186813186814,
+    "blended_relax40_f1_20ms": 0.5813186813186814,
+    "decoder_relax40_f1_20ms": 0.13406593406593406,
+    "default_event_regression_exact": true
+  },
+  "decision": "The optional-reference infrastructure is valid, but local binned reference statistics added to decoder memory did not produce a meaningful paired gain. Keep v2 as primary; a future reference model should encode event sequences and use explicit cross-attention."
+}

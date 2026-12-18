@@ -1,0 +1,10 @@
+{
+  "selected": {
+    "method": "argmax",
+    "threshold": 0.45,
+    "scale": 0.7981009521055784
+  },
+  "fit_split": "validation",
+  "validation_wmape": 0.2282740193953666,
+  "test_wmape": 0.22768976160132398
+}
